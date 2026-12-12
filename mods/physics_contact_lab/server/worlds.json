@@ -1,0 +1,13 @@
+[
+  {
+    "id": "lab",
+    "name": "Spring Contact Lab",
+    "room": {
+      "x": 16,
+      "y": 5,
+      "z": 16,
+      "ceiling": true
+    },
+    "objects": []
+  }
+]

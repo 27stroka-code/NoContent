@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ascent",
+    "name": "Parkour — 2300 метров",
+    "room": {
+      "x": 128,
+      "y": 128,
+      "z": 128,
+      "ceiling": false,
+      "sun_preset": 1
+    },
+    "objects": []
+  }
+]

@@ -1,0 +1,144 @@
+{
+  "version": "physics_inspector 0.1.0 / Physics Debug API experimental v0",
+  "date": "2026-10-29",
+  "verified_utc": "2026-10-29T09:28:10.640275+00:00",
+  "installed_root": "C:\\NoContent-Portable\\NoContent",
+  "backup": "C:\\NoContent-backups\\physics-inspector-install-20261029-122810",
+  "source_backup": "C:/NoContent-backups/physics-inspector-20261029",
+  "checks": {
+    "gl": 33,
+    "vk": 33,
+    "native_inspector_backends": [
+      "gl",
+      "vk"
+    ]
+  },
+  "files": [
+    {
+      "path": "NoContent.exe",
+      "sha256": "c686c17dd473855ad0c9233825e8182a2a83eaf28cde47a5aef2bab9db6744dd",
+      "bytes": 7775744,
+      "previous_sha256": "4b456735c510ed6f1cd303bb5c43336c51fe7db5f73e91499c8e45eea78e0f50"
+    },
+    {
+      "path": "renderers/vulkan/NoContent.exe",
+      "sha256": "2a7df7e1f649f4bafdf40ba5d11227ebba00def60f74e1288a54fe12174ca2b6",
+      "bytes": 7793152,
+      "previous_sha256": "e22a9d02467a32e604b862c4c12fddc034fbcdde32819c9b3e4b22fedce3d18c"
+    },
+    {
+      "path": "docs/PHYSICS_DEBUG_API.md",
+      "sha256": "bcfe09b3f58a68e4b8277b26bb30a12ee4d63cfb30ced3945278fefcba9fb26f",
+      "bytes": 7006,
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/PHYSICS_LIB_V1_ROADMAP.md",
+      "sha256": "51f1f73065538861f15bcdbcd9eea4946374c0d5b1838a9695775a352b537b4b",
+      "bytes": 4531,
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/PHYSICS_LIB.md",
+      "sha256": "3940c1aca0400eab58c1960e9e9733328eae38d52036bf2bfcbd16cba26da810",
+      "bytes": 23534,
+      "previous_sha256": "5b6e2471c89f3db1ee7b7ebd3a16861943472a2cf5b9ab4eab0fe2f1cb26444a"
+    },
+    {
+      "path": "docs/PHYSICS_EXAM.md",
+      "sha256": "9a73b6d6bfdff5bea2eb51ac4a98b5bd673133df13523bbbf9bc095661aa2bd1",
+      "bytes": 8922,
+      "previous_sha256": "c37dbc48dd220eb4c8d03cbd165cf4e37be381e422c979e234c7553cfbf15ff7"
+    },
+    {
+      "path": "tools/Start-PhysicsExam.ps1",
+      "sha256": "a1c3984e611a400f650110f85db58f84897a3b758a86e5ace8895af503d52cb8",
+      "bytes": 1634,
+      "previous_sha256": "6e5fcbbc50cfbb0bdc60fb808dc86137a8df9402a22dc435587913cb4ba33cdd"
+    },
+    {
+      "path": "tools/Start-PhysicsInspector.cmd",
+      "sha256": "423b434be617551eeb21e2900f08dd4af65267e4ac58072ba0c2782ed3af127f",
+      "bytes": 106,
+      "previous_sha256": null
+    },
+    {
+      "path": "tools/test_physics_showcase_native.py",
+      "sha256": "e2b48f89d48ee880b6b500f643850c25d87b8c30d6d44833c90aa4ee7a157c33",
+      "bytes": 15375,
+      "previous_sha256": "99a0b2e57810db3bdefced485b058220fe230eb604db99ce5dabd000c1490b0d"
+    },
+    {
+      "path": "Запустить инспектор физики.cmd",
+      "sha256": "61d39d547e9f6f45df8983c446ea02d7af82e9bcc6cf4729bc9022767e002599",
+      "bytes": 112,
+      "previous_sha256": null
+    },
+    {
+      "path": "mods/physics_inspector/manifest.json",
+      "sha256": "4a8d536e514d0b0aa88fd30cf633eabf09af1e3dc7438b8762ad59e89c7cdf5d",
+      "bytes": 490,
+      "previous_sha256": null
+    },
+    {
+      "path": "mods/physics_inspector/README.md",
+      "sha256": "d60434cd1825fc743d78a3d1ab6d6ddd95881d5855f0d44a2f1d127cdc77749a",
+      "bytes": 2867,
+      "previous_sha256": null
+    },
+    {
+      "path": "mods/physics_inspector/client/main.lua",
+      "sha256": "0c17590c5602202527fd40f4ddaf4eea9a6823ec806f75fd70508e51a5b63820",
+      "bytes": 11523,
+      "previous_sha256": null
+    },
+    {
+      "path": "mods/physics_inspector/textures/inspector.png",
+      "sha256": "79382a347fce2f3eaf1ed62e35e8b8dc4715d30c9da3ace195a522dbd3330627",
+      "bytes": 364,
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/evidence/physics-inspector/before-memory-fix.log",
+      "sha256": "88ad4620b7d1b4246bf1f1468a08cc2f42e22827a9b64ff802a25854d8b7aecf",
+      "bytes": 11257,
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/evidence/physics-inspector/inspector-interactions.log",
+      "sha256": "d58aa0600865072a7495388a01167e93593d225981ba9ffc8b203d4119b889fd",
+      "bytes": 510,
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/evidence/physics-inspector/native-opengl.log",
+      "sha256": "a77c3f87f63a46bb2fd510f0d46aa4918b2a25b79818de0f4bf822bc37b6ca09",
+      "bytes": 422,
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/evidence/physics-inspector/native-vulkan.log",
+      "sha256": "a3b67946be9ba783c02f8f84e1bbcd6f9c1662cccc49c4669129c438cbd8a223",
+      "bytes": 421,
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/evidence/physics-inspector/opengl-ctest.log",
+      "sha256": "7cd81de9fa6cba03d2e9483360d89d1772424183840708d5fc59248793add060",
+      "bytes": 4109,
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/evidence/physics-inspector/VALIDATION.md",
+      "sha256": "00ef0e6cd8a4ee2c2cd91490cdf7b190681b50f7d671d253b29802bdda7f93a5",
+      "bytes": 5708,
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/evidence/physics-inspector/vulkan-ctest.log",
+      "sha256": "fd6af24aba69767f082c74fa7dc38bcd33e502abae30dcde4645c60bb01c90c1",
+      "bytes": 4109,
+      "previous_sha256": null
+    }
+  ]
+}

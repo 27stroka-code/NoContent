@@ -1,0 +1,8 @@
+[
+  {
+    "id": "furniture_world",
+    "name": "StoolChair.cpp — Мебельный мир",
+    "room": {"x": 16, "y": 5, "z": 16, "ceiling": true},
+    "objects": []
+  }
+]

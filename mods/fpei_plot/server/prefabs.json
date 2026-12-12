@@ -1,0 +1,1224 @@
+{
+  "fpei_plot.concrete": {
+    "label": "concrete",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": [
+          0.48,
+          0.49,
+          0.48
+        ],
+        "texture": "textures/concrete.png"
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "density": 2400,
+      "friction": 0.65,
+      "restitution": 0,
+      "allowSleeping": false
+    }
+  },
+  "fpei_plot.steel": {
+    "label": "steel",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": [
+          0.15,
+          0.18,
+          0.19
+        ]
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "density": 2400,
+      "friction": 0.65,
+      "restitution": 0,
+      "allowSleeping": false
+    }
+  },
+  "fpei_plot.dark": {
+    "label": "dark",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": [
+          0.045,
+          0.052,
+          0.055
+        ]
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "density": 2400,
+      "friction": 0.65,
+      "restitution": 0,
+      "allowSleeping": false
+    }
+  },
+  "fpei_plot.yellow": {
+    "label": "yellow",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": [
+          0.66,
+          0.43,
+          0.08
+        ]
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "density": 2400,
+      "friction": 0.65,
+      "restitution": 0,
+      "allowSleeping": false
+    }
+  },
+  "fpei_plot.ivory": {
+    "label": "ivory",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": [
+          0.64,
+          0.65,
+          0.59
+        ]
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "density": 2400,
+      "friction": 0.65,
+      "restitution": 0,
+      "allowSleeping": false
+    }
+  },
+  "fpei_plot.cyan": {
+    "label": "cyan",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": [
+          0.13,
+          0.46,
+          0.49
+        ]
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "density": 2400,
+      "friction": 0.65,
+      "restitution": 0,
+      "allowSleeping": false
+    }
+  },
+  "fpei_plot.anchor": {
+    "label": "anchor",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          0.16,
+          0.16,
+          0.16
+        ],
+        "color": [
+          0.045,
+          0.052,
+          0.055
+        ]
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "density": 2400,
+      "friction": 0.65,
+      "restitution": 0,
+      "allowSleeping": false
+    }
+  },
+  "fpei_plot.plate": {
+    "label": "plate",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          1.05,
+          0.2,
+          4
+        ],
+        "color": [
+          0.15,
+          0.18,
+          0.19
+        ]
+      },
+      {
+        "shape": "box",
+        "size": [
+          0.95,
+          0.035,
+          0.3
+        ],
+        "color": [
+          0.66,
+          0.43,
+          0.08
+        ],
+        "offset": [
+          0,
+          0.115,
+          0.25
+        ]
+      },
+      {
+        "shape": "box",
+        "size": [
+          0.95,
+          0.035,
+          0.3
+        ],
+        "color": [
+          0.66,
+          0.43,
+          0.08
+        ],
+        "offset": [
+          0,
+          0.115,
+          1.6
+        ]
+      }
+    ],
+    "physics": {
+      "type": "dynamic",
+      "density": 2400,
+      "friction": 0.65,
+      "restitution": 0,
+      "allowSleeping": false,
+      "mass": 80,
+      "colliders": [
+        {
+          "shape": "box",
+          "size": [
+            1.05,
+            0.2,
+            4
+          ],
+          "color": [
+            0.15,
+            0.18,
+            0.19
+          ]
+        }
+      ]
+    },
+    "world_model": "models/plate-pbr.glb"
+  },
+  "fpei_plot.load": {
+    "label": "load",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "color": [
+          0.28,
+          0.3,
+          0.29
+        ]
+      },
+      {
+        "shape": "box",
+        "size": [
+          0.83,
+          0.13,
+          0.83
+        ],
+        "color": [
+          0.66,
+          0.43,
+          0.08
+        ],
+        "offset": [
+          0,
+          0.12,
+          0
+        ]
+      },
+      {
+        "shape": "box",
+        "size": [
+          0.12,
+          0.15,
+          0.12
+        ],
+        "color": [
+          0.15,
+          0.18,
+          0.19
+        ],
+        "offset": [
+          0,
+          0.47,
+          0
+        ]
+      }
+    ],
+    "physics": {
+      "type": "dynamic",
+      "density": 2400,
+      "friction": 0.65,
+      "restitution": 0,
+      "allowSleeping": false,
+      "mass": 180,
+      "colliders": [
+        {
+          "shape": "box",
+          "size": [
+            0.8,
+            0.8,
+            0.8
+          ],
+          "color": [
+            0.15,
+            0.18,
+            0.19
+          ]
+        }
+      ]
+    },
+    "world_model": "models/load-pbr.glb"
+  },
+  "fpei_plot.carriage": {
+    "label": "carriage",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          1,
+          0.24,
+          0.6
+        ],
+        "color": [
+          0.66,
+          0.43,
+          0.08
+        ]
+      },
+      {
+        "shape": "box",
+        "size": [
+          0.7,
+          0.25,
+          0.35
+        ],
+        "color": [
+          0.045,
+          0.052,
+          0.055
+        ],
+        "offset": [
+          0,
+          -0.2,
+          0
+        ]
+      }
+    ],
+    "physics": {
+      "type": "dynamic",
+      "density": 2400,
+      "friction": 0.65,
+      "restitution": 0,
+      "allowSleeping": false,
+      "mass": 55,
+      "colliders": [
+        {
+          "shape": "box",
+          "size": [
+            1,
+            0.24,
+            0.6
+          ],
+          "color": [
+            0.15,
+            0.18,
+            0.19
+          ]
+        }
+      ]
+    },
+    "world_model": "models/carriage-pbr.glb"
+  },
+  "fpei_plot.door": {
+    "label": "door",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          3.2,
+          3.6,
+          0.32
+        ],
+        "color": [
+          0.23,
+          0.27,
+          0.28
+        ]
+      },
+      {
+        "shape": "box",
+        "size": [
+          0.14,
+          3.4,
+          0.38
+        ],
+        "color": [
+          0.045,
+          0.052,
+          0.055
+        ],
+        "offset": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "shape": "box",
+        "size": [
+          3.08,
+          0.17,
+          0.37
+        ],
+        "color": [
+          0.66,
+          0.43,
+          0.08
+        ],
+        "offset": [
+          0,
+          -1.55,
+          0
+        ]
+      },
+      {
+        "shape": "box",
+        "size": [
+          2.6,
+          0.08,
+          0.4
+        ],
+        "color": [
+          0.045,
+          0.052,
+          0.055
+        ],
+        "offset": [
+          0,
+          1.1,
+          0
+        ]
+      },
+      {
+        "shape": "box",
+        "size": [
+          0.25,
+          0.34,
+          0.5
+        ],
+        "offset": [
+          1.45,
+          -0.5,
+          -0.3
+        ],
+        "color": [
+          0.12,
+          0.14,
+          0.14
+        ]
+      }
+    ],
+    "physics": {
+      "type": "dynamic",
+      "density": 2400,
+      "friction": 0.65,
+      "restitution": 0,
+      "allowSleeping": false,
+      "mass": 650,
+      "colliders": [
+        {
+          "shape": "box",
+          "size": [
+            3.2,
+            3.6,
+            0.32
+          ],
+          "color": [
+            0.15,
+            0.18,
+            0.19
+          ]
+        }
+      ]
+    },
+    "world_model": "models/door-pbr.glb"
+  },
+  "fpei_plot.pin": {
+    "label": "pin",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          0.7,
+          0.14,
+          0.16
+        ],
+        "color": [
+          0.66,
+          0.43,
+          0.08
+        ]
+      },
+      {
+        "shape": "box",
+        "size": [
+          0.12,
+          0.28,
+          0.28
+        ],
+        "color": [
+          0.15,
+          0.18,
+          0.19
+        ],
+        "offset": [
+          -0.36,
+          0,
+          0
+        ]
+      }
+    ],
+    "physics": {
+      "type": "dynamic",
+      "density": 2400,
+      "friction": 0.65,
+      "restitution": 0,
+      "allowSleeping": false,
+      "mass": 12,
+      "colliders": [
+        {
+          "shape": "box",
+          "size": [
+            0.7,
+            0.14,
+            0.16
+          ],
+          "color": [
+            0.15,
+            0.18,
+            0.19
+          ]
+        }
+      ]
+    },
+    "world_model": "models/pin-pbr.glb"
+  },
+  "fpei_plot.lever": {
+    "label": "lever",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          0.07,
+          0.65,
+          0.07
+        ],
+        "color": [
+          0.15,
+          0.18,
+          0.19
+        ],
+        "offset": [
+          0,
+          0.18,
+          0
+        ]
+      },
+      {
+        "shape": "box",
+        "size": [
+          0.32,
+          0.14,
+          0.16
+        ],
+        "color": [
+          0.66,
+          0.43,
+          0.08
+        ],
+        "offset": [
+          0,
+          0.52,
+          0
+        ]
+      }
+    ],
+    "physics": {
+      "type": "dynamic",
+      "density": 2400,
+      "friction": 0.65,
+      "restitution": 0,
+      "allowSleeping": false,
+      "mass": 1.5,
+      "colliders": [
+        {
+          "shape": "box",
+          "size": [
+            0.08,
+            0.68,
+            0.08
+          ],
+          "color": [
+            0.15,
+            0.18,
+            0.19
+          ],
+          "offset": [
+            0,
+            0.18,
+            0
+          ]
+        }
+      ]
+    },
+    "world_model": "models/lever-pbr.glb"
+  },
+  "fpei_plot.plug": {
+    "label": "plug",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          0.22,
+          0.22,
+          0.5
+        ],
+        "color": [
+          0.045,
+          0.052,
+          0.055
+        ]
+      },
+      {
+        "shape": "box",
+        "size": [
+          0.27,
+          0.27,
+          0.12
+        ],
+        "color": [
+          0.66,
+          0.43,
+          0.08
+        ],
+        "offset": [
+          0,
+          0,
+          0.15
+        ]
+      },
+      {
+        "shape": "box",
+        "size": [
+          0.13,
+          0.13,
+          0.15
+        ],
+        "color": [
+          0.45,
+          0.47,
+          0.43
+        ],
+        "offset": [
+          0,
+          0,
+          0.31
+        ]
+      },
+      {
+        "shape": "box",
+        "size": [
+          0.08,
+          0.08,
+          0.13
+        ],
+        "color": [
+          0.045,
+          0.052,
+          0.055
+        ],
+        "offset": [
+          0,
+          0,
+          -0.3
+        ]
+      }
+    ],
+    "physics": {
+      "type": "dynamic",
+      "density": 2400,
+      "friction": 0.85,
+      "restitution": 0,
+      "allowSleeping": false,
+      "mass": 10,
+      "colliders": [
+        {
+          "shape": "box",
+          "size": [
+            0.22,
+            0.22,
+            0.5
+          ],
+          "color": [
+            0.15,
+            0.18,
+            0.19
+          ]
+        }
+      ]
+    },
+    "world_model": "models/plug-pbr.glb"
+  },
+  "fpei_plot.cable": {
+    "label": "cable",
+    "parts": [
+      {
+        "shape": "sphere",
+        "radius": 0.002,
+        "color": [
+          0.05,
+          0.05,
+          0.05
+        ]
+      }
+    ],
+    "physics": {
+      "type": "dynamic",
+      "density": 2400,
+      "friction": 0.72,
+      "restitution": 0,
+      "allowSleeping": false,
+      "mass": 2.8,
+      "colliders": [
+        {
+          "shape": "sphere",
+          "radius": 0.085
+        }
+      ]
+    }
+  },
+  "fpei_plot.title": {
+    "label": "title",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          0.035
+        ],
+        "color": [
+          1,
+          1,
+          1
+        ],
+        "texture": "textures/title.png"
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "density": 2400,
+      "friction": 0.65,
+      "restitution": 0,
+      "allowSleeping": false
+    }
+  },
+  "fpei_plot.power": {
+    "label": "power",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          0.035
+        ],
+        "color": [
+          1,
+          1,
+          1
+        ],
+        "texture": "textures/power.png"
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "density": 2400,
+      "friction": 0.65,
+      "restitution": 0,
+      "allowSleeping": false
+    }
+  },
+  "fpei_plot.selector": {
+    "label": "selector",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          0.035
+        ],
+        "color": [
+          1,
+          1,
+          1
+        ],
+        "texture": "textures/selector.png"
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "density": 2400,
+      "friction": 0.65,
+      "restitution": 0,
+      "allowSleeping": false
+    }
+  },
+  "fpei_plot.hoist": {
+    "label": "hoist",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          0.035
+        ],
+        "color": [
+          1,
+          1,
+          1
+        ],
+        "texture": "textures/hoist.png"
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "density": 2400,
+      "friction": 0.65,
+      "restitution": 0,
+      "allowSleeping": false
+    }
+  },
+  "fpei_plot.door_sign": {
+    "label": "door_sign",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          0.035
+        ],
+        "color": [
+          1,
+          1,
+          1
+        ],
+        "texture": "textures/door_sign.png"
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "density": 2400,
+      "friction": 0.65,
+      "restitution": 0,
+      "allowSleeping": false
+    }
+  },
+  "fpei_plot.next": {
+    "label": "next",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          0.035
+        ],
+        "color": [
+          1,
+          1,
+          1
+        ],
+        "texture": "textures/next.png"
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "density": 2400,
+      "friction": 0.65,
+      "restitution": 0,
+      "allowSleeping": false
+    }
+  },
+  "fpei_plot.near": {
+    "label": "near",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          0.035
+        ],
+        "color": [
+          1,
+          1,
+          1
+        ],
+        "texture": "textures/near.png"
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "density": 2400,
+      "friction": 0.65,
+      "restitution": 0,
+      "allowSleeping": false
+    }
+  },
+  "fpei_plot.far": {
+    "label": "far",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          0.035
+        ],
+        "color": [
+          1,
+          1,
+          1
+        ],
+        "texture": "textures/far.png"
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "density": 2400,
+      "friction": 0.65,
+      "restitution": 0,
+      "allowSleeping": false
+    }
+  },
+  "fpei_plot.architecture_model": {
+    "label": "architecture",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          0.02,
+          0.02,
+          0.02
+        ],
+        "color": [
+          0.1,
+          0.1,
+          0.1
+        ],
+        "offset": [
+          0,
+          -3,
+          0
+        ]
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "mass": 0.1,
+      "colliders": [
+        {
+          "shape": "box",
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "offset": [
+            0,
+            -3,
+            0
+          ]
+        }
+      ]
+    },
+    "world_model": "models/architecture.glb"
+  },
+  "fpei_plot.signs_a_model": {
+    "label": "signs_a",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          0.02,
+          0.02,
+          0.02
+        ],
+        "color": [
+          0.1,
+          0.1,
+          0.1
+        ],
+        "offset": [
+          0,
+          -3,
+          0
+        ]
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "mass": 0.1,
+      "colliders": [
+        {
+          "shape": "box",
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "offset": [
+            0,
+            -3,
+            0
+          ]
+        }
+      ]
+    },
+    "world_model": "models/signs_a.glb"
+  },
+  "fpei_plot.signs_b_model": {
+    "label": "signs_b",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          0.02,
+          0.02,
+          0.02
+        ],
+        "color": [
+          0.1,
+          0.1,
+          0.1
+        ],
+        "offset": [
+          0,
+          -3,
+          0
+        ]
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "mass": 0.1,
+      "colliders": [
+        {
+          "shape": "box",
+          "size": [
+            0.02,
+            0.02,
+            0.02
+          ],
+          "offset": [
+            0,
+            -3,
+            0
+          ]
+        }
+      ]
+    },
+    "world_model": "models/signs_b.glb"
+  },
+  "fpei_plot.jacket": {
+    "label": "industrial cable jacket",
+    "parts": [
+      {
+        "shape": "cylinder",
+        "radius": 0.085,
+        "height": 0.49,
+        "color": [
+          0.085,
+          0.09,
+          0.083
+        ]
+      },
+      {
+        "shape": "sphere",
+        "radius": 0.085,
+        "offset": [
+          0,
+          0.245,
+          0
+        ],
+        "color": [
+          0.085,
+          0.09,
+          0.083
+        ]
+      },
+      {
+        "shape": "sphere",
+        "radius": 0.085,
+        "offset": [
+          0,
+          -0.245,
+          0
+        ],
+        "color": [
+          0.085,
+          0.09,
+          0.083
+        ]
+      }
+    ],
+    "physics": {
+      "type": "kinematic",
+      "mass": 0.1,
+      "gravity": 0,
+      "friction": 0,
+      "restitution": 0,
+      "colliders": [
+        {
+          "shape": "sphere",
+          "radius": 0.01
+        }
+      ]
+    }
+  },
+  "fpei_plot.cctv": {
+    "label": "FPEI surveillance camera",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          0.28,
+          0.18,
+          0.34
+        ],
+        "color": [
+          0.12,
+          0.15,
+          0.14
+        ]
+      },
+      {
+        "shape": "box",
+        "size": [
+          0.14,
+          0.12,
+          0.1
+        ],
+        "offset": [
+          0,
+          0,
+          0.19
+        ],
+        "color": [
+          0.035,
+          0.04,
+          0.04
+        ]
+      },
+      {
+        "shape": "box",
+        "size": [
+          0.08,
+          0.2,
+          0.08
+        ],
+        "offset": [
+          0,
+          -0.15,
+          -0.08
+        ],
+        "color": [
+          0.17,
+          0.18,
+          0.16
+        ]
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "mass": 1,
+      "colliders": [
+        {
+          "shape": "box",
+          "size": [
+            0.1,
+            0.1,
+            0.1
+          ]
+        }
+      ]
+    },
+    "world_model": "models/cctv-pbr.glb"
+  }
+}

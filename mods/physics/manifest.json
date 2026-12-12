@@ -1,0 +1,12 @@
+{
+  "id": "physics",
+  "version": "0.1.0",
+  "apiVersion": 1,
+  "dependencies": [],
+  "clientEntry": "client/main.lua",
+  "content": [
+    "physics.bouncy_ball"
+  ],
+  "name": "Physics",
+  "description": "E creates a bouncy ball, F applies an impulse."
+}

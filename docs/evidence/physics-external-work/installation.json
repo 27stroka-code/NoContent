@@ -1,0 +1,118 @@
+{
+  "date": "2026-10-29T17:27:03.926122+03:00",
+  "stage": "Physics Lib maturity 2B: external work; experimental v0",
+  "inspector_version": "0.3.0",
+  "root": "C:\\NoContent-Portable\\NoContent",
+  "backup": "C:\\NoContent-backups\\physics-external-work-install-20261029-172703",
+  "files_verified": 19,
+  "files": [
+    {
+      "file": "NoContent.exe",
+      "sha256": "992115ee26526477e83cf51d22ce9848fb5c70fd3ad618b797a3d6938afa7a44",
+      "bytes": 7809536
+    },
+    {
+      "file": "renderers/vulkan/NoContent.exe",
+      "sha256": "828607b6b6975ca00ef2a9f4b3845e9039aae3b2277ea6ebd626fed150df4323",
+      "bytes": 7826432
+    },
+    {
+      "file": "mods/physics_inspector/manifest.json",
+      "sha256": "a59b149e6bb24d16424b89406e4800e35e2939bac2ac5d4309935218b84d36dc",
+      "bytes": 497
+    },
+    {
+      "file": "mods/physics_inspector/client/main.lua",
+      "sha256": "5694fec15c3b4aaf79c134b4767a8cec35b7f5e98265fe30001277a0cd006a45",
+      "bytes": 12956
+    },
+    {
+      "file": "mods/physics_inspector/README.md",
+      "sha256": "fb45888515cf265ebc4a833266850fdf5958de6a7e80667ed14f5a789e357888",
+      "bytes": 4044
+    },
+    {
+      "file": "docs/PHYSICS_DEBUG_API.md",
+      "sha256": "8bfc77464d1f9a0242cc0b04f6bf3f875f3b697257ea9c45c7825ebb4a40b57f",
+      "bytes": 17569
+    },
+    {
+      "file": "docs/PHYSICS_IMPACT_ENERGY.md",
+      "sha256": "12938797599d9b67daef92e7a51bd02664d5fe0b793a6923b181c47d971b3e40",
+      "bytes": 12585
+    },
+    {
+      "file": "docs/PHYSICS_LIB_V1_ROADMAP.md",
+      "sha256": "b30bcb272ba3b7750995176174ff783393333120cba93ccaca6d8efd502c95a5",
+      "bytes": 7869
+    },
+    {
+      "file": "docs/evidence/physics-joint-energy/VALIDATION.md",
+      "sha256": "cbc7147e52d6ceb1c7b3bb113d62e7abb7556bff95070b72c7cf37398b3ec068",
+      "bytes": 7272
+    },
+    {
+      "file": "docs/evidence/physics-external-work/VALIDATION.md",
+      "sha256": "f58a65b7aaf2400822bf175c3ec9f4b5091617e361d45bad416fc945b975e834",
+      "bytes": 8937
+    },
+    {
+      "file": "docs/evidence/physics-external-work/logs/external-work-build-gl.log",
+      "sha256": "e75afbe6ae0806d5ed297772fb2e117bfdaffe28c2d13e25599d714244735710",
+      "bytes": 6323
+    },
+    {
+      "file": "docs/evidence/physics-external-work/logs/external-work-build-vk.log",
+      "sha256": "268a9425940ca16479ac14f7c748b80487036d359331fa62aa3274e9748e1a82",
+      "bytes": 7612
+    },
+    {
+      "file": "docs/evidence/physics-external-work/logs/external-work-ctest-gl.log",
+      "sha256": "a0a78f927dd8e2bfbf979b527b3dfe3532371a2e7896d802268196a343ea855a",
+      "bytes": 4339
+    },
+    {
+      "file": "docs/evidence/physics-external-work/logs/external-work-ctest-vk.log",
+      "sha256": "129b056b6c2e5a5f230cd272aae0b533b5bfc2120f5149defee425018adb4440",
+      "bytes": 4339
+    },
+    {
+      "file": "docs/evidence/physics-external-work/logs/external-work-inspector.log",
+      "sha256": "e671e45fb5a82ab37f475b2b0ed5d6dc9921d0ad46f4a136b94a4a8b48f31ccd",
+      "bytes": 511
+    },
+    {
+      "file": "docs/evidence/physics-external-work/logs/external-work-joint-recheck.log",
+      "sha256": "0782c5114269a6017b3809793226a02e3d16b70438ad9d9324e3d4bf6af6b91e",
+      "bytes": 1384
+    },
+    {
+      "file": "docs/evidence/physics-external-work/logs/external-work-native-gl.log",
+      "sha256": "cd094006b78546723d47ee0733fd9082083d7fea11ab42e4fbf52ee4775d13ac",
+      "bytes": 542
+    },
+    {
+      "file": "docs/evidence/physics-external-work/logs/external-work-native-vk.log",
+      "sha256": "669c014e38176e1d847eb2e9b738ee442e5baee809e230ec947266b9bb2c7c7d",
+      "bytes": 541
+    },
+    {
+      "file": "docs/evidence/physics-external-work/logs/external-work-numerical-gl.log",
+      "sha256": "a2e8b5e317043312185fdc5f5e0ff739068c78e45fc8f972a1e7d36a7f958c9d",
+      "bytes": 1382
+    }
+  ],
+  "checks": [
+    "Full build GL and VK exit 0",
+    "35/35 CTest OpenGL",
+    "35/35 CTest Vulkan",
+    "Native structure + Inspector GL/VK exit 0",
+    "Expanded joint-energy and Inspector checks recompiled and passed",
+    "218 Color API shader hashes preserved in source/portable"
+  ],
+  "limits": [
+    "Contact support work remains estimated, bit 2 retained",
+    "Anisotropic torque work remains limited, bit 4 retained when torque nonzero",
+    "All joint islands retain bit 32, zero fracture allocation from these estimates"
+  ]
+}

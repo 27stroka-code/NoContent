@@ -1,0 +1,1601 @@
+{
+  "schema": 1,
+  "minecraft": "1.20.1",
+  "loader": "forge",
+  "loaderVersion": "47.4.28",
+  "archiveSha256": "db505f5163a23ab400c3342d8e115460ab10195541e8fd3fa374147bc3683f29",
+  "installed": [
+    {
+      "file": "architectury-9.2.14-forge-1.20.1.jar",
+      "sha256": "218b471d0b8a1f6cda14cfc1beb9eeb0df54304500acc6c5613d9b88ec65d9af",
+      "bytes": 580602,
+      "mods": [
+        {
+          "id": "architectury",
+          "version": "9.2.14",
+          "container": "architectury-9.2.14-forge-1.20.1.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "azurelib-neo-1.20.1-2.0.20.jar",
+      "sha256": "7a2c7c320fe172d4b9276fd25a743376af9fe1b987a4d5c996c244d6fc4ad108",
+      "bytes": 745221,
+      "mods": [
+        {
+          "id": "azurelib",
+          "version": "2.0.20",
+          "container": "azurelib-neo-1.20.1-2.0.20.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "betterfog-2.3-1.20.1.jar",
+      "sha256": "6edc98cad2391ea793017cde90a6db737b754e7266877627d44abd4df8cb2e55",
+      "bytes": 77515,
+      "mods": [
+        {
+          "id": "betterfog",
+          "version": "2.0",
+          "container": "betterfog-2.3-1.20.1.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "c3me-fabric-mc1.20.1-0.2.0-c3me-alpha.11.61.jar",
+      "sha256": "99dbce6aa6827a777d78a898cd6b8d7c7d9ae1d1fd41b813750eefaead8c9c8d",
+      "bytes": 1624946,
+      "mods": [
+        {
+          "id": "c3me",
+          "version": "0.2.0-c3me-alpha.11.52-dirty",
+          "container": "c3me-fabric-mc1.20.1-0.2.0-c3me-alpha.11.61.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "c3me",
+          "version": "0.2.0-c3me-alpha.11.61",
+          "container": "c3me-fabric-mc1.20.1-0.2.0-c3me-alpha.11.61.jar",
+          "nested": false,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "com_ibm_async_asyncutil",
+          "version": "0.1.0",
+          "container": "c3me-fabric-mc1.20.1-0.2.0-c3me-alpha.11.61.jar!/META-INF/jars/asyncutil-0.1.0.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "c2me-base",
+          "version": "0.2.0-c3me-alpha.11.61",
+          "container": "c3me-fabric-mc1.20.1-0.2.0-c3me-alpha.11.61.jar!/META-INF/jars/c2me-base-mc1.20.1-0.2.0-c3me-alpha.11.61-all.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "c2me-client-uncapvd",
+          "version": "0.2.0-c3me-alpha.11.61",
+          "container": "c3me-fabric-mc1.20.1-0.2.0-c3me-alpha.11.61.jar!/META-INF/jars/c2me-client-uncapvd-mc1.20.1-0.2.0-c3me-alpha.11.61.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "c2me-fixes-chunkio-threading-issues",
+          "version": "0.2.0-c3me-alpha.11.61",
+          "container": "c3me-fabric-mc1.20.1-0.2.0-c3me-alpha.11.61.jar!/META-INF/jars/c2me-fixes-chunkio-threading-issues-mc1.20.1-0.2.0-c3me-alpha.11.61.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "c2me-fixes-general-threading-issues",
+          "version": "0.2.0-c3me-alpha.11.61",
+          "container": "c3me-fabric-mc1.20.1-0.2.0-c3me-alpha.11.61.jar!/META-INF/jars/c2me-fixes-general-threading-issues-mc1.20.1-0.2.0-c3me-alpha.11.61.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "c2me-fixes-worldgen-threading-issues",
+          "version": "0.2.0-c3me-alpha.11.61",
+          "container": "c3me-fabric-mc1.20.1-0.2.0-c3me-alpha.11.61.jar!/META-INF/jars/c2me-fixes-worldgen-threading-issues-mc1.20.1-0.2.0-c3me-alpha.11.61.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "c2me-fixes-worldgen-vanilla-bugs",
+          "version": "0.2.0-c3me-alpha.11.61",
+          "container": "c3me-fabric-mc1.20.1-0.2.0-c3me-alpha.11.61.jar!/META-INF/jars/c2me-fixes-worldgen-vanilla-bugs-mc1.20.1-0.2.0-c3me-alpha.11.61.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "c2me-notickvd",
+          "version": "0.2.0-c3me-alpha.11.61",
+          "container": "c3me-fabric-mc1.20.1-0.2.0-c3me-alpha.11.61.jar!/META-INF/jars/c2me-notickvd-mc1.20.1-0.2.0-c3me-alpha.11.61.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "c2me-opts-allocs",
+          "version": "0.2.0-c3me-alpha.11.61",
+          "container": "c3me-fabric-mc1.20.1-0.2.0-c3me-alpha.11.61.jar!/META-INF/jars/c2me-opts-allocs-mc1.20.1-0.2.0-c3me-alpha.11.61.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "c2me-opts-chunk-access",
+          "version": "0.2.0-c3me-alpha.11.61",
+          "container": "c3me-fabric-mc1.20.1-0.2.0-c3me-alpha.11.61.jar!/META-INF/jars/c2me-opts-chunk-access-mc1.20.1-0.2.0-c3me-alpha.11.61.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "c2me-opts-chunkio",
+          "version": "0.2.0-c3me-alpha.11.61",
+          "container": "c3me-fabric-mc1.20.1-0.2.0-c3me-alpha.11.61.jar!/META-INF/jars/c2me-opts-chunkio-mc1.20.1-0.2.0-c3me-alpha.11.61.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "c2me-opts-math",
+          "version": "0.2.0-c3me-alpha.11.61",
+          "container": "c3me-fabric-mc1.20.1-0.2.0-c3me-alpha.11.61.jar!/META-INF/jars/c2me-opts-math-mc1.20.1-0.2.0-c3me-alpha.11.61.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "c2me-opts-scheduling",
+          "version": "0.2.0-c3me-alpha.11.61",
+          "container": "c3me-fabric-mc1.20.1-0.2.0-c3me-alpha.11.61.jar!/META-INF/jars/c2me-opts-scheduling-mc1.20.1-0.2.0-c3me-alpha.11.61.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "c2me-opts-worldgen-general",
+          "version": "0.2.0-c3me-alpha.11.61",
+          "container": "c3me-fabric-mc1.20.1-0.2.0-c3me-alpha.11.61.jar!/META-INF/jars/c2me-opts-worldgen-general-mc1.20.1-0.2.0-c3me-alpha.11.61.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "c2me-opts-worldgen-vanilla",
+          "version": "0.2.0-c3me-alpha.11.61",
+          "container": "c3me-fabric-mc1.20.1-0.2.0-c3me-alpha.11.61.jar!/META-INF/jars/c2me-opts-worldgen-vanilla-mc1.20.1-0.2.0-c3me-alpha.11.61.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "c2me-rewrites-chunk-serializer",
+          "version": "0.2.0-c3me-alpha.11.61",
+          "container": "c3me-fabric-mc1.20.1-0.2.0-c3me-alpha.11.61.jar!/META-INF/jars/c2me-rewrites-chunk-serializer-mc1.20.1-0.2.0-c3me-alpha.11.61.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "c2me-rewrites-chunkio",
+          "version": "0.2.0-c3me-alpha.11.61",
+          "container": "c3me-fabric-mc1.20.1-0.2.0-c3me-alpha.11.61.jar!/META-INF/jars/c2me-rewrites-chunkio-mc1.20.1-0.2.0-c3me-alpha.11.61.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "c2me-server-utils",
+          "version": "0.2.0-c3me-alpha.11.61",
+          "container": "c3me-fabric-mc1.20.1-0.2.0-c3me-alpha.11.61.jar!/META-INF/jars/c2me-server-utils-mc1.20.1-0.2.0-c3me-alpha.11.61.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "c2me-threading-chunkio",
+          "version": "0.2.0-c3me-alpha.11.61",
+          "container": "c3me-fabric-mc1.20.1-0.2.0-c3me-alpha.11.61.jar!/META-INF/jars/c2me-threading-chunkio-mc1.20.1-0.2.0-c3me-alpha.11.61.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "c2me-threading-lighting",
+          "version": "0.2.0-c3me-alpha.11.61",
+          "container": "c3me-fabric-mc1.20.1-0.2.0-c3me-alpha.11.61.jar!/META-INF/jars/c2me-threading-lighting-mc1.20.1-0.2.0-c3me-alpha.11.61.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "c2me-threading-worldgen",
+          "version": "0.2.0-c3me-alpha.11.61",
+          "container": "c3me-fabric-mc1.20.1-0.2.0-c3me-alpha.11.61.jar!/META-INF/jars/c2me-threading-worldgen-mc1.20.1-0.2.0-c3me-alpha.11.61.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "com_electronwill_night-config_core",
+          "version": "3.6.5",
+          "container": "c3me-fabric-mc1.20.1-0.2.0-c3me-alpha.11.61.jar!/META-INF/jars/core-3.6.5.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "net_objecthunter_exp4j",
+          "version": "0.4.8",
+          "container": "c3me-fabric-mc1.20.1-0.2.0-c3me-alpha.11.61.jar!/META-INF/jars/exp4j-0.4.8.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "mixinextras",
+          "version": "0.3.6",
+          "container": "c3me-fabric-mc1.20.1-0.2.0-c3me-alpha.11.61.jar!/META-INF/jars/mixinextras-fabric-0.3.6.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "org_threadly_threadly",
+          "version": "7.0",
+          "container": "c3me-fabric-mc1.20.1-0.2.0-c3me-alpha.11.61.jar!/META-INF/jars/threadly-7.0.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "com_electronwill_night-config_toml",
+          "version": "3.6.5",
+          "container": "c3me-fabric-mc1.20.1-0.2.0-c3me-alpha.11.61.jar!/META-INF/jars/toml-3.6.5.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        }
+      ]
+    },
+    {
+      "file": "cave_dweller-1.20.1-1.6.4.jar",
+      "sha256": "2c243cad05887b40841401abdbb6256473ef4a05be65fc076d68dba34a90d8c1",
+      "bytes": 637026,
+      "mods": [
+        {
+          "id": "cave_dweller",
+          "version": "1.6.4",
+          "container": "cave_dweller-1.20.1-1.6.4.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "Connector-1.0.0-beta.47-1.20.1.jar",
+      "sha256": "44f7208f5384bc2b5da3957051c701e279d3f6c720b75582ec35274ea8f68cc5",
+      "bytes": 5043863,
+      "mods": [
+        {
+          "id": "connectormod",
+          "version": "${file.jarVersion}",
+          "container": "Connector-1.0.0-beta.47-1.20.1.jar!/META-INF/jarjar/Connector-1.0.0-beta.47+1.20.1-mod.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "mixinextras",
+          "version": "0.3.2",
+          "container": "Connector-1.0.0-beta.47-1.20.1.jar!/META-INF/jarjar/Connector-1.0.0-beta.47+1.20.1-mod.jar!/META-INF/jarjar/mixinextras-forge-0.3.2.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "ConnectorExtras-1.11.2+1.20.1.jar",
+      "sha256": "10d149fc9348b57120f50e3f82ac6f7e544ae18f0b5b7342c0cab3af38f5acd8",
+      "bytes": 182464,
+      "mods": [
+        {
+          "id": "connectorextras",
+          "version": "${file.jarVersion}",
+          "container": "ConnectorExtras-1.11.2+1.20.1.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "connectorextras_terrablender_bridge",
+          "version": "${file.jarVersion}",
+          "container": "ConnectorExtras-1.11.2+1.20.1.jar!/META-INF/jarjar/terrablender-bridge-1.11.2+1.20.1.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "connectorextras_rei_bridge",
+          "version": "${file.jarVersion}",
+          "container": "ConnectorExtras-1.11.2+1.20.1.jar!/META-INF/jarjar/rei-bridge-1.11.2+1.20.1.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "reach_entity_attributes",
+          "version": "${file.jarVersion}",
+          "container": "ConnectorExtras-1.11.2+1.20.1.jar!/META-INF/jarjar/reach-entity-attributes-2.4.0.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "connectorextras_pehkui_bridge",
+          "version": "${file.jarVersion}",
+          "container": "ConnectorExtras-1.11.2+1.20.1.jar!/META-INF/jarjar/pehkui-bridge-1.11.2+1.20.1.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "connectorextras_modmenu_bridge",
+          "version": "${file.jarVersion}",
+          "container": "ConnectorExtras-1.11.2+1.20.1.jar!/META-INF/jarjar/modmenu-bridge-1.11.2+1.20.1.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "modmenu",
+          "version": "7.2.2",
+          "container": "ConnectorExtras-1.11.2+1.20.1.jar!/META-INF/jarjar/modmenu-bridge-1.11.2+1.20.1.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "connectorextras_kubejs_bridge",
+          "version": "${file.jarVersion}",
+          "container": "ConnectorExtras-1.11.2+1.20.1.jar!/META-INF/jarjar/kubejs-bridge-1.11.2+1.20.1.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "connectorextras_jei_bridge",
+          "version": "${file.jarVersion}",
+          "container": "ConnectorExtras-1.11.2+1.20.1.jar!/META-INF/jarjar/jei-bridge-1.11.2+1.20.1.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "connectorextras_geckolib_fabric_compat",
+          "version": "${file.jarVersion}",
+          "container": "ConnectorExtras-1.11.2+1.20.1.jar!/META-INF/jarjar/geckolib-fabric-compat-1.11.2+1.20.1.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "forgeconfigapiport",
+          "version": "8.0.0",
+          "container": "ConnectorExtras-1.11.2+1.20.1.jar!/META-INF/jarjar/forgeconfigapiport-1.11.2+1.20.1.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "connectorextras_energy_bridge",
+          "version": "${file.jarVersion}",
+          "container": "ConnectorExtras-1.11.2+1.20.1.jar!/META-INF/jarjar/energy-bridge-1.11.2+1.20.1.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "connectorextras_emi_bridge",
+          "version": "${file.jarVersion}",
+          "container": "ConnectorExtras-1.11.2+1.20.1.jar!/META-INF/jarjar/emi-bridge-1.11.2+1.20.1.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "connectorextras_architectury_bridge",
+          "version": "${file.jarVersion}",
+          "container": "ConnectorExtras-1.11.2+1.20.1.jar!/META-INF/jarjar/architectury-bridge-1.11.2+1.20.1.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "amecsapi",
+          "version": "${file.jarVersion}",
+          "container": "ConnectorExtras-1.11.2+1.20.1.jar!/META-INF/jarjar/amecsapi-1.5.3+mc1.20-pre1.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "coroutil-forge-1.20.1-1.3.7.jar",
+      "sha256": "11448808a42c17425cf2ea39701841008683d6ad6e2838a34eef0253251a870f",
+      "bytes": 64187,
+      "mods": [
+        {
+          "id": "coroutil",
+          "version": "1.20.1-1.3.7",
+          "container": "coroutil-forge-1.20.1-1.3.7.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "cosycritters-0.2.01.20.1-forge.jar",
+      "sha256": "9dc3dccd85371a2d064a4b62e8cadf480aae2dad8435deaebce60df471aaea8a",
+      "bytes": 711494,
+      "mods": [
+        {
+          "id": "cosycritters",
+          "version": "0.2.0",
+          "container": "cosycritters-0.2.01.20.1-forge.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "CreativeCore_FORGE_v2.12.32_mc1.20.1.jar",
+      "sha256": "3d2271f7d9d2e32fca46d19f3b6ab4372d30e0ea3eb26c809c23366e8d503e16",
+      "bytes": 1158417,
+      "mods": [
+        {
+          "id": "creativecore",
+          "version": "2.12.32",
+          "container": "CreativeCore_FORGE_v2.12.32_mc1.20.1.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "cupboard-1.20.1-2.7.jar",
+      "sha256": "63a1b6e8e9cffd53f283fae04f64b8d63dcaaa99fe0e383bb664f23ec87d395f",
+      "bytes": 25983,
+      "mods": [
+        {
+          "id": "cupboard",
+          "version": "${file.jarVersion}",
+          "container": "cupboard-1.20.1-2.7.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "dusk-1.20.1-3.6.jar",
+      "sha256": "41a5eb33ce6dfa0af31243b90c39f83f89e1f0facd141be8a0d73e5dc8dafdc4",
+      "bytes": 10324,
+      "mods": [
+        {
+          "id": "dusk",
+          "version": "${file.jarVersion}",
+          "container": "dusk-1.20.1-3.6.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "dynamiclights-1.20.1.2.jar",
+      "sha256": "ccde9eb51e4a56016b8e0d817d4a8afdc7779f25749cc4bdb07166e296853fd7",
+      "bytes": 49564,
+      "mods": [
+        {
+          "id": "dynamiclights",
+          "version": "${file.jarVersion}",
+          "container": "dynamiclights-1.20.1.2.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "elysiumapi-1.20.1-1.1.3.jar",
+      "sha256": "807095e7df50d25d400d07ed8bccca7ab12ea5a28cb8a99e077750ebbb8df765",
+      "bytes": 107624,
+      "mods": [
+        {
+          "id": "elysium_api",
+          "version": "1.1.3",
+          "container": "elysiumapi-1.20.1-1.1.3.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "embeddium-fabric-0.3.19+mc1.20.1.jar",
+      "sha256": "e923a321d8ef4f83d691bc8782f662a15cc703bcffc6361a41f588c1500de644",
+      "bytes": 1399604,
+      "mods": [
+        {
+          "id": "embeddium",
+          "version": "0.3.19+mc1.20.1",
+          "container": "embeddium-fabric-0.3.19+mc1.20.1.jar",
+          "nested": false,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "fabric-api-base",
+          "version": "0.4.30+7abfd51577",
+          "container": "embeddium-fabric-0.3.19+mc1.20.1.jar!/META-INF/jars/fabric-api-base-0.4.30+7abfd51577.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "fabric-block-view-api-v2",
+          "version": "1.0.0+92a0d36777",
+          "container": "embeddium-fabric-0.3.19+mc1.20.1.jar!/META-INF/jars/fabric-block-view-api-v2-1.0.0+92a0d36777.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "fabric-renderer-api-v1",
+          "version": "3.2.0+39a511ba77",
+          "container": "embeddium-fabric-0.3.19+mc1.20.1.jar!/META-INF/jars/fabric-renderer-api-v1-3.2.0+39a511ba77.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "fabric-renderer-indigo",
+          "version": "1.5.0+39a511ba77",
+          "container": "embeddium-fabric-0.3.19+mc1.20.1.jar!/META-INF/jars/fabric-renderer-indigo-1.5.0+39a511ba77.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "fabric-rendering-data-attachment-v1",
+          "version": "0.3.36+92a0d36777",
+          "container": "embeddium-fabric-0.3.19+mc1.20.1.jar!/META-INF/jars/fabric-rendering-data-attachment-v1-0.3.36+92a0d36777.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "fabric-rendering-fluids-v1",
+          "version": "3.0.27+b3afc78b77",
+          "container": "embeddium-fabric-0.3.19+mc1.20.1.jar!/META-INF/jars/fabric-rendering-fluids-v1-3.0.27+b3afc78b77.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "fabric-resource-loader-v0",
+          "version": "0.11.9+132c48c177",
+          "container": "embeddium-fabric-0.3.19+mc1.20.1.jar!/META-INF/jars/fabric-resource-loader-v0-0.11.9+132c48c177.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "indium",
+          "version": "1.99.99",
+          "container": "embeddium-fabric-0.3.19+mc1.20.1.jar!/META-INF/jars/indium.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "sodium",
+          "version": "0.5.8",
+          "container": "embeddium-fabric-0.3.19+mc1.20.1.jar!/META-INF/jars/sodium.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        }
+      ]
+    },
+    {
+      "file": "entityculling-forge-1.10.4-mc1.20.1.jar",
+      "sha256": "6c9cd1b50c965c67e69233d5450121f3ec0fcfa3b312aef7a8cb90682f6b1fd7",
+      "bytes": 1590222,
+      "mods": [
+        {
+          "id": "entityculling",
+          "version": "1.10.4",
+          "container": "entityculling-forge-1.10.4-mc1.20.1.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "transition",
+          "version": "1.0.21",
+          "container": "entityculling-forge-1.10.4-mc1.20.1.jar!/META-INF/jars/TRansition-1.0.21-1.20.1-forge-SNAPSHOT.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "trender",
+          "version": "1.0.15",
+          "container": "entityculling-forge-1.10.4-mc1.20.1.jar!/META-INF/jars/TRender-1.0.15-1.20.1-forge-SNAPSHOT.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "explodee-1.0-1.20.1.jar",
+      "sha256": "006e5a27b9cd1e169360b2f4835e95fedea70b924719433444e1bc7a81c29561",
+      "bytes": 1382988,
+      "mods": [
+        {
+          "id": "explodee",
+          "version": "1.0",
+          "container": "explodee-1.0-1.20.1.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "explodee",
+          "version": "1.0",
+          "container": "explodee-1.0-1.20.1.jar",
+          "nested": false,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "mixinextras",
+          "version": "0.5.0-beta.3",
+          "container": "explodee-1.0-1.20.1.jar!/META-INF/jars/fabric-mixinextras-fabric-0.5.0-beta.3.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "mixinsquared",
+          "version": "0.2.0",
+          "container": "explodee-1.0-1.20.1.jar!/META-INF/jars/fabric-mixinsquared-fabric-0.2.0.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "mixinextras",
+          "version": "0.5.0-beta.3",
+          "container": "explodee-1.0-1.20.1.jar!/META-INF/jars/forge-mixinextras-forge-0.5.0-beta.3.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "fabric-api-0.92.6+1.11.14+1.20.1.jar",
+      "sha256": "9b140af437581d32e5ee17d20f8fe882000e6a34cba85c152ae5bccc9570cc03",
+      "bytes": 3065813,
+      "mods": [
+        {
+          "id": "fabric_api",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "mixinextras",
+          "version": "0.4.1",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/mixinextras-forge-0.4.1.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_transitive_access_wideners_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-transitive-access-wideners-v1-4.3.2+1880499877.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_transfer_api_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-transfer-api-v1-3.3.6+631c9cd677.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_sound_api_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-sound-api-v1-1.0.14+4f23bd8477.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_screen_handler_api_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-screen-handler-api-v1-1.3.33+561530ec77.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_screen_api_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-screen-api-v1-2.0.9+45a670a577.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_resource_loader_v0",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-resource-loader-v0-0.11.12+4b4151c077.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_resource_conditions_api_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-resource-conditions-api-v1-2.3.9+996d00b277.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_rendering_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-rendering-v1-3.0.9+66e9a48f77.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_rendering_fluids_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-rendering-fluids-v1-3.0.29+4ac5e37a77.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_rendering_data_attachment_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-rendering-data-attachment-v1-0.3.39+a6081afc77.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_renderer_indigo",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-renderer-indigo-1.5.3+b5b2da4177.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_renderer_api_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-renderer-api-v1-3.2.2+cf68abbe77.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_registry_sync_v0",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-registry-sync-v0-2.3.6+1c0ea72177.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_recipe_api_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-recipe-api-v1-1.0.24+514a076577.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_particles_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-particles-v1-1.1.3+78e1ecb877.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_object_builder_api_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-object-builder-api-v1-11.1.5+f8c414ce77.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_networking_api_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-networking-api-v1-1.3.14+fb7c822677.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_models_v0",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-models-v0-0.4.3+7c3892a477.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_model_loading_api_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-model-loading-api-v1-1.0.4+6274ab9d77.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_mining_level_api_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-mining-level-api-v1-2.1.52+561530ec77.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_message_api_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-message-api-v1-5.1.10+52cc178c77.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_loot_api_v2",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-loot-api-v2-1.2.3+eb28f93e77.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_lifecycle_events_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-lifecycle-events-v1-2.2.23+afab492177.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_key_binding_api_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-key-binding-api-v1-1.0.38+561530ec77.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_item_group_api_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-item-group-api-v1-4.0.14+c9161c2d77.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_item_api_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-item-api-v1-2.1.29+4d0bbcfa77.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_game_rule_api_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-game-rule-api-v1-1.0.41+683d4da877.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_events_interaction_v0",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-events-interaction-v0-0.6.5+0f26153f77.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_entity_events_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-entity-events-v1-1.6.1+4ca7515277.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_dimensions_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-dimensions-v1-2.1.55+8005d10d77.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_data_generation_api_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-data-generation-api-v1-12.3.7+369cb3a477.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_data_attachment_api_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-data-attachment-api-v1-1.0.2+30ef839e77.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_convention_tags_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-convention-tags-v1-1.5.6+fa3d1c0177.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_content_registries_v0",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-content-registries-v0-4.0.13+a670df1e77.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_command_api_v2",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-command-api-v2-2.2.14+561530ec77.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_command_api_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-command-api-v1-1.2.35+f71b366f77.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_client_tags_api_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-client-tags-api-v1-1.1.3+5d6761b877.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_blockrenderlayer_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-blockrenderlayer-v1-1.1.42+1d0da21e77.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_block_view_api_v2",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-block-view-api-v2-1.0.3+53347ba977.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_block_api_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-block-api-v1-1.0.12+0e6cb7f777.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_biome_api_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-biome-api-v1-13.0.14+dc36698e77.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_api_lookup_api_v1",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-api-lookup-api-v1-1.6.37+67f9824077.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fabric_api_base",
+          "version": "${file.jarVersion}",
+          "container": "fabric-api-0.92.6+1.11.14+1.20.1.jar!/META-INF/jarjar/fabric-api-base-0.4.32+ef105b4977.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "FallingTree-1.20.1-4.3.4.jar",
+      "sha256": "5fb64717c368c2759e768873424a46ee5c40076600feadaac5403ca197aebe0f",
+      "bytes": 420179,
+      "mods": [
+        {
+          "id": "fallingtree",
+          "version": "4.3.4",
+          "container": "FallingTree-1.20.1-4.3.4.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "fallingtree",
+          "version": "4.3.4",
+          "container": "FallingTree-1.20.1-4.3.4.jar",
+          "nested": false,
+          "format": "fabric.mod.json"
+        }
+      ]
+    },
+    {
+      "file": "ferritecore-6.0.1-forge-1.20.1.jar",
+      "sha256": "9c2c9396a49e796d88497758caa4637d2bcbb433c318e2dd9cebcffbaf0f6c54",
+      "bytes": 123034,
+      "mods": [
+        {
+          "id": "ferritecore",
+          "version": "${file.jarVersion}",
+          "container": "ferritecore-6.0.1-forge-1.20.1.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "ForgeConfigAPIPort-v8.0.2-1.20.1-Fabric.jar",
+      "sha256": "5ccccdd51341de19d85afce9d12fff7e340aefcce5acd4dcad4f9cb997ae5f56",
+      "bytes": 397239,
+      "mods": [
+        {
+          "id": "forgeconfigapiport",
+          "version": "8.0.2",
+          "container": "ForgeConfigAPIPort-v8.0.2-1.20.1-Fabric.jar",
+          "nested": false,
+          "format": "fabric.mod.json"
+        }
+      ]
+    },
+    {
+      "file": "geckolib-forge-1.20.1-4.7.jar",
+      "sha256": "bce8ed8bd22fc1c673c2d64dbd89c2e4922958c46bd2dad4ad43a69b0dc3924a",
+      "bytes": 1004043,
+      "mods": [
+        {
+          "id": "geckolib",
+          "version": "4.7",
+          "container": "geckolib-forge-1.20.1-4.7.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "gigeresque-connector-1.20.1-0.5.65.jar",
+      "sha256": "15205bf519b9409c41a3b15ba79ff4d7c833da67a6fb8086c8b3b5883be9b777",
+      "bytes": 2994050,
+      "mods": [
+        {
+          "id": "gigeresque",
+          "version": "0.5.65",
+          "container": "gigeresque-connector-1.20.1-0.5.65.jar",
+          "nested": false,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "bettercrawling",
+          "version": "1.0.101",
+          "container": "gigeresque-connector-1.20.1-0.5.65.jar!/META-INF/jars/better-crawling-fabric-1.20.1-1.0.101.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "com_github_llamalad7_mixinextras",
+          "version": "0.2.2",
+          "container": "gigeresque-connector-1.20.1-0.5.65.jar!/META-INF/jars/better-crawling-fabric-1.20.1-1.0.101.jar!/META-INF/jars/mixinextras-fabric-0.2.2.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        }
+      ]
+    },
+    {
+      "file": "gravestone-forge-1.20.1-1.0.35.jar",
+      "sha256": "3d31bd224bc1f9055c502cf675416ae8046dbc15bf2db6627e26a032da437e85",
+      "bytes": 317181,
+      "mods": [
+        {
+          "id": "gravestone",
+          "version": "1.20.1-1.0.35",
+          "container": "gravestone-forge-1.20.1-1.0.35.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "harmony_symbiotic_ascension-1.0.4-forge-1.20.1.jar",
+      "sha256": "eaaca7d413664097b9a246ea1c3bfcd1c2dc4e303742b1383ecef793e749087e",
+      "bytes": 2953200,
+      "mods": [
+        {
+          "id": "harmony_symbiotic_ascension",
+          "version": "1.0.4",
+          "container": "harmony_symbiotic_ascension-1.0.4-forge-1.20.1.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "hybrid_vx-1.0.3-1.20.1.jar",
+      "sha256": "f0fe28a551878bc7e8c37380f209ba9df37f46af0739a0c6b01bf1206556489d",
+      "bytes": 9294820,
+      "mods": [
+        {
+          "id": "hybrid_vx",
+          "version": "1.0.3",
+          "container": "hybrid_vx-1.0.3-1.20.1.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "ImmediatelyFast-Forge-1.5.3-1.20.4.jar",
+      "sha256": "52c617d4d289f919ac574315688192046b52e9b6d080b983e05fe767970e4ce3",
+      "bytes": 426980,
+      "mods": [
+        {
+          "id": "immediatelyfast",
+          "version": "1.5.3+1.20.4",
+          "container": "ImmediatelyFast-Forge-1.5.3-1.20.4.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "mixinextras",
+          "version": "0.3.6",
+          "container": "ImmediatelyFast-Forge-1.5.3-1.20.4.jar!/META-INF/jars/mixinextras-forge-0.3.6.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "improvedmobs-1.20.1-1.13.6-forge.jar",
+      "sha256": "5776cfe4dce3113d8967e7e0574d05531e54b5a14093ca67a804d68a51081753",
+      "bytes": 335525,
+      "mods": [
+        {
+          "id": "improvedmobs",
+          "version": "1.20.1-1.13.6",
+          "container": "improvedmobs-1.20.1-1.13.6-forge.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "ItemPhysic_FORGE_v1.8.9_mc1.20.1.jar",
+      "sha256": "54a13e71c8cc5471fb32bc58d8a4732936c3eedbf7acf446deab5e38ebe69e5f",
+      "bytes": 54884,
+      "mods": [
+        {
+          "id": "itemphysic",
+          "version": "1.8.9",
+          "container": "ItemPhysic_FORGE_v1.8.9_mc1.20.1.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "itemphysic",
+          "version": "1.8.9",
+          "container": "ItemPhysic_FORGE_v1.8.9_mc1.20.1.jar",
+          "nested": false,
+          "format": "fabric.mod.json"
+        }
+      ]
+    },
+    {
+      "file": "jadens-nether-expansion-2.3.5.jar",
+      "sha256": "97c9c1271c3f551663592b689771e45d63098e674899596d693641b82ecf5ccb",
+      "bytes": 23488061,
+      "mods": [
+        {
+          "id": "netherexp",
+          "version": "2.3.5",
+          "container": "jadens-nether-expansion-2.3.5.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "mixinextras",
+          "version": "0.4.1",
+          "container": "jadens-nether-expansion-2.3.5.jar!/META-INF/jarjar/mixinextras-forge-0.4.1.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "lithostitched-forge-1.20.1-1.4.11.jar",
+      "sha256": "c19a5a36c0e6cb3782cf7ca5b9648fb1bce5fc41fd737bed423a1f4971bccf75",
+      "bytes": 476347,
+      "mods": [
+        {
+          "id": "lithostitched",
+          "version": "1.4.11",
+          "container": "lithostitched-forge-1.20.1-1.4.11.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "mobdismembermentfabric-1.20.1-1.1.0.jar",
+      "sha256": "711d7ff0e5ef1ef9711e405b66028601efd45698badda5450ccc7bdc5dac8c0f",
+      "bytes": 33145,
+      "mods": [
+        {
+          "id": "mobdismemberment",
+          "version": "1.20.1-1.1.0",
+          "container": "mobdismembermentfabric-1.20.1-1.1.0.jar",
+          "nested": false,
+          "format": "fabric.mod.json"
+        }
+      ]
+    },
+    {
+      "file": "modernfix-forge-5.26.2-mc1.20.1.jar",
+      "sha256": "e9f00f787a78a976b8493eafeee63ff08fadb31bcb0a1e938d7b940d17ac70ae",
+      "bytes": 826829,
+      "mods": [
+        {
+          "id": "modernfix",
+          "version": "5.26.2+mc1.20.1",
+          "container": "modernfix-forge-5.26.2-mc1.20.1.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "mixinextras",
+          "version": "0.4.1",
+          "container": "modernfix-forge-5.26.2-mc1.20.1.jar!/META-INF/jarjar/mixinextras-forge-0.4.1.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "nocreeperexplosion-1.20.x-1.0.1.jar",
+      "sha256": "3817904223cec5bf68b3ae3cdfe41b03e2f3c9b07375e34a0c64651caed56933",
+      "bytes": 4533,
+      "mods": [
+        {
+          "id": "nocreeperexplosion",
+          "version": "1.20.x-1.0.1",
+          "container": "nocreeperexplosion-1.20.x-1.0.1.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "nyfsspiders-forge-1.20.1-2.1.1.jar",
+      "sha256": "a82e51c76eb0333975bbe8f0cc65b7b1880c93ab826364751f7b0ebe71a74c85",
+      "bytes": 178046,
+      "mods": [
+        {
+          "id": "nyfsspiders",
+          "version": "2.1.1",
+          "container": "nyfsspiders-forge-1.20.1-2.1.1.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "oculus-mc1.20.1-1.8.0 (2).jar",
+      "sha256": "0945df0cba0f62b3901dd80c3268e5311b770ece78c78037a45db12ac0425fef",
+      "bytes": 2851119,
+      "mods": [
+        {
+          "id": "oculus",
+          "version": "1.8.0",
+          "container": "oculus-mc1.20.1-1.8.0 (2).jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "polytone-1.20-3.5.20.jar",
+      "sha256": "ff968d123df2bef4656364c071ca07cbaff7540a0e6e60b2a105a393c1794dfd",
+      "bytes": 1162109,
+      "mods": [
+        {
+          "id": "polytone",
+          "version": "1.20-3.5.20",
+          "container": "polytone-1.20-3.5.20.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "mixinextras",
+          "version": "0.4.0",
+          "container": "polytone-1.20-3.5.20.jar!/META-INF/jars/mixinextras-forge-0.4.0.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "SmartBrainLib-forge-1.20.1-1.13.jar",
+      "sha256": "b9626dc4aff7dbac36df1220a0b69166fc8abec6040180be765b7718f8c11496",
+      "bytes": 344790,
+      "mods": [
+        {
+          "id": "smartbrainlib",
+          "version": "1.13",
+          "container": "SmartBrainLib-forge-1.20.1-1.13.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "sophisticatedbackpacks-1.20.1-3.24.58.1917.jar",
+      "sha256": "f8d2d9f34cb0a47543422fb481f4bca87da7c36b9da5b948e93740a47c12095c",
+      "bytes": 1129302,
+      "mods": [
+        {
+          "id": "sophisticatedbackpacks",
+          "version": "3.24.58.1917",
+          "container": "sophisticatedbackpacks-1.20.1-3.24.58.1917.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "sophisticatedcore-1.20.1-1.3.55.2031.jar",
+      "sha256": "99f9c2aa11bf33f4d637c6b12f062b618a1280399541a375efbb07cc5cac7b57",
+      "bytes": 1606240,
+      "mods": [
+        {
+          "id": "sophisticatedcore",
+          "version": "1.3.55.2031",
+          "container": "sophisticatedcore-1.20.1-1.3.55.2031.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "tectonic-3.0.17-forge-1.20.1.jar",
+      "sha256": "c6de479b27cf090510de3f029918afc9fe17226981bd703e0002f7a25f4d8969",
+      "bytes": 322575,
+      "mods": [
+        {
+          "id": "tectonic",
+          "version": "3.0.17",
+          "container": "tectonic-3.0.17-forge-1.20.1.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "tenshilib-1.20.1-1.7.6-forge.jar",
+      "sha256": "a2dbd9d78382d16ef67d4100b1cb390d43b4b3c85ea9770e53cefa7ddf9947d8",
+      "bytes": 465737,
+      "mods": [
+        {
+          "id": "tenshilib",
+          "version": "1.20.1-1.7.6",
+          "container": "tenshilib-1.20.1-1.7.6-forge.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "the_afterdark-1.20.1-forge-1.0.3.1.jar",
+      "sha256": "ca55188f9735edf12310126a2c985e419346bbe55a6cf23809da25a4f31e2227",
+      "bytes": 299640,
+      "mods": [
+        {
+          "id": "the_afterdark",
+          "version": "1.0.3.1",
+          "container": "the_afterdark-1.20.1-forge-1.0.3.1.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "tl_skin_cape_forge_1.20_1.20.1-1.32.jar",
+      "sha256": "b7d7c81ecc057a6b00977380d86c0b1730067f7403dca50c88d6aee98ca6aefa",
+      "bytes": 715179,
+      "mods": [
+        {
+          "id": "tlskincape",
+          "version": "1.32",
+          "container": "tl_skin_cape_forge_1.20_1.20.1-1.32.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "ultracraft-1.20.1-2.2.2.jar",
+      "sha256": "35b7e98c65634ebf5b30aafdba1445f4e71fcea926adaa108c4250f93028aa4c",
+      "bytes": 118116763,
+      "mods": [
+        {
+          "id": "ultracraft",
+          "version": "1.20.1-2.2.2",
+          "container": "ultracraft-1.20.1-2.2.2.jar",
+          "nested": false,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "mm",
+          "version": "2.3",
+          "container": "ultracraft-1.20.1-2.2.2.jar!/META-INF/jars/Fabric-ASM-v2.3.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "azurelib",
+          "version": "2.0.6",
+          "container": "ultracraft-1.20.1-2.2.2.jar!/META-INF/jars/azurelib-fabric-1.20.1-2.0.6.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "cardinal-components-base",
+          "version": "5.2.2",
+          "container": "ultracraft-1.20.1-2.2.2.jar!/META-INF/jars/cardinal-components-base-5.2.2.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "cardinal-components-entity",
+          "version": "5.2.2",
+          "container": "ultracraft-1.20.1-2.2.2.jar!/META-INF/jars/cardinal-components-entity-5.2.2.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "cardinal-components-level",
+          "version": "5.2.2",
+          "container": "ultracraft-1.20.1-2.2.2.jar!/META-INF/jars/cardinal-components-level-5.2.2.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "cardinal-components-world",
+          "version": "5.2.2",
+          "container": "ultracraft-1.20.1-2.2.2.jar!/META-INF/jars/cardinal-components-world-5.2.2.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "cloth-config",
+          "version": "11.0.99",
+          "container": "ultracraft-1.20.1-2.2.2.jar!/META-INF/jars/cloth-config-fabric-11.0.99.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "cloth-basic-math",
+          "version": "0.6.1",
+          "container": "ultracraft-1.20.1-2.2.2.jar!/META-INF/jars/cloth-config-fabric-11.0.99.jar!/META-INF/jars/basic-math-0.6.1.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "goop",
+          "version": "1.20.x-0.3",
+          "container": "ultracraft-1.20.1-2.2.2.jar!/META-INF/jars/goop-fabric-1.20.x-v0.3.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        },
+        {
+          "id": "player-animator",
+          "version": "1.0.2-rc1+1.20",
+          "container": "ultracraft-1.20.1-2.2.2.jar!/META-INF/jars/player-animation-lib-fabric-1.0.2-rc1+1.20.jar",
+          "nested": true,
+          "format": "fabric.mod.json"
+        }
+      ]
+    },
+    {
+      "file": "voicechat-forge-1.20.1-2.6.18.jar",
+      "sha256": "bd677c153b140263c007de7e06545dbd1cdd1084812fd02241db8ba5c5055b3f",
+      "bytes": 4903917,
+      "mods": [
+        {
+          "id": "voicechat",
+          "version": "1.20.1-2.6.18",
+          "container": "voicechat-forge-1.20.1-2.6.18.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "voicechat_api",
+          "version": "2.6.13",
+          "container": "voicechat-forge-1.20.1-2.6.18.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "xaeroworldmap-forge-1.20.1-1.41.0.jar",
+      "sha256": "7c9d5f29054f8df769b201906e9fe8ad51516a18c60667d220809f3f9019a9ec",
+      "bytes": 1389429,
+      "mods": [
+        {
+          "id": "xaeroworldmap",
+          "version": "1.41.0",
+          "container": "xaeroworldmap-forge-1.20.1-1.41.0.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        },
+        {
+          "id": "xaerolib",
+          "version": "1.1.15",
+          "container": "xaeroworldmap-forge-1.20.1-1.41.0.jar!/META-INF/jarjar/xaerolib-forge-1.20.1-1.1.15.jar",
+          "nested": true,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "yet_another_config_lib_v3-3.6.61.20.1-forge.jar",
+      "sha256": "bd05da3d9df29b914165583f1c6dfd918a138996447ff32c0418329824027a8f",
+      "bytes": 1105891,
+      "mods": [
+        {
+          "id": "yet_another_config_lib_v3",
+          "version": "3.6.6+1.20.1-forge",
+          "container": "yet_another_config_lib_v3-3.6.61.20.1-forge.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "YungsApi-1.20-Forge-4.0.6.jar",
+      "sha256": "101c30d01d0cf9d86190f578eb1e43bd06b64092e95662a00ef52946f472c7b1",
+      "bytes": 370524,
+      "mods": [
+        {
+          "id": "yungsapi",
+          "version": "1.20-Forge-4.0.6",
+          "container": "YungsApi-1.20-Forge-4.0.6.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "YungsBetterCaves-1.20.1-Forge-2.0.5.jar",
+      "sha256": "bd1e07e03626ad851e7b84e5a8a6ecdd976f7e923a3e56df69c6b6e906e7389e",
+      "bytes": 401492,
+      "mods": [
+        {
+          "id": "bettercaves",
+          "version": "1.20.1-Forge-2.0.5",
+          "container": "YungsBetterCaves-1.20.1-Forge-2.0.5.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    },
+    {
+      "file": "zombieawareness-1.20.1-1.13.1.jar",
+      "sha256": "4f5104f7d29e1d065364d2483885f3751da2bef09a734cead2fce81c82c46586",
+      "bytes": 291139,
+      "mods": [
+        {
+          "id": "zombieawareness",
+          "version": "${file.jarVersion}",
+          "container": "zombieawareness-1.20.1-1.13.1.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ]
+    }
+  ],
+  "excluded": [
+    {
+      "file": "cave_dweller-1.20.1-1.1.0.jar",
+      "sha256": "5a6aa8bd969f30b8ef04885bc5f2bf02e1ea8bc207a957a985b17cea3f73981a",
+      "bytes": 37404172,
+      "mods": [
+        {
+          "id": "cave_dweller",
+          "version": "1.1.0",
+          "container": "cave_dweller-1.20.1-1.1.0.jar",
+          "nested": false,
+          "format": "META-INF/mods.toml"
+        }
+      ],
+      "reason": "Duplicate mod ID; user selected 1.6.4"
+    }
+  ],
+  "bridge": [
+    {
+      "file": "nocontent-bridge-forge1201-client-0.1.0.jar",
+      "sha256": "a51d942f533965b047669579ba3f76568727c835e9165355aa08dc7ce0bcfdae"
+    },
+    {
+      "file": "nocontent-bridge-forge1201-companion-0.1.0.jar",
+      "sha256": "c87eee86b2e2e4084f2ae54d26773e35b8c78ac10cb14b92a9960facbfa1415f"
+    },
+    {
+      "file": "nocontent-bridge-forge1201-packcompat-0.1.0.jar",
+      "sha256": "ffbf8329d1091a6ec376c75d2b4eb46823c68c729105fca07c36e9a535524a04"
+    }
+  ]
+}

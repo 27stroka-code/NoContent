@@ -1,0 +1,17 @@
+# Ход реализации
+
+1. Аудит завершён: см. 01-AUDIT.md. Отдельного native GI в движке нет.
+2. Архитектура выбрана: пространственные пробы + software BVH worker; см. 02-ARCHITECTURE.md.
+3. Статический prototype: triangle BVH, прямое освещение в точках пересечения и diffuse bounce; SH2 irradiance + directional moments. Headless проверка красного отражения: R=2.523, G=B=1.232. Тест выключенного света получает строго нулевой GI без ambient.
+4. Динамика: immutable revision snapshots, регион изменения геометрии, полный сброс при смене света, отмена устаревших uploads. Native адаптер видит все room/prefab Shapes, включая off-screen/chunk-hidden; физические colliders для света не используются.
+5. Temporal: ограниченное накопление SH (до 0.92 history weight), сброс изменившихся областей, вне области — приоритетное обновление с заменой истории. Angular filtering distance moments и bilinear moment lookup исправляют ошибочное отсечение скользящих лучей у пола. Headless стена толщиной 4 см: irradiance front=4.214, behind=0.0000254.
+6. Lua: добавлены owner-scoped point lights `nc.world.set_light/remove_light`, capability world_lighting, validation/range/intensity/resource limits, cleanup on unload. Готовятся проверки настоящего Lua spawn/move/material/remove и световых переходов в работающем renderer.
+7. Пресеты Off–Ultra, настройки запуска, очередь worker, GPU timestamps (GL/VK), DXGI current-process local-video-memory usage и точный размер GI atlas. Первое GL сравнение на прежней версии nearest moment lookup: Medium 3.277 ms world GPU против Off 0.197 ms; это предварительные измерения, окончательная версия проверяется отдельно.
+8. GL: реальная белая комната с Lua-красной панелью: 192/192 probes, floor irradiance [0.9044,0.01807,0.01709]; capture сохранён в docs/evidence/world-gi. Vulkan shaders скомпилированы и прошли spirv-val; runtime проверка выполняется.
+9. Итог: общая реализация запущена на GL и Vulkan, пройдены A/B/C/D/E, 8 CTest на каждом backend и 12 проверок чистого переносимого пакета (menu/Jolt/events/sandbox/ULTRAKILL/25 m lighting). Все пять пресетов проверены в native runtime: Off/Medium на обоих backend, Low/High на GL, Ultra на Vulkan. В 25-метровом кубе 1728/1728 валидных проб; GI atlas 2.109 MiB; измеренный GPU delta Medium/Off ≈1.54 ms GL и ≈1.55 ms Vulkan на RTX 3060. Полные условия и данные: 04-VALIDATION.md.
+
+GPU profiler переведён с одного world pass на весь stacked render-frame. Для Vulkan command buffer открывается штатной функцией Sokol до первой timestamp; это исправило отсутствие early-frame query results в Off. Query readback неблокирующий, ожидание GPU допускается только при освобождении query pool на shutdown.
+
+В runtime test исправлена точка измерения на потолке: центральная точка находилась внутри корпуса светильника и закономерно отсекалась на более плотных сетках. Финальная проверка берёт поверхность в стороне от корпуса. Результаты не подменялись ambient-подсветкой.
+
+Публикация: обновлены `C:/NoContent-Portable/NoContent/NoContent.exe`, Vulkan executable, восемь lit SDAT и документация. Оба executable совпадают по SHA256 с проверенными Release builds; готовая папка дополнительно прошла оба native smoke. Пересобран чистый `C:/NoContent-Portable/NoContent.zip`: 158 entries, 12837471 bytes; payload без самого manifest — 27087188 bytes. Исходники, логи, SDK, probe dumps и тестовый Lua fixture в архив не вошли. Предыдущая версия сохранена в `C:/NoContent-backups/world-gi-20261017/ready-before/`.

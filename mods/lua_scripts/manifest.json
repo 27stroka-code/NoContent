@@ -1,0 +1,10 @@
+{
+  "id": "lua_scripts",
+  "version": "0.1.0",
+  "apiVersion": 1,
+  "dependencies": [],
+  "clientEntry": "client/main.lua",
+  "content": [],
+  "name": "Lua Scripts",
+  "description": "Catalog example; no active gameplay."
+}

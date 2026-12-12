@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "events": [
+    {"id": "impact", "label": "Impact", "mode": "event"},
+    {"id": "thermal", "label": "Temperature", "mode": "state"}
+  ],
+  "metrics": [
+    {"id":"impulse","label":"Normal impulse","field":"normal_impulse","unit":"N s","min":0,"max":100,"events":["impact"]},
+    {"id":"angle","label":"Angle to vertical","unit":"deg","min":0,"max":90,"events":["impact"]},
+    {"id":"speed","label":"Normal speed","field":"normal_speed","unit":"m/s","min":0,"max":15,"events":["impact"]},
+    {"id":"energy","label":"Impact energy","field":"relative_energy","unit":"J","min":0,"max":500,"events":["impact"]},
+    {"id":"force","label":"Average force","field":"average_force","unit":"N","min":0,"max":6000,"events":["impact"]},
+    {"id":"temperature","label":"Temperature","field":"temperature_k","unit":"K","min":273,"max":573,"events":["thermal"]},
+    {"id":"tangent_speed","label":"Slip speed","field":"tangent_speed","unit":"m/s","min":0,"max":15,"events":["impact"]},
+    {"id":"reduced_mass","label":"Reduced mass","field":"reduced_mass","unit":"kg","min":0,"max":100,"events":["impact"]},
+    {"id":"damage_energy","label":"Energy available to damage","field":"damage_energy_available","unit":"J","min":0,"max":500,"events":["impact"]},
+    {"id":"impulse_estimated","label":"Estimated impulse flag","field":"impulse_estimated","unit":"0 or 1","min":0,"max":1,"events":["impact"]},
+    {"id":"contact_points","label":"Contact point count","field":"contact_points","unit":"points","min":0,"max":8,"events":["impact"]},
+    {"id":"momentum_change","label":"Step momentum change","field":"aggregate_step_momentum_change","unit":"kg m/s","min":0,"max":100,"events":["impact"]},
+    {"id":"contact_x","label":"World contact X","field":"x","unit":"m","min":-10,"max":10,"events":["impact"]},
+    {"id":"contact_y","label":"World contact Y","field":"y","unit":"m","min":-10,"max":10,"events":["impact"]},
+    {"id":"contact_z","label":"World contact Z","field":"z","unit":"m","min":-10,"max":10,"events":["impact"]},
+    {"id":"normal_x","label":"World normal X","field":"contact_normal_x","unit":"ratio","min":-1,"max":1,"events":["impact"]},
+    {"id":"normal_y","label":"World normal Y","field":"contact_normal_y","unit":"ratio","min":-1,"max":1,"events":["impact"]}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "id":"signal_pod", "name":"Signal Pod", "version":"1.0.0", "apiVersion":1,
+  "dependencies":[], "clientEntry":"client/main.lua",
+  "content":["signal_pod.beacon","signal_pod.dock","signal_pod.parked"],
+  "capabilities":["visual_only_prefabs","physics_models","session_files"],
+  "controls":"G — drop the beacon again"
+}

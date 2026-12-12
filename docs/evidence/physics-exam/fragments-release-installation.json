@@ -1,0 +1,115 @@
+{
+  "feature": "physics_exam 0.3.0: concrete fragments/dust and delayed wood release",
+  "date": "2026-10-28T17:33:00.861164",
+  "backup": "C:\\NoContent-backups\\physics-exam-fragments-release-20261028-173300",
+  "userdata_modified": false,
+  "enabled_mods_modified": false,
+  "doriax_modified": false,
+  "verification": [
+    "Release GL/VK build",
+    "Physics Lib + Materials Lib CTests GL/VK",
+    "isolated native GL/VK: delayed N, large+8 small fragments, dust, transitions"
+  ],
+  "files": [
+    {
+      "path": "NoContent.exe",
+      "bytes": 7655936,
+      "sha256": "DCF0B4AA58BDAA4902AF8AD0F3755D867F2176D963B22C491A3B48CDCEEEBD5B"
+    },
+    {
+      "path": "renderers\\vulkan\\NoContent.exe",
+      "bytes": 7673856,
+      "sha256": "903A0DE4B0772E5C3E1AAEF81F91739643AAD8215CB5659B2AF5ECA513AE37B1"
+    },
+    {
+      "path": "mods\\physics_exam\\client\\main.lua",
+      "bytes": 14147,
+      "sha256": "6C23FE7473CAF8FD83520BBA8AB104D038B330D20C75759C40985361A4CB1C15"
+    },
+    {
+      "path": "mods\\physics_exam\\manifest.json",
+      "bytes": 1167,
+      "sha256": "62173C1D1E38BA968CA47D4D8CCEBBBE20FAE939078CDF925B4CDC10E7E261CB"
+    },
+    {
+      "path": "mods\\physics_exam\\README.md",
+      "bytes": 6110,
+      "sha256": "D129C7AE972E87A8CB8B610EAF869CC06B1F77B95CE4A5FC834FEE630526DB32"
+    },
+    {
+      "path": "mods\\physics_exam\\server\\prefabs.json",
+      "bytes": 6738,
+      "sha256": "9CF322B46851DE6E951FF4553DDC1198B915B9D7E0193D2DEEC526D690A2D542"
+    },
+    {
+      "path": "mods\\physics_exam\\server\\worlds.json",
+      "bytes": 207,
+      "sha256": "B654C9B6B3DF380305C5CC3F208B1913A9249A07E6AE2A722A3A541042A678F1"
+    },
+    {
+      "path": "mods\\physics_exam\\textures\\wood-oak.png",
+      "bytes": 2436772,
+      "sha256": "CAF2D6A58E36F3D2597EC2BA7432EDBE931D4022931F4947D925A5EE4C092419"
+    },
+    {
+      "path": "mods\\physics_exam\\ui\\hud.json",
+      "bytes": 2051,
+      "sha256": "4A4A19220F891117C2CD0D729D22877F7C7CA7F7FABA30B3E296B96EA728745C"
+    },
+    {
+      "path": "docs\\PHYSICS_EXAM.md",
+      "bytes": 6110,
+      "sha256": "D129C7AE972E87A8CB8B610EAF869CC06B1F77B95CE4A5FC834FEE630526DB32"
+    },
+    {
+      "path": "docs\\PHYSICS_LIB.md",
+      "bytes": 16762,
+      "sha256": "1FAB6245BEB7E7EA1A27A56055E4049BBEC7A77D2C0520B4FF4F896293758CBA"
+    },
+    {
+      "path": "docs\\PHYSICS_MODELS.md",
+      "bytes": 18662,
+      "sha256": "FCEA6C4A4E978D04EFDDC09D4578739A4A966C9CCE76B4FEBE19EBAA618899A3"
+    },
+    {
+      "path": "docs\\evidence\\physics-exam\\fragments-release-gl-acceptance.txt",
+      "bytes": 481,
+      "sha256": "CAE99DD9B936813114ED91B297A75D86A46AEAEA41D196055EDAEDA369358CAD"
+    },
+    {
+      "path": "docs\\evidence\\physics-exam\\fragments-release-gl-ctest.log",
+      "bytes": 8197,
+      "sha256": "C8AF6FBA31EB118C212718D0450322441A3860230D8F247AE8B202C33E7999D7"
+    },
+    {
+      "path": "docs\\evidence\\physics-exam\\fragments-release-gl-native.log",
+      "bytes": 545,
+      "sha256": "0FE8A235EF49F736A282E5DBBB5374913730AFE42C689B573EB942B9141FFD04"
+    },
+    {
+      "path": "docs\\evidence\\physics-exam\\fragments-release-vk-acceptance.txt",
+      "bytes": 481,
+      "sha256": "CAE99DD9B936813114ED91B297A75D86A46AEAEA41D196055EDAEDA369358CAD"
+    },
+    {
+      "path": "docs\\evidence\\physics-exam\\fragments-release-vk-ctest.log",
+      "bytes": 8197,
+      "sha256": "813B509483DF5D4B3A2375ADB62DD3EC5C5A90750B54A5EC11BDB8627608A4E1"
+    },
+    {
+      "path": "docs\\evidence\\physics-exam\\fragments-release-vk-native.log",
+      "bytes": 545,
+      "sha256": "40F6819D200396343C4082C62D100E8A1DF1568B7179B7938848DB69D78782E0"
+    },
+    {
+      "path": "docs\\evidence\\physics-exam\\FRAGMENTS_AND_RELEASE_FIX.md",
+      "bytes": 4974,
+      "sha256": "527C4B916D18DDBD77C8DB748F0C2DF43FC784674A486EDFAFE57948CB54FE16"
+    },
+    {
+      "path": "docs\\evidence\\physics-exam\\WOOD_TEXTURE_PROMPT.md",
+      "bytes": 1072,
+      "sha256": "DC977806762FFD4788854663583777B181D4FC8DCC22F8F5AD9020034827EDBA"
+    }
+  ]
+}

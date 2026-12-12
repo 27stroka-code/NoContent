@@ -1,0 +1,2 @@
+PASS FPEI native restart: checkpoint preserved and door remains physically open
+C:\NoContent-build\fpei-native\gl

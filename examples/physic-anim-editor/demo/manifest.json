@@ -1,0 +1,12 @@
+{
+  "id": "physicanim_demo",
+  "name": "PhysicAnim — Cardboard and Clay",
+  "version": "0.1.0",
+  "apiVersion": 1,
+  "clientEntry": "client/main.lua",
+  "dependencies": [],
+  "capabilities": ["physics_models", "materials", "ui_overlay", "camera_control", "input_capture", "session_files", "visual_only_prefabs"],
+  "content": ["physicanim_demo.target", "physicanim_demo.striker", "physicanim_demo.card", "physicanim_demo.clay"],
+  "description": "Two material recipes evaluated from real Jolt impacts. The visible indicators have no colliders.",
+  "controls": "N launches identical strikers. R resets the scene."
+}

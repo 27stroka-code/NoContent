@@ -1,0 +1,20 @@
+{
+  "compute": false,
+  "depth_framebuffer": false,
+  "draw_buffers": 0,
+  "extensions": [],
+  "legacy": false,
+  "max_texture": 0,
+  "reason": "OpenGL capabilities are queried only by the OpenGL executable",
+  "renderer": "Vulkan",
+  "rgba32f_filter": false,
+  "rgba32f_sample": false,
+  "rgba8_framebuffer": false,
+  "shadow_size": 4096,
+  "texture_units": 0,
+  "uniform_block_bytes": 0,
+  "vendor": "",
+  "version": "",
+  "vram_usage_bytes": null,
+  "world_gi": 2
+}

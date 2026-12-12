@@ -1,0 +1,15 @@
+{
+  "backend": "gl",
+  "quality": "ultra",
+  "dynamic": false,
+  "turn": false,
+  "room": 25.0,
+  "frames": 4408,
+  "gpu_frame_mean_ms": 1.8353638662316518,
+  "frame_mean_ms": 3.3852518760195798,
+  "local_video_bytes": 146673664.0,
+  "gi_atlas_bytes": 5242880.0,
+  "traced_rays": 9331412.0,
+  "probes": 4096.0,
+  "fps": 295.3989944097785
+}

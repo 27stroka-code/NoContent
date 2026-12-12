@@ -1,0 +1,43 @@
+{
+  "installed_at": "2026-10-27T16:36:13.204626+03:00",
+  "destination": "C:\\NoContent-Portable\\NoContent",
+  "backup": "C:\\NoContent-backups\\player-avatar-20261027-163612",
+  "changed_files": [
+    "NoContent.exe",
+    "renderers/vulkan/NoContent.exe",
+    "docs/PLAYER_AVATAR.md",
+    "docs/evidence/player-avatar/crouch.png",
+    "docs/evidence/player-avatar/crouch_down.png",
+    "docs/evidence/player-avatar/down.png",
+    "docs/evidence/player-avatar/gl-build.log",
+    "docs/evidence/player-avatar/gl-crouch.log",
+    "docs/evidence/player-avatar/gl-crouch_down.log",
+    "docs/evidence/player-avatar/gl-ctest.log",
+    "docs/evidence/player-avatar/gl-down.log",
+    "docs/evidence/player-avatar/gl-idle.log",
+    "docs/evidence/player-avatar/gl-physics-nocontent-errors.log",
+    "docs/evidence/player-avatar/gl-physics-nocontent.log",
+    "docs/evidence/player-avatar/gl-sandbox-final-nocontent-errors.log",
+    "docs/evidence/player-avatar/gl-sandbox-final-nocontent.log",
+    "docs/evidence/player-avatar/gl-sprint.log",
+    "docs/evidence/player-avatar/gl-walk.log",
+    "docs/evidence/player-avatar/idle.png",
+    "docs/evidence/player-avatar/sprint.png",
+    "docs/evidence/player-avatar/VALIDATION.md",
+    "docs/evidence/player-avatar/vk-build.log",
+    "docs/evidence/player-avatar/vk-crouch-indoors.log",
+    "docs/evidence/player-avatar/vk-ctest.log",
+    "docs/evidence/player-avatar/vk-idle.log",
+    "docs/evidence/player-avatar/vk-physics-final-nocontent-errors.log",
+    "docs/evidence/player-avatar/vk-physics-final-nocontent.log",
+    "docs/evidence/player-avatar/vk-physics-nocontent-errors.log",
+    "docs/evidence/player-avatar/vk-physics-nocontent.log",
+    "docs/evidence/player-avatar/walk.png"
+  ],
+  "binaries": {
+    "NoContent.exe": "35D5A02F802CCF4136C6C985577CE2C47994F0F61B690F3DC2685B0D35893CDA",
+    "renderers/vulkan/NoContent.exe": "4A64ADE46B0E95DD61BB4B63954628F6BAEF4EC2EAE36E3B9F1B929465D117CB"
+  },
+  "session_data_modified": false,
+  "user_mods_modified": false
+}

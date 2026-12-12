@@ -1,0 +1,186 @@
+{
+  "date": "2026-10-29T19:07:43.683422+03:00",
+  "stage": "Physics Lib: delegated spring constraint solver-work measurement; experimental v0",
+  "inspector": "0.6.0",
+  "contact_lab": "0.2.0",
+  "root": "C:\\NoContent-Portable\\NoContent",
+  "backup": "C:\\NoContent-backups\\physics-constraint-work-install-20261029-190743",
+  "files_verified": 32,
+  "files": [
+    {
+      "file": "NoContent.exe",
+      "sha256": "dde97c95066dd6baced1536301c89f70105c2760f05b2ebb3e423c0444fe5308",
+      "bytes": 7828480
+    },
+    {
+      "file": "renderers/vulkan/NoContent.exe",
+      "sha256": "868e630ea5f8e62f7caebc292d6d5f07eb95f37daf14b70d8f9dbd7b68afb069",
+      "bytes": 7844864
+    },
+    {
+      "file": "mods/physics_inspector/manifest.json",
+      "sha256": "5beaf4fdc1c352c6b5f98262bc0ae2459e5eedd33cf7e3060d407fc361c398a8",
+      "bytes": 497
+    },
+    {
+      "file": "mods/physics_inspector/README.md",
+      "sha256": "e3dcea417e9c1dc22b97b9e63d649c1b1bf868c8162eb24552cf97c65867ffc1",
+      "bytes": 5707
+    },
+    {
+      "file": "mods/physics_inspector/client/main.lua",
+      "sha256": "3e487bf17ac2bd1d739cf510d3b6a853990eec4e5cfeb1762b197bcd30fa57fa",
+      "bytes": 15259
+    },
+    {
+      "file": "mods/physics_inspector/textures/inspector.png",
+      "sha256": "79382a347fce2f3eaf1ed62e35e8b8dc4715d30c9da3ace195a522dbd3330627",
+      "bytes": 364
+    },
+    {
+      "file": "mods/physics_contact_lab/manifest.json",
+      "sha256": "5516c0b058f43a0300818ea599fd65844d859f6f600089975c7727e7a20e00f4",
+      "bytes": 686
+    },
+    {
+      "file": "mods/physics_contact_lab/README.md",
+      "sha256": "1b7dfb9d83195c29bbe52e8ffc9ddf12554759eb9a4d7b14494cea98c3a02b2d",
+      "bytes": 1981
+    },
+    {
+      "file": "mods/physics_contact_lab/client/main.lua",
+      "sha256": "2312b6aea0d0fc599c0a8e5fe25416c67e9fd8fe81d105b93f4611188dd6c0f9",
+      "bytes": 5598
+    },
+    {
+      "file": "mods/physics_contact_lab/server/prefabs.json",
+      "sha256": "530b03d88ccd784473712ee0e778cea3b7857351b26b0934f6570a154bf89381",
+      "bytes": 1172
+    },
+    {
+      "file": "mods/physics_contact_lab/server/worlds.json",
+      "sha256": "de5612b8dc5a39a67a53d5fab8b56dc456130adf1065e6293f9a0b428e998f88",
+      "bytes": 179
+    },
+    {
+      "file": "mods/physics_contact_lab/ui/hud.json",
+      "sha256": "df73c74e1cee50886e40f2e8277990fc195fc7a064368b0d7de3004524d62096",
+      "bytes": 2284
+    },
+    {
+      "file": "docs/PHYSICS_CONSTRAINT_WORK.md",
+      "sha256": "7bea25dc2d0cfa599b419f9831c1db64fe43d95f87552c2e4bd7938983a6a443",
+      "bytes": 9855
+    },
+    {
+      "file": "docs/PHYSICS_DEBUG_API.md",
+      "sha256": "195ca71ad6ac33e3570fa304546af436e688dc92466a713950c411da4c703d94",
+      "bytes": 20907
+    },
+    {
+      "file": "docs/PHYSICS_LIB_V1_ROADMAP.md",
+      "sha256": "ab8223e5209dbda7559e27ffde7d44882801aabf6c84587891002d4e912ec359",
+      "bytes": 11388
+    },
+    {
+      "file": "docs/PHYSICS_SPRING_CONTACT.md",
+      "sha256": "4c264091df44543076c5a5e4a779209561056955f464901ddc960d6a6c5a8a1e",
+      "bytes": 9250
+    },
+    {
+      "file": "docs/evidence/physics-constraint-work/constraint-work-gl.png",
+      "sha256": "c941797d0af48174b1c4756bb3ea782c3396d1a66e609d88659ca195ea2ab380",
+      "bytes": 1258526
+    },
+    {
+      "file": "docs/evidence/physics-constraint-work/native-work.csv",
+      "sha256": "f75839c02cad49d06be19cdb765df7466c850872e090fc03eabb15944839bff0",
+      "bytes": 583
+    },
+    {
+      "file": "docs/evidence/physics-constraint-work/VALIDATION.md",
+      "sha256": "9f9aca334fa484b9bd784a47a276e2b687f062d8ecc7d170d553e668fe86f1c5",
+      "bytes": 9162
+    },
+    {
+      "file": "docs/evidence/physics-constraint-work/logs/constraint-work-build-gl.log",
+      "sha256": "dc0181700d7b6d1e95d53b8894fc9728cdb3138f2cb2a08eb11f4d6f1756bca3",
+      "bytes": 5882
+    },
+    {
+      "file": "docs/evidence/physics-constraint-work/logs/constraint-work-build-vk.log",
+      "sha256": "3358b8c5de2cff51017bbb85c3853526273aa9ba68e904a8cce3db7b903df094",
+      "bytes": 7612
+    },
+    {
+      "file": "docs/evidence/physics-constraint-work/logs/constraint-work-contact-regression.log",
+      "sha256": "e9b4fe6a6e19645ea5ab5ce4e4761bd11e3dc0a7ee6251f2981848d15b831c8e",
+      "bytes": 5878
+    },
+    {
+      "file": "docs/evidence/physics-constraint-work/logs/constraint-work-ctest-gl-initial-residual.log",
+      "sha256": "8f45c0dd9202da56261f1531725aacedb5da509298ee66724a5c5a901592a36a",
+      "bytes": 8264
+    },
+    {
+      "file": "docs/evidence/physics-constraint-work/logs/constraint-work-ctest-gl.log",
+      "sha256": "83f81ce1b5cc40f2f33dfdd55984bf4d3fce11bacaacef7e28b952a57df2fdd4",
+      "bytes": 4703
+    },
+    {
+      "file": "docs/evidence/physics-constraint-work/logs/constraint-work-ctest-vk.log",
+      "sha256": "207fb266a7d0248aaea286d3dfc7cfd4492c82a3fa65916cc53ab9b6580b3d73",
+      "bytes": 4703
+    },
+    {
+      "file": "docs/evidence/physics-constraint-work/logs/constraint-work-native-gl.log",
+      "sha256": "366fdb45a1807d70898b24f03d5aa250b89dc89dc0c7acbbc6848039acc0906c",
+      "bytes": 196
+    },
+    {
+      "file": "docs/evidence/physics-constraint-work/logs/constraint-work-native-vk.log",
+      "sha256": "5e374c966e77a3b68052540f68c754bc08081dbc5130a1ae749329e560950eae",
+      "bytes": 196
+    },
+    {
+      "file": "docs/evidence/physics-constraint-work/logs/constraint-work-numerical.log",
+      "sha256": "78eb1d099c52119064d2ba5a0c9ed314002898d973454e3aa4e028a1534123ef",
+      "bytes": 2992
+    },
+    {
+      "file": "docs/evidence/physics-constraint-work/logs/constraint-work-test-rebuild-gl.log",
+      "sha256": "1ed0dd8765b13129e66ea9daffcce7b4b62ddf378b8b3748d91b980d1cbdbcf6",
+      "bytes": 610
+    },
+    {
+      "file": "docs/evidence/physics-constraint-work/logs/constraint-work-test-rebuild-vk.log",
+      "sha256": "0734d08bcaeb5da8cc42cc056f0cd901d14da2ed9739ad5bbf1c3b2c452643ea",
+      "bytes": 610
+    },
+    {
+      "file": "docs/evidence/physics-constraint-work/logs/native-gl-game.log",
+      "sha256": "0fc1138147fc3022aa817b50efd1789fc4a6ae031290605cb077be010767d4ce",
+      "bytes": 4184
+    },
+    {
+      "file": "docs/evidence/physics-constraint-work/logs/native-vk-game.log",
+      "sha256": "abe07ed311c1e27ac61288e6a78161d592000e70abf44ec8c5d22ddf00aa3875",
+      "bytes": 4030
+    }
+  ],
+  "checks": [
+    "Full GL/VK builds exit 0",
+    "38/38 CTest GL and VK",
+    "Raw/wrapped free, contact and broken-chain trajectories match within 1e-6",
+    "Offset rotating body kinetic work closure verified",
+    "Native GL/VK all four cases require real solver/remainder counters and zero budget",
+    "Own OpenGL framebuffer visually inspected",
+    "218 Color API shaders unchanged"
+  ],
+  "limits": [
+    "Spring/distance solver operation work is measured, not microscopic material dissipation",
+    "Remaining contact/CCD/position work is not certified fracture energy",
+    "All joint islands retain limitation 32; break recoil is not added",
+    "Weak hardware/large parallel island cost not certified"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "playground",
+  "name": "Physics Playground",
+  "description": "P creates physical props in front of you; X changes shape, Z clears your props. Different masses, friction and restitution. Works with Interaction Demo and Collision Reaction.",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "dependencies": [],
+  "capabilities": [
+    "world_query"
+  ],
+  "clientEntry": "client/main.lua",
+  "content": [
+    "playground.cube",
+    "playground.ball",
+    "playground.cylinder"
+  ],
+  "settings": [
+    {
+      "id": "max_props",
+      "label": "Maximum props",
+      "type": "number",
+      "min": 1,
+      "max": 24,
+      "default": 12
+    },
+    {
+      "id": "launch_speed",
+      "label": "Initial forward speed (m/s)",
+      "type": "number",
+      "min": 0,
+      "max": 8,
+      "default": 1
+    }
+  ],
+  "controls": "P: spawn | X: shape | Z: clear"
+}

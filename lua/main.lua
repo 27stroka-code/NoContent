@@ -1,0 +1,2 @@
+-- Doriax automatic Lua init is disabled by ProjectBuild.cmake.
+-- NoContent loads lua/client/demo.lua through its own ClientBridge VM.

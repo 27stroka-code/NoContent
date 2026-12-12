@@ -1,0 +1,26 @@
+plugins { id 'net.neoforged.moddev' version '2.0.148' apply false }
+subprojects {
+    apply plugin: 'java-library'
+    apply plugin: 'net.neoforged.moddev'
+    group = 'dev.nocontent'
+    version = '0.1.0'
+    java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+    repositories { mavenCentral() }
+    neoForge {
+        version = project.neo_version
+        runs {
+            client { client(); gameDirectory = project.file('run-client') }
+            server { server(); programArgument '--nogui'; gameDirectory = project.file('run-server') }
+        }
+        if(project.name != "common") mods { "nc_bridge_${project.name}" { sourceSet sourceSets.main } }
+    }
+    tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+    jar { archiveBaseName = "nocontent-bridge-${project.name}" }
+}
+
+configure([project(':client'), project(':companion')]) {
+    dependencies { implementation project(':common'); jarJar project(':common') }
+}
+project(':common') {
+    jar { manifest { attributes('FMLModType': 'GAMELIBRARY', 'Automatic-Module-Name': 'dev.nocontent.bridge.protocol') } }
+}

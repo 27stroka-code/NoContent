@@ -1,0 +1,18 @@
+{
+  "chromatic_surface_demo.sample": {
+    "label": "Chromatic material sample",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          1.5,
+          1.5,
+          1.5
+        ]
+      }
+    ],
+    "physics": {
+      "type": "static"
+    }
+  }
+}

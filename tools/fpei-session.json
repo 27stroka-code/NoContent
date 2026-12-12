@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "id": "fpei",
+  "name": "There is a Plot вЂ” FPEI / Auxiliary 07",
+  "world_type": "mod",
+  "world_preset": "fpei_plot.auxiliary",
+  "room": {
+    "x": 16,
+    "y": 9,
+    "z": 36,
+    "ceiling": true
+  },
+  "mods": [
+    "fpei_plot"
+  ],
+  "mod_options": {},
+  "autosave_minutes": 5,
+  "updated": "2026-10-30",
+  "has_snapshot": true,
+  "player": {
+    "position": [
+      0,
+      0.95,
+      -9
+    ],
+    "yaw": 3.14159265,
+    "pitch": 0,
+    "crouched": false
+  },
+  "entities": []
+}

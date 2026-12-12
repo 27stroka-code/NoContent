@@ -1,0 +1,11 @@
+{
+  "id": "skybox",
+  "name": "Скайбокс — парящий остров",
+  "version": "1.2.3",
+  "apiVersion": 1,
+  "dependencies": [],
+  "clientEntry": "client/main.lua",
+  "content": ["skybox.island", "skybox.tree"],
+  "description": "Г-образный травяной остров 37×24 м среди неба. Дерево высотой 19 м, скальное основание и солнечные тени.",
+  "capabilities": ["world_geometry", "player_movement"]
+}

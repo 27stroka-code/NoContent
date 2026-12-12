@@ -1,0 +1,59 @@
+{
+  "id": "parkour",
+  "name": "NoContent: Parkour",
+  "version": "0.3.5",
+  "apiVersion": 1,
+  "dependencies": [],
+  "clientEntry": "client/main.lua",
+  "content": [
+    "parkour.section_00",
+    "parkour.section_01",
+    "parkour.section_02",
+    "parkour.section_03",
+    "parkour.section_04",
+    "parkour.section_05",
+    "parkour.section_06",
+    "parkour.section_07",
+    "parkour.section_08",
+    "parkour.section_09",
+    "parkour.section_10",
+    "parkour.section_11",
+    "parkour.section_12",
+    "parkour.section_13",
+    "parkour.section_14",
+    "parkour.section_15",
+    "parkour.section_16",
+    "parkour.section_17",
+    "parkour.section_18",
+    "parkour.section_19",
+    "parkour.section_20",
+    "parkour.section_21",
+    "parkour.section_22",
+    "parkour.landmarks",
+    "parkour.ends"
+  ],
+  "capabilities": [
+    "world_geometry",
+    "player_movement",
+    "ui_overlay",
+    "input_capture",
+    "session_files",
+    "materials",
+    "world_lighting"
+  ],
+  "description": "2300 метров цвета, формы и свободного падения. Soft Matte.",
+  "settings": [
+    {
+      "id": "debug",
+      "label": "Отладочные переходы (помечает попытку тестовой)",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "id": "art_style",
+      "label": "Soft Matte — авторский цвет",
+      "type": "boolean",
+      "default": true
+    }
+  ]
+}

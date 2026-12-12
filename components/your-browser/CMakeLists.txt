@@ -1,0 +1,27 @@
+cmake_minimum_required(VERSION 3.21)
+project(YourBrowser LANGUAGES C CXX)
+if(NOT WIN32 OR NOT CMAKE_SIZEOF_VOID_P EQUAL 8)
+    message(FATAL_ERROR "Your Browser currently targets Windows x64.")
+endif()
+if(NOT EXISTS "${CEF_ROOT}/Release/bootstrapc.exe")
+    message(FATAL_ERROR "Use the official CEF 158.0.6 Windows x64 minimal SDK.")
+endif()
+file(STRINGS "${CEF_ROOT}/include/cef_version.h" cef_version REGEX "^#define CEF_VERSION ")
+if(NOT cef_version MATCHES "158\\.0\\.6\\+g23f1736\\+chromium-158\\.0\\.8127\\.89")
+    message(FATAL_ERROR "CEF version does not match the pinned runtime.")
+endif()
+list(APPEND CMAKE_MODULE_PATH "${CEF_ROOT}/cmake")
+set(USE_SANDBOX ON CACHE BOOL "" FORCE)
+set(USE_ATL OFF CACHE BOOL "" FORCE)
+find_package(CEF REQUIRED)
+add_subdirectory("${CEF_LIBCEF_DLL_WRAPPER_PATH}" libcef_dll_wrapper)
+ADD_LOGICAL_TARGET(libcef_lib "${CEF_LIB_DEBUG}" "${CEF_LIB_RELEASE}")
+add_library(YourBrowser SHARED Host.cpp)
+SET_LIBRARY_TARGET_PROPERTIES(YourBrowser)
+target_compile_features(YourBrowser PRIVATE cxx_std_17)
+target_link_libraries(YourBrowser PRIVATE libcef_lib libcef_dll_wrapper ws2_32 ${CEF_STANDARD_LIBS})
+add_custom_command(TARGET YourBrowser POST_BUILD
+    COMMAND "${CMAKE_COMMAND}" -E copy_directory "${CEF_ROOT}/Release" "$<TARGET_FILE_DIR:YourBrowser>"
+    COMMAND "${CMAKE_COMMAND}" -E copy_directory "${CEF_ROOT}/Resources" "$<TARGET_FILE_DIR:YourBrowser>"
+    COMMAND "${CMAKE_COMMAND}" -E copy "${CEF_ROOT}/Release/bootstrapc.exe" "$<TARGET_FILE_DIR:YourBrowser>/YourBrowser.exe"
+    COMMAND "${CMAKE_COMMAND}" -E copy "${CEF_ROOT}/LICENSE.txt" "$<TARGET_FILE_DIR:YourBrowser>/CEF-LICENSE.txt")

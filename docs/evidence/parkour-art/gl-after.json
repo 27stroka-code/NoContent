@@ -1,0 +1,8 @@
+{
+  "backend": "gl",
+  "height": 1200.0,
+  "baseline": false,
+  "samples": 1501,
+  "gpu_ms": 0.3913351419053964,
+  "frame_ms": 1.350263491005996
+}

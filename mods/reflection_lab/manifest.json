@@ -1,0 +1,12 @@
+{
+  "id": "reflection_lab",
+  "name": "Materials Lib — Reflection Lab",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "clientEntry": "client/main.lua",
+  "dependencies": [],
+  "content": ["reflection_lab.sample", "reflection_lab.target", "reflection_lab.strip"],
+  "capabilities": ["materials", "world_lighting", "camera_control", "ui_overlay", "input_capture"],
+  "description": "Six editable materials and real colored reflection targets.",
+  "controls": "1–6 select · J/K roughness · U/I metallic · P color · B move target · M change viewpoint · C free camera"
+}

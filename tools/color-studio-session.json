@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "studio",
+  "name": "Color Studio — Color API v0",
+  "world_type": "mod",
+  "world_preset": "color_api_demo.studio",
+  "room": {
+    "x": 24,
+    "y": 8,
+    "z": 22,
+    "ceiling": true,
+    "sun_preset": 1
+  },
+  "mods": [
+    "color_api_demo"
+  ],
+  "mod_options": {},
+  "autosave_minutes": 5,
+  "updated": "2026-10-29",
+  "has_snapshot": true,
+  "player": {
+    "position": [
+      3,
+      0.95,
+      9
+    ],
+    "yaw": 3.3865713,
+    "pitch": 0.04,
+    "crouched": false
+  },
+  "entities": []
+}

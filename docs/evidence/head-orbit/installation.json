@@ -1,0 +1,33 @@
+{
+  "installed_at": "2026-10-27T19:22:03.289605+03:00",
+  "destination": "C:\\NoContent-Portable\\NoContent",
+  "backup": "C:\\NoContent-backups\\head-orbit-20261027-192202",
+  "changed_files": [
+    "NoContent.exe",
+    "renderers/vulkan/NoContent.exe",
+    "docs/PLAYER_AVATAR.md",
+    "docs/evidence/head-orbit/gl-build.log",
+    "docs/evidence/head-orbit/gl-crouch_down90.log",
+    "docs/evidence/head-orbit/gl-crouch_down90.png",
+    "docs/evidence/head-orbit/gl-down.log",
+    "docs/evidence/head-orbit/gl-down.png",
+    "docs/evidence/head-orbit/gl-down90.log",
+    "docs/evidence/head-orbit/gl-down90.png",
+    "docs/evidence/head-orbit/gl-idle.log",
+    "docs/evidence/head-orbit/gl-idle.png",
+    "docs/evidence/head-orbit/gl-session.log",
+    "docs/evidence/head-orbit/gl-up90.log",
+    "docs/evidence/head-orbit/gl-up90.png",
+    "docs/evidence/head-orbit/VALIDATION.md",
+    "docs/evidence/head-orbit/vk-build.log",
+    "docs/evidence/head-orbit/vk-down90-indoors.log",
+    "docs/evidence/head-orbit/vk-session.log",
+    "docs/evidence/head-orbit/vk-up90-indoors.log"
+  ],
+  "binaries": {
+    "NoContent.exe": "3904ABBF45EAF2005310C3F5B47A6639147D2478E9178864644D6713A7961572",
+    "renderers/vulkan/NoContent.exe": "3D86E3803E483AF92A1EFDE8FB734A8D925456EFC41E93CB8642FA7DFA28E259"
+  },
+  "session_data_modified": false,
+  "user_mods_modified": false
+}

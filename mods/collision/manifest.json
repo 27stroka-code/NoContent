@@ -1,0 +1,50 @@
+{
+  "id": "collision",
+  "name": "Collision Reaction",
+  "description": "B throws a charge. Collision arms it and starts its fuse; N detonates charges manually. Blasts push props and the player. Crouching increases your launch speed because your player mass is lower.",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "dependencies": [],
+  "capabilities": [
+    "world_query",
+    "world_physics",
+    "player_impulse"
+  ],
+  "clientEntry": "client/main.lua",
+  "content": [
+    "collision.charge"
+  ],
+  "settings": [
+    {
+      "id": "radius",
+      "label": "Blast radius (m)",
+      "type": "number",
+      "min": 2,
+      "max": 10,
+      "default": 6
+    },
+    {
+      "id": "power",
+      "label": "Blast impulse (N s)",
+      "type": "number",
+      "min": 100,
+      "max": 900,
+      "default": 650
+    },
+    {
+      "id": "fuse",
+      "label": "Fuse after collision (s)",
+      "type": "number",
+      "min": 1,
+      "max": 10,
+      "default": 3
+    },
+    {
+      "id": "auto_fuse",
+      "label": "Automatic fuse after impact",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "controls": "B: charge | N: detonate"
+}

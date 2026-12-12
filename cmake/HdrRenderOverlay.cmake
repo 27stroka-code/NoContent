@@ -1,0 +1,18 @@
+# Operates on the already checked generated RenderSystem, never installed sources.
+set(nc_hdr_ensure "            && fixedResFramebuffer.getMinFilter() == filter)")
+set(nc_hdr_mesh "            if (mesh.submeshes[i].hasIBL){")
+set(nc_hdr_sky "        render.applyUniformBlock(sky.slotVSParams, sizeof(float) * 16, &sky.skyViewProjectionMatrix);")
+foreach(anchor IN ITEMS "${nc_hdr_ensure}" "${nc_hdr_mesh}" "${nc_hdr_sky}" "    fixedResFramebuffer.create();")
+ string(FIND "${nc_render}" "${anchor}" found)
+ if(found LESS 0)
+  message(FATAL_ERROR "Review HDR renderer overlay: ${anchor}")
+ endif()
+endforeach()
+string(REPLACE "${nc_hdr_ensure}" "            && fixedResFramebuffer.getMinFilter() == filter\n            && (sg_query_image_desc(fixedResFramebuffer.getRender().getColorTexture().backend.get()).pixel_format == SG_PIXELFORMAT_RGBA16F) == nc::hdr::bridge::enabled(scene))" nc_render "${nc_render}")
+string(REPLACE "    fixedResFramebuffer.create();" "    {nc::hdr::bridge::Allocation hdrAllocation(nc::hdr::bridge::enabled(scene));fixedResFramebuffer.create();}" nc_render "${nc_render}")
+string(REPLACE "${nc_hdr_mesh}" "            if(nc::hdr::bridge::bind) nc::hdr::bridge::bind(scene,render,mesh.submeshes[i].shader.get()->shaderData);\n${nc_hdr_mesh}" nc_render "${nc_render}")
+string(REPLACE "${nc_hdr_sky}" "        if(nc::hdr::bridge::bind) nc::hdr::bridge::bind(scene,render,sky.shader.get()->shaderData);\n${nc_hdr_sky}" nc_render "${nc_render}")
+string(REPLACE "if((nc::temporal::bridge::active" "if(nc::hdr::bridge::enabled(scene) || (nc::hdr::bridge::displayGrade && nc::hdr::bridge::displayGrade(scene)) || (nc::temporal::bridge::active" nc_render "${nc_render}")
+# HDR-aware SunShafts can composite scattering into a floating world target.
+string(REPLACE "${nc_blit_destination}" "            if(nc::hdr::bridge::resolve) post=nc::hdr::bridge::resolve(scene,*post,fixedResWidth,fixedResHeight);\n${nc_blit_destination}" nc_render "${nc_render}")
+set(nc_render "#include \"${NC_ROOT}/src/doriax/HdrBridge.h\"\n${nc_render}")

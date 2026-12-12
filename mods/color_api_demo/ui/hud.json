@@ -1,0 +1,70 @@
+[
+  {
+    "id": "title",
+    "type": "text",
+    "anchor": "stretch",
+    "x": 20,
+    "y": 20,
+    "width": 1050,
+    "height": 24,
+    "font_size": 20,
+    "text": "CHROMATIC STUDIO  /  COLOR API v0",
+    "color": [
+      0.85,
+      0.9,
+      0.95,
+      1
+    ]
+  },
+  {
+    "id": "legend",
+    "type": "text",
+    "anchor": "stretch",
+    "x": 20,
+    "y": 52,
+    "width": 1050,
+    "height": 24,
+    "font_size": 12,
+    "text": "LEFT: HSV wheel   |   WALL, top to bottom: sRGB / LINEAR / OKLab",
+    "color": [
+      0.85,
+      0.9,
+      0.95,
+      1
+    ]
+  },
+  {
+    "id": "kelvin",
+    "type": "text",
+    "anchor": "stretch",
+    "x": 20,
+    "y": 74,
+    "width": 1050,
+    "height": 24,
+    "font_size": 12,
+    "text": "FRONT: 1800 / 3200 / 4500 / 6500 / 10000 K   |   RIGHT: HDR 1x / 4x / 16x",
+    "color": [
+      0.85,
+      0.9,
+      0.95,
+      1
+    ]
+  },
+  {
+    "id": "hint",
+    "type": "text",
+    "anchor": "stretch",
+    "x": 20,
+    "y": 96,
+    "width": 1050,
+    "height": 24,
+    "font_size": 12,
+    "text": "Animated paint + lamp colour. Intensity stays fixed.   C: free / overview",
+    "color": [
+      0.85,
+      0.9,
+      0.95,
+      1
+    ]
+  }
+]

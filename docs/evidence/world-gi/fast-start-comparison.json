@@ -1,0 +1,18 @@
+{
+  "gl": {
+    "before_seconds": 5.02661,
+    "after_seconds": 1.14553,
+    "speedup": 4.388021265265859,
+    "probes": 1728,
+    "baseline_method": "sum consecutive first-pass job probes, no missing serials",
+    "after_method": "initialized_probes counter"
+  },
+  "vk": {
+    "before_seconds": 4.96283,
+    "after_seconds": 1.25152,
+    "speedup": 3.9654420225006395,
+    "probes": 1728,
+    "baseline_method": "sum consecutive first-pass job probes, no missing serials",
+    "after_method": "initialized_probes counter"
+  }
+}

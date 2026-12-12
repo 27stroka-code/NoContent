@@ -1,0 +1,5 @@
+{
+  "experimental_version": 0,
+  "color_space": "linear",
+  "fallback": {"base_color": [1, 1, 1], "metallic": 0, "roughness": 0.97, "emission": [0, 0, 0]}
+}

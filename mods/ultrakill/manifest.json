@@ -1,0 +1,53 @@
+{
+  "id": "ultrakill",
+  "version": "1.5.0",
+  "apiVersion": 1,
+  "dependencies": [],
+  "clientEntry": "client/main.lua",
+  "content": [
+    "ultrakill.husk",
+    "ultrakill.drone",
+    "ultrakill.bolt",
+    "ultrakill.spark",
+    "ultrakill.railgun",
+    "ultrakill.shotgun",
+    "ultrakill.revolver",
+    "ultrakill.revolver_punch",
+    "ultrakill.shotgun_punch",
+    "ultrakill.railgun_punch",
+    "ultrakill.feedbacker",
+    "ultrakill.core",
+    "ultrakill.pellet",
+    "ultrakill.pellet_boosted",
+    "ultrakill.feedbacker_hold"
+  ],
+  "name": "ULTRAKILL В· Movement & Weapons",
+  "description": "Animated textured first-person weapons, mod-owned HUD and movement controller. Local ULTRAKILL resource study; no enemies or waves.",
+  "capabilities": [
+    "world_physics",
+    "player_movement",
+    "ui_overlay",
+    "player_impulse",
+    "minecraft_runtime"
+  ],
+  "settings": [
+    {
+      "id": "speed",
+      "label": "Base movement speed (x1.35 in ULTRAKILL)",
+      "type": "number",
+      "min": 6,
+      "max": 12,
+      "default": 8
+    },
+    {
+      "id": "intro",
+      "label": "Show V hint on session entry",
+      "type": "boolean",
+      "default": true
+    }
+  ],
+  "retired_settings": [
+    "difficulty",
+    "enemies"
+  ]
+}

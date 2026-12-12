@@ -1,0 +1,12 @@
+{
+  "phase_relay.payload": {
+    "label": "Phase payload",
+    "parts": [{"size": [0.5, 0.5, 0.5]}],
+    "physics": {"type": "dynamic"}
+  },
+  "phase_relay.pad": {
+    "label": "Relay pad",
+    "parts": [{"size": [1.0, 0.16, 1.0], "color": [0.15, 0.24, 0.26]}],
+    "physics": {"type": "static"}
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "Phase_Relay",
+  "name": "Phase Relay",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "capabilities": ["physics_models", "session_files"],
+  "content": ["phase_relay.payload", "phase_relay.pad"],
+  "controls": "Y — switch the payload between two pads and change its mass."
+}

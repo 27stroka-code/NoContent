@@ -1,0 +1,172 @@
+{
+  "physics_lib_demo.ball": {
+    "label": "Physics sphere",
+    "parts": [
+      {
+        "shape": "sphere",
+        "radius": 0.35
+      }
+    ],
+    "physics": {
+      "type": "dynamic",
+      "density": 40
+    }
+  },
+  "physics_lib_demo.block": {
+    "label": "block",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          0.7,
+          0.7,
+          0.7
+        ]
+      }
+    ],
+    "physics": {
+      "type": "dynamic",
+      "density": 40,
+      "restitution": 0,
+      "friction": 0.5
+    }
+  },
+  "physics_lib_demo.anchor": {
+    "label": "anchor",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          0.2,
+          0.2,
+          0.2
+        ]
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "density": 40,
+      "restitution": 0,
+      "friction": 0.5
+    }
+  },
+  "physics_lib_demo.beam": {
+    "label": "beam",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          1.6,
+          0.15,
+          0.2
+        ]
+      }
+    ],
+    "physics": {
+      "type": "dynamic",
+      "density": 40,
+      "restitution": 0,
+      "friction": 0.5
+    }
+  },
+  "physics_lib_demo.steel_cube": {
+    "label": "steel_cube",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          0.7071067811865476,
+          0.7071067811865476,
+          0.7071067811865476
+        ]
+      }
+    ],
+    "physics": {
+      "type": "dynamic",
+      "density": 40,
+      "restitution": 0,
+      "friction": 0.5
+    }
+  },
+  "physics_lib_demo.wall": {
+    "label": "wall",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          4,
+          3,
+          0.3
+        ]
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "density": 40,
+      "restitution": 0,
+      "friction": 0.5
+    }
+  },
+  "physics_lib_demo.static_cell": {
+    "label": "static_cell",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          2,
+          1.5,
+          0.3
+        ]
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "density": 40,
+      "restitution": 0,
+      "friction": 0.5
+    }
+  },
+  "physics_lib_demo.dynamic_cell": {
+    "label": "dynamic_cell",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          2,
+          1.5,
+          0.3
+        ]
+      }
+    ],
+    "physics": {
+      "type": "dynamic",
+      "density": 40,
+      "restitution": 0,
+      "friction": 0.5
+    }
+  },
+  "physics_lib_demo.water_visual": {
+    "label": "water_visual",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          3,
+          0.03,
+          3
+        ],
+        "color": [
+          0.12,
+          0.45,
+          0.65
+        ]
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "density": 40,
+      "restitution": 0,
+      "friction": 0.5
+    }
+  }
+}

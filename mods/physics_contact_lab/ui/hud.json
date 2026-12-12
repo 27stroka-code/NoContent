@@ -1,0 +1,155 @@
+[
+  {
+    "id": "line_1",
+    "type": "text",
+    "anchor": "stretch",
+    "x": 16,
+    "y": 16,
+    "width": 600,
+    "height": 16,
+    "font_size": 11,
+    "text": " ",
+    "color": [
+      0.95,
+      0.96,
+      1,
+      1
+    ]
+  },
+  {
+    "id": "line_2",
+    "type": "text",
+    "anchor": "stretch",
+    "x": 16,
+    "y": 33,
+    "width": 600,
+    "height": 16,
+    "font_size": 11,
+    "text": " ",
+    "color": [
+      0.95,
+      0.96,
+      1,
+      1
+    ]
+  },
+  {
+    "id": "line_3",
+    "type": "text",
+    "anchor": "stretch",
+    "x": 16,
+    "y": 50,
+    "width": 600,
+    "height": 16,
+    "font_size": 11,
+    "text": " ",
+    "color": [
+      0.95,
+      0.96,
+      1,
+      1
+    ]
+  },
+  {
+    "id": "line_4",
+    "type": "text",
+    "anchor": "stretch",
+    "x": 16,
+    "y": 67,
+    "width": 600,
+    "height": 16,
+    "font_size": 11,
+    "text": " ",
+    "color": [
+      0.95,
+      0.96,
+      1,
+      1
+    ]
+  },
+  {
+    "id": "line_5",
+    "type": "text",
+    "anchor": "stretch",
+    "x": 16,
+    "y": 84,
+    "width": 600,
+    "height": 16,
+    "font_size": 11,
+    "text": " ",
+    "color": [
+      0.95,
+      0.96,
+      1,
+      1
+    ]
+  },
+  {
+    "id": "line_6",
+    "type": "text",
+    "anchor": "stretch",
+    "x": 16,
+    "y": 101,
+    "width": 600,
+    "height": 16,
+    "font_size": 11,
+    "text": " ",
+    "color": [
+      0.95,
+      0.96,
+      1,
+      1
+    ]
+  },
+  {
+    "id": "line_7",
+    "type": "text",
+    "anchor": "stretch",
+    "x": 16,
+    "y": 118,
+    "width": 600,
+    "height": 16,
+    "font_size": 11,
+    "text": " ",
+    "color": [
+      0.95,
+      0.96,
+      1,
+      1
+    ]
+  },
+  {
+    "id": "line_8",
+    "type": "text",
+    "anchor": "stretch",
+    "x": 16,
+    "y": 135,
+    "width": 600,
+    "height": 16,
+    "font_size": 11,
+    "text": " ",
+    "color": [
+      0.95,
+      0.96,
+      1,
+      1
+    ]
+  },
+  {
+    "id": "line_9",
+    "type": "text",
+    "anchor": "stretch",
+    "x": 16,
+    "y": 152,
+    "width": 600,
+    "height": 16,
+    "font_size": 11,
+    "text": " ",
+    "color": [
+      0.95,
+      0.96,
+      1,
+      1
+    ]
+  }
+]

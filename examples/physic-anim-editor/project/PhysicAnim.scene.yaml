@@ -1,0 +1,27 @@
+id: 1
+name: PhysicAnim
+scene: {}
+sceneType: scene_3d
+mainCamera: 2
+entities:
+  - type: Entity
+    entity: 1
+    name: PhysicAnim
+    components:
+      transform: {}
+      script:
+        scripts:
+          - type: lua
+            path: PhysicAnimComponent.lua
+            className: PhysicAnim
+            enabled: true
+            properties:
+              - {name: modelPath, displayName: "GLB in assets", type: String, value: ""}
+              - {name: exportPath, displayName: "Recipe JSON path", type: String, value: "lua://physic-anim.json"}
+              - {name: profile, displayName: "Recipe profile", type: String, value: "main"}
+  - type: Entity
+    entity: 2
+    name: Camera
+    components:
+      transform: {}
+      camera: {}

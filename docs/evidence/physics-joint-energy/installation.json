@@ -1,0 +1,106 @@
+{
+  "time": "2026-10-29T16:46:54.634949+03:00",
+  "stage": "Physics Lib maturity 2A; experimental v0",
+  "inspector_version": "0.2.0",
+  "portable": "C:\\NoContent-Portable\\NoContent",
+  "backup": "C:\\NoContent-backups\\physics-joint-energy-install-20261029-164654",
+  "files_verified": 18,
+  "files": [
+    {
+      "file": "NoContent.exe",
+      "sha256": "59ea75eba84694b82f788152fde0a24d42e9f658ed40e04af9d97dcd5b970e21",
+      "bytes": 7805952
+    },
+    {
+      "file": "renderers/vulkan/NoContent.exe",
+      "sha256": "cded2d93b23b4e9b253186d394fa7128cdd192f920ebb46b25129595cb5a8843",
+      "bytes": 7823872
+    },
+    {
+      "file": "mods/physics_inspector/manifest.json",
+      "sha256": "d650d2221d2213cb82aa81d208ac53d182b18b85330a699f2946f9dd517ce389",
+      "bytes": 497
+    },
+    {
+      "file": "mods/physics_inspector/README.md",
+      "sha256": "a2b61c7620df0729c53d074d80b349f75792cc980cc878d1c20f0c2f19188b44",
+      "bytes": 3481
+    },
+    {
+      "file": "mods/physics_inspector/client/main.lua",
+      "sha256": "3182e3325e38ea6ea4366e77d4237c9356bb194aa4ef43fc9385b74bab5c0c8b",
+      "bytes": 12215
+    },
+    {
+      "file": "docs/PHYSICS_DEBUG_API.md",
+      "sha256": "214c80a1aefcdcc80bf0cdda2ff5177d234baeea2637ac7c0d30fff84d4a80f7",
+      "bytes": 11731
+    },
+    {
+      "file": "docs/PHYSICS_IMPACT_ENERGY.md",
+      "sha256": "7ecbd22d6b807745bda4541e09696c303285110c59b2b2e851c877ef2342e259",
+      "bytes": 11825
+    },
+    {
+      "file": "docs/PHYSICS_LIB_V1_ROADMAP.md",
+      "sha256": "f98e4e5d28db95c69e2006c298a7678a6c91e7f5805f08f8507113e169ee716e",
+      "bytes": 5810
+    },
+    {
+      "file": "docs/evidence/physics-joint-energy/VALIDATION.md",
+      "sha256": "f4f3a1dc4cbda7086db30d92a00d750a1797345f5095a38ff1c02dd10fdaf2c5",
+      "bytes": 6438
+    },
+    {
+      "file": "docs/evidence/physics-joint-energy/logs/joint-energy-build-gl.log",
+      "sha256": "70a31b0a998c33fc7c3eb3381ce253b68bfe817c52de1090a5de5237954422c8",
+      "bytes": 6673
+    },
+    {
+      "file": "docs/evidence/physics-joint-energy/logs/joint-energy-build-vk.log",
+      "sha256": "accde480c9b59d6189ae8fe6bc89d646c8b0bc69a77c757dfe11714cab425a56",
+      "bytes": 7962
+    },
+    {
+      "file": "docs/evidence/physics-joint-energy/logs/joint-energy-ctest-gl-recheck.log",
+      "sha256": "01c4b0dc2c93f4d0aa494ada7e4755dbb659f2e60b22a2caa51b047b79d9816f",
+      "bytes": 298
+    },
+    {
+      "file": "docs/evidence/physics-joint-energy/logs/joint-energy-ctest-gl.log",
+      "sha256": "e582108b10691de100840e8f8d1213e7a3e2f85d8ce060854271d169b6899611",
+      "bytes": 23520
+    },
+    {
+      "file": "docs/evidence/physics-joint-energy/logs/joint-energy-ctest-vk.log",
+      "sha256": "6d5fbfab20548d5371b6a1b4c06d8173e898e89a541cff9bec4ae68abba9e6a1",
+      "bytes": 4218
+    },
+    {
+      "file": "docs/evidence/physics-joint-energy/logs/joint-energy-inspector.log",
+      "sha256": "32efbe27225ab0cf52c01979babb209e19b9911ddd18ce91cd7098760449c3e7",
+      "bytes": 511
+    },
+    {
+      "file": "docs/evidence/physics-joint-energy/logs/joint-energy-native-gl.log",
+      "sha256": "e0048ff00fb3a9b329aa85423e15e6557114d91ee4815d7f6257d388de5ad42c",
+      "bytes": 542
+    },
+    {
+      "file": "docs/evidence/physics-joint-energy/logs/joint-energy-native-vk.log",
+      "sha256": "624fe7d8c26392a1f8dfe9386efff5f1b4a181d5560f47313da2b3c0797ec91a",
+      "bytes": 541
+    },
+    {
+      "file": "docs/evidence/physics-joint-energy/logs/joint-energy-numerical-gl.log",
+      "sha256": "9c8b7a4ac992afdd36cb6e7848d35bd9e03c8f6fb7f8e834bffd880055d02d80",
+      "bytes": 1193
+    }
+  ],
+  "limits": [
+    "Joint islands retain limitation 32 and zero irreversible damage allocation",
+    "Spring/motor energies are per-step estimates, not solver-level exact accounting",
+    "Moving supports and applied torque remain stage 2B"
+  ],
+  "validation": "Vulkan 34/34; OpenGL 33/34 initial + failed test PASS on isolated rerun; real native structure+Inspector both backends PASS"
+}

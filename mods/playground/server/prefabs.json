@@ -1,0 +1,5 @@
+{
+ "playground.cube":{"label":"Heavy concrete cube · 16 kg","parts":[{"shape":"box","size":[0.7,0.7,0.7],"color":[0.62,0.65,0.69]}],"physics":{"type":"dynamic","mass":16,"friction":0.8,"restitution":0.1}},
+ "playground.ball":{"label":"Light rubber ball · 2 kg","parts":[{"shape":"sphere","radius":0.32,"color":[0.16,0.65,0.9]}],"physics":{"type":"dynamic","mass":2,"friction":0.12,"restitution":0.85}},
+ "playground.cylinder":{"label":"Metal cylinder · 8 kg","parts":[{"shape":"cylinder","radius":0.28,"height":0.8,"color":[0.82,0.57,0.2]}],"physics":{"type":"dynamic","mass":8,"friction":0.4,"restitution":0.3}}
+}

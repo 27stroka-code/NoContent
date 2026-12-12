@@ -1,0 +1,1 @@
+{"id":"player_coordinates","name":"Координаты","version":"1.0.0","apiVersion":1,"dependencies":[],"content":[],"clientEntry":"client/main.lua","capabilities":["ui_overlay"],"description":"Точные координаты ног игрока по X, Y и Z в панели Q Workspace."}

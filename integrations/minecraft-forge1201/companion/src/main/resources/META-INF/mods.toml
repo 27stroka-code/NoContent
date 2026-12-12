@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="nc_bridge_companion"
+version="0.1.0"
+displayTest="IGNORE_ALL_VERSION"
+displayName="NoContent Server Compatibility"
+description='''Optional negotiated ULTRAKILL capabilities. Does not replace server mods.'''
+[[dependencies.nc_bridge_companion]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.28]"
+ordering="NONE"
+side="SERVER"
+[[dependencies.nc_bridge_companion]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="SERVER"

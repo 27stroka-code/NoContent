@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "friction",
+  "name": "Physics Lib — Friction Lab",
+  "world_type": "mod",
+  "world_preset": "physics_friction_lab.ramp",
+  "room": {
+    "x": 24,
+    "y": 10,
+    "z": 17,
+    "ceiling": false,
+    "sun_preset": 1
+  },
+  "mods": [
+    "physics_friction_lab"
+  ],
+  "mod_options": {},
+  "autosave_minutes": 5,
+  "updated": "2026-11-20 00:00",
+  "has_snapshot": true,
+  "player": {
+    "position": [
+      4,
+      0.95,
+      6
+    ],
+    "yaw": 3.3,
+    "pitch": 0,
+    "crouched": false
+  },
+  "entities": []
+}

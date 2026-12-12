@@ -1,0 +1,87 @@
+---- Minecraft Crash Report ----
+// Who set us up the TNT?
+
+Time: 2026-10-26 17:54:13
+Description: Exception in server tick loop
+
+java.lang.RuntimeException: Could not find structure file gameteststructures\empty.snbt, and the structure is not available in the world structures either.
+	at net.minecraft.gametest.framework.StructureUtils.getStructureTemplate(StructureUtils.java:246) ~[forge-1.20.1-47.4.28.jar%23143!/:?] {re:classloading}
+	at net.minecraft.gametest.framework.StructureUtils.spawnStructure(StructureUtils.java:139) ~[forge-1.20.1-47.4.28.jar%23143!/:?] {re:classloading}
+	at net.minecraft.gametest.framework.GameTestBatchRunner.createStructuresForBatch(GameTestBatchRunner.java:108) ~[forge-1.20.1-47.4.28.jar%23143!/:?] {re:classloading}
+	at net.minecraft.gametest.framework.GameTestBatchRunner.runBatch(GameTestBatchRunner.java:64) ~[forge-1.20.1-47.4.28.jar%23143!/:?] {re:classloading}
+	at net.minecraft.gametest.framework.GameTestBatchRunner.start(GameTestBatchRunner.java:52) ~[forge-1.20.1-47.4.28.jar%23143!/:?] {re:classloading}
+	at net.minecraft.gametest.framework.GameTestRunner.runTestBatches(GameTestRunner.java:50) ~[forge-1.20.1-47.4.28.jar%23143!/:?] {re:classloading}
+	at net.minecraft.gametest.framework.GameTestServer.startTests(GameTestServer.java:177) ~[forge-1.20.1-47.4.28.jar%23143!/:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.gametest.framework.GameTestServer.tickServer(GameTestServer.java:122) ~[forge-1.20.1-47.4.28.jar%23143!/:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:661) ~[forge-1.20.1-47.4.28.jar%23143!/:?] {re:classloading,pl:accesstransformer:B}
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:251) ~[forge-1.20.1-47.4.28.jar%23143!/:?] {re:classloading,pl:accesstransformer:B}
+	at java.lang.Thread.run(Thread.java:840) ~[?:?] {}
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- System Details --
+Details:
+	Minecraft Version: 1.20.1
+	Minecraft Version ID: 1.20.1
+	Operating System: Windows 11 (amd64) version 10.0
+	Java Version: 17.0.15, Microsoft
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode), Microsoft
+	Memory: 565189680 bytes (539 MiB) / 1778384896 bytes (1696 MiB) up to 8577351680 bytes (8180 MiB)
+	CPUs: 8
+	Processor Vendor: GenuineIntel
+	Processor Name: Intel(R) Core(TM) i7-6700K CPU @ 4.00GHz
+	Identifier: Intel64 Family 6 Model 94 Stepping 3
+	Microarchitecture: Skylake (Client)
+	Frequency (GHz): 4.01
+	Number of physical packages: 1
+	Number of physical CPUs: 4
+	Number of logical CPUs: 8
+	Graphics card #0 name: NVIDIA GeForce RTX 3060
+	Graphics card #0 vendor: NVIDIA (0x10de)
+	Graphics card #0 VRAM (MB): 4095.00
+	Graphics card #0 deviceId: 0x2487
+	Graphics card #0 versionInfo: DriverVersion=32.0.16.1692
+	Memory slot #0 capacity (MB): 16384.00
+	Memory slot #0 clockSpeed (GHz): 3.02
+	Memory slot #0 type: DDR4
+	Memory slot #1 capacity (MB): 16384.00
+	Memory slot #1 clockSpeed (GHz): 3.02
+	Memory slot #1 type: DDR4
+	Virtual memory max (MB): 34755.78
+	Virtual memory used (MB): 25354.99
+	Swap memory total (MB): 2048.00
+	Swap memory used (MB): 156.86
+	JVM Flags: 0 total; 
+	Server Running: true
+	Player Count: 0 / 1; []
+	Data Packs: vanilla, mod:forge
+	Enabled Feature Flags: minecraft:vanilla
+	World Generation: Stable
+	Type: Game test server
+	ModLauncher: 10.0.9+10.0.9+main.dcd20f30
+	ModLauncher launch target: forgegametestserveruserdev
+	ModLauncher naming: mcp
+	ModLauncher services: 
+		mixin-0.8.5.jar mixin PLUGINSERVICE 
+		eventbus-6.2.33.jar eventbus PLUGINSERVICE 
+		fmlloader-1.20.1-47.4.28.jar slf4jfixer PLUGINSERVICE 
+		fmlloader-1.20.1-47.4.28.jar object_holder_definalize PLUGINSERVICE 
+		fmlloader-1.20.1-47.4.28.jar runtime_enum_extender PLUGINSERVICE 
+		fmlloader-1.20.1-47.4.28.jar capability_token_subclass PLUGINSERVICE 
+		accesstransformers-8.0.4.jar accesstransformer PLUGINSERVICE 
+		fmlloader-1.20.1-47.4.28.jar runtimedistcleaner PLUGINSERVICE 
+		modlauncher-10.0.9.jar mixin TRANSFORMATIONSERVICE 
+		modlauncher-10.0.9.jar fml TRANSFORMATIONSERVICE 
+	FML Language Providers: 
+		minecraft@1.0
+		lowcodefml@null
+		javafml@null
+	Mod List: 
+		forge-1.20.1-47.4.28.jar                          |Minecraft                     |minecraft                     |1.20.1              |DONE      |Manifest: NOSIGNATURE
+		                                                  |Forge                         |forge                         |47.4.28             |DONE      |Manifest: NOSIGNATURE
+		main                                              |NoContent Server Compatibility|nc_bridge_companion           |0.1.0               |DONE      |Manifest: NOSIGNATURE
+	Crash Report UUID: 6ab7d200-7058-46e9-ae64-975cb275892d
+	FML: 47.4
+	Forge: net.minecraftforge:47.4.28

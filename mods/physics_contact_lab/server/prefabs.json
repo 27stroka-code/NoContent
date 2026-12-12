@@ -1,0 +1,70 @@
+{
+  "physics_contact_lab.anchor": {
+    "label": "anchor",
+    "parts": [
+      {
+        "shape": "box",
+        "color": [
+          0.25,
+          0.28,
+          0.33
+        ],
+        "size": [
+          0.3,
+          0.3,
+          0.3
+        ]
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "density": 7800,
+      "friction": 0,
+      "restitution": 0
+    }
+  },
+  "physics_contact_lab.load": {
+    "label": "load",
+    "parts": [
+      {
+        "shape": "sphere",
+        "color": [
+          0.5,
+          0.55,
+          0.65
+        ],
+        "radius": 0.25
+      }
+    ],
+    "physics": {
+      "type": "dynamic",
+      "density": 7800,
+      "friction": 0,
+      "restitution": 0
+    }
+  },
+  "physics_contact_lab.wall": {
+    "label": "wall",
+    "parts": [
+      {
+        "shape": "box",
+        "color": [
+          0.6,
+          0.6,
+          0.59
+        ],
+        "size": [
+          0.3,
+          3,
+          3
+        ]
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "density": 2400,
+      "friction": 0,
+      "restitution": 0
+    }
+  }
+}

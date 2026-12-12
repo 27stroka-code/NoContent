@@ -1,0 +1,75 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3060/PCIe/SSE2",
+  "cases": {
+    "static": {
+      "before": {
+        "coverage_error": 0.02929670173962041,
+        "gpu_ms_128px": 0.008192,
+        "temporal_deviation": 0.029713325202465057,
+        "history_acceptance": 0.9951171875
+      },
+      "after": {
+        "coverage_error": 0.022358243212220127,
+        "gpu_ms_128px": 0.008192,
+        "temporal_deviation": 0.0016406080685555935,
+        "history_acceptance": 0.9998931884765625
+      }
+    },
+    "moving": {
+      "before": {
+        "coverage_error": 0.02838043432366376,
+        "gpu_ms_128px": 0.008192,
+        "temporal_deviation": 0.16343598067760468,
+        "history_acceptance": 0.9931716918945312
+      },
+      "after": {
+        "coverage_error": 0.028265784873905964,
+        "gpu_ms_128px": 0.030208,
+        "temporal_deviation": 0.13360176980495453,
+        "history_acceptance": 0.9999980926513672
+      }
+    },
+    "hdr_static": {
+      "before": {
+        "coverage_error": 0.05928745552057975,
+        "gpu_ms_128px": 0.028672,
+        "temporal_deviation": 0.3520545959472656,
+        "history_acceptance": 0.0
+      },
+      "after": {
+        "coverage_error": 0.022829905633082088,
+        "gpu_ms_128px": 0.052224,
+        "temporal_deviation": 0.011801466345787048,
+        "history_acceptance": 0.9998931884765625
+      }
+    },
+    "hdr_moving": {
+      "before": {
+        "coverage_error": 0.05929230787274681,
+        "gpu_ms_128px": 0.047616,
+        "temporal_deviation": 1.419234037399292,
+        "history_acceptance": 0.0
+      },
+      "after": {
+        "coverage_error": 0.041184321383724964,
+        "gpu_ms_128px": 0.06707199999999999,
+        "temporal_deviation": 0.9185658693313599,
+        "history_acceptance": 0.9999980926513672
+      }
+    },
+    "flat": {
+      "before": {
+        "coverage_error": 0.0010131921729381321,
+        "gpu_ms_128px": 0.062464,
+        "temporal_deviation": 1.1920928955078125e-07,
+        "history_acceptance": 0.9951171875
+      },
+      "after": {
+        "coverage_error": 0.0010131921729381321,
+        "gpu_ms_128px": 0.04352,
+        "temporal_deviation": 1.1920928955078125e-07,
+        "history_acceptance": 1.0
+      }
+    }
+  }
+}

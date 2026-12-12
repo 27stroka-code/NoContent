@@ -1,0 +1,46 @@
+{
+  "island": {
+    "triangles": 2145,
+    "bounds_min": [
+      -18.5,
+      -11.3,
+      -12.0
+    ],
+    "bounds_max": [
+      18.5,
+      0.0,
+      12.0
+    ],
+    "bytes": 718084,
+    "decoded_values": 82623,
+    "wind_groups": 0,
+    "wind_strength": 2.0
+  },
+  "tree": {
+    "triangles": 46078,
+    "bounds_min": [
+      -12.094322071622813,
+      0.0,
+      -12.029011383516616
+    ],
+    "bounds_max": [
+      12.236296416813786,
+      19.0,
+      11.722004357956115
+    ],
+    "bytes": 9868836,
+    "decoded_values": 1938518,
+    "wind_groups": 4,
+    "wind_strength": 2.0,
+    "leaves": 19000,
+    "main_branches": 11,
+    "secondary_branches": 55,
+    "twigs": 165,
+    "crown_spread": 1.8
+  },
+  "terrain": {
+    "collider_triangles": 4080,
+    "surface_min": 0.0,
+    "surface_max": 0.932013
+  }
+}

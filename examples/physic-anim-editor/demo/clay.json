@@ -1,0 +1,4 @@
+{"version":1,"id":"clay","mode":"event","event":"impact","duration":0.55,"other_material":"physicanim_demo:clay","curves":[
+  {"metric":"impulse","interpolation":"smooth","target":{"kind":"translation","axis":"y"},"keys":[[0,0],[12,0.04],[32,0.17],[50,0.21]]},
+  {"metric":"angle","interpolation":"linear","target":{"kind":"rotation","axis":"z"},"keys":[[0,0],[45,-4],[90,-14]]}
+]}

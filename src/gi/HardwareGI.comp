@@ -1,0 +1,56 @@
+#version 460
+#extension GL_EXT_ray_query : require
+layout(local_size_x=64) in;
+layout(set=0,binding=0) uniform accelerationStructureEXT scene;
+struct Tri {vec4 a;vec4 e1;vec4 e2;vec4 uv01;vec4 uv2;vec4 color0;vec4 color1;vec4 color2;};
+struct Mat {vec4 albedo;vec4 emission;uvec4 textureInfo;};
+struct Light {vec4 position;vec4 direction;vec4 color;vec4 cone;};
+layout(std430,set=0,binding=1) readonly buffer Tris {Tri tris[];};
+layout(std430,set=0,binding=2) readonly buffer Mats {Mat mats[];};
+layout(std430,set=0,binding=3) readonly buffer Lights {Light lights[];};
+layout(std430,set=0,binding=4) readonly buffer Pixels {vec4 pixels[];};
+layout(std430,set=0,binding=5) buffer Output {vec4 results[];};
+struct Args {vec4 point;uvec4 params;uvec4 counts;};
+layout(std430,set=0,binding=6) readonly buffer Requests {Args jobs[];};
+#define args jobs[gl_WorkGroupID.x]
+shared vec3 sums[576];shared uint rayCounts[64];shared uint backs[64];
+shared vec3 dependencyMins[64],dependencyMaxs[64];
+vec3 dependencyMin,dependencyMax;
+const float PI=3.141592653589793;
+float rnd(inout uint s){s=s*1664525u+1013904223u;return float(s>>8)/16777216.;}
+bool trace(vec3 o,vec3 d,float limit,bool shadow,out uint id,out vec2 uv,out float dist,inout uint count){
+    ++count;rayQueryEXT q;rayQueryInitializeEXT(q,scene,gl_RayFlagsOpaqueEXT|(shadow?gl_RayFlagsTerminateOnFirstHitEXT:0u),255,o,.0005,d,max(.00051,limit));while(rayQueryProceedEXT(q)){}
+    bool found=rayQueryGetIntersectionTypeEXT(q,true)!=gl_RayQueryCommittedIntersectionNoneEXT;
+    float length=found?rayQueryGetIntersectionTEXT(q,true):max(.00051,limit);
+    vec3 endpoint=o+d*length;dependencyMin=min(dependencyMin,min(o,endpoint));dependencyMax=max(dependencyMax,max(o,endpoint));
+    if(!found)return false;
+    id=rayQueryGetIntersectionPrimitiveIndexEXT(q,true);uv=rayQueryGetIntersectionBarycentricsEXT(q,true);dist=rayQueryGetIntersectionTEXT(q,true);return true;
+}
+vec3 direct(vec3 p,vec3 n,inout uint count){
+    vec3 e=vec3(0);uint samples=args.params.y;
+    for(uint l=0;l<args.counts.x;++l){Light light=lights[l];vec3 delta=light.position.w==2.?-light.direction.xyz:light.position.xyz-p;float distance=length(delta);vec3 d=normalize(delta);float nl=max(0.,dot(n,d));if(nl<=0.||light.color.w<=0.)continue;
+        float attenuation=1.;if(light.position.w!=2.){if(light.direction.w>0.&&distance>=light.direction.w)continue;float r=light.direction.w>0.?distance/light.direction.w:0.;attenuation=max(0.,1.-r*r*r*r)/max(.01,distance*distance);}
+        if(light.position.w==1.){float cone=clamp((dot(-d,light.direction.xyz)-light.cone.y)/max(.0001,light.cone.x-light.cone.y),0.,1.);attenuation*=cone*cone;}if(attenuation<=0.)continue;
+        vec3 tangent=normalize(cross(abs(d.y)<.9?vec3(0,1,0):vec3(1,0,0),d)),bitangent=cross(d,tangent);float visible=0.;
+        for(uint s=0;s<samples;++s){uint total=max(1u,args.counts.z),at=(args.counts.y+s)%total;float r=total==1u?0.:sqrt((float(at)+.5)/float(total));float a=2.39996323*float(at);vec3 offset=(tangent*cos(a)+bitangent*sin(a))*r*(light.position.w==2.?.002:.04);vec3 ray=light.position.w==2.?normalize(d+offset):normalize(delta+offset);float limit=light.position.w==2.?1e5:length(delta+offset)-.01;uint id;vec2 uv;float t;if(!trace(p+n*.005,ray,limit,true,id,uv,t,count))visible+=1.;}
+        e+=light.color.rgb*(light.color.w*attenuation*nl*visible/float(samples));
+    }return e;
+}
+vec3 radiance(vec3 o,vec3 d,uint bounce,inout uint rng,inout uint count){
+    vec3 total=vec3(0),throughput=vec3(1);
+    for(uint step=0;step<bounce;++step){uint id;vec2 uv;float t;if(!trace(o,d,1e4,false,id,uv,t,count))break;Tri tri=tris[id];Mat m=mats[uint(tri.a.w)];vec3 n=normalize(cross(tri.e1.xyz,tri.e2.xyz));if(dot(n,d)>0.)n=-n;vec3 p=o+d*t;vec3 albedo=clamp(m.albedo.rgb,0.,.95);
+        if(m.textureInfo.y>0u){vec2 v=tri.uv01.xy*(1.-uv.x-uv.y)+tri.uv01.zw*uv.x+tri.uv2.xy*uv.y;uvec2 at=min(uvec2(fract(v)*vec2(m.textureInfo.yz)),m.textureInfo.yz-uvec2(1));albedo*=pixels[m.textureInfo.x+at.y*m.textureInfo.y+at.x].rgb;}
+        albedo*=tri.color0.rgb*(1.-uv.x-uv.y)+tri.color1.rgb*uv.x+tri.color2.rgb*uv.y;
+        total+=throughput*(m.emission.rgb+albedo*direct(p,n,count)/PI);throughput*=albedo;float r=sqrt(rnd(rng)),phi=2.*PI*rnd(rng);vec3 tangent=normalize(cross(abs(n.y)<.9?vec3(0,1,0):vec3(1,0,0),n));d=tangent*(r*cos(phi))+cross(n,tangent)*(r*sin(phi))+n*sqrt(1.-r*r);o=p+n*.005;
+    }return clamp(total,0.,1e4);
+}
+void basis(vec3 d,out float b[9]){b[0]=.282094792;b[1]=.488602512*d.y;b[2]=.488602512*d.z;b[3]=.488602512*d.x;b[4]=1.09254843*d.x*d.y;b[5]=1.09254843*d.y*d.z;b[6]=.315391565*(3.*d.z*d.z-1.);b[7]=1.09254843*d.x*d.z;b[8]=.546274215*(d.x*d.x-d.y*d.y);}
+void main(){
+    dependencyMin=dependencyMax=args.point.xyz;
+    uint lane=gl_LocalInvocationIndex;uint rays=0;vec2 oct=2.*((vec2(lane%8u,lane/8u)+.5)/8.)-1.;vec3 depthDir=vec3(oct,1.-abs(oct.x)-abs(oct.y));if(depthDir.z<0.)depthDir.xy=(1.-abs(oct.yx))*mix(vec2(-1),vec2(1),greaterThanEqual(oct,vec2(0)));depthDir=normalize(depthDir);uint id;vec2 uv;float t;bool found=trace(args.point.xyz,depthDir,args.point.w,false,id,uv,t,rays);results[gl_WorkGroupID.x*76u+9u+lane]=vec4(found?t:args.point.w,0,0,0);backs[lane]=found&&dot(normalize(cross(tris[id].e1.xyz,tris[id].e2.xyz)),depthDir)>0.?1u:0u;
+    barrier();uint back=0;for(uint i=0;i<64u;++i)back+=backs[i];vec3 sh[9];for(int k=0;k<9;++k)sh[k]=vec3(0);
+    uint rng=args.params.w;float rotation=rnd(rng)*2.*PI;rng+=lane*7919u;
+    if(back<=32u)for(uint i=lane;i<args.params.x;i+=64u){float z=1.-2.*(float(i)+.5)/float(args.params.x),r=sqrt(max(0.,1.-z*z)),phi=2.39996323*float(i)+rotation;vec3 d=vec3(r*cos(phi),r*sin(phi),z);vec3 light=radiance(args.point.xyz,d,args.params.z,rng,rays);float b[9];basis(d,b);for(int k=0;k<9;++k)sh[k]+=light*(b[k]*4.*PI/float(args.params.x));}
+    for(uint k=0;k<9u;++k)sums[lane*9u+k]=sh[k];rayCounts[lane]=rays;dependencyMins[lane]=dependencyMin;dependencyMaxs[lane]=dependencyMax;barrier();
+    if(lane==0u){for(uint k=0;k<9u;++k){vec3 value=vec3(0);for(uint i=0;i<64u;++i)value+=sums[i*9u+k];results[gl_WorkGroupID.x*76u+k]=vec4(value,0);}uint total=0;for(uint i=0;i<64u;++i)total+=rayCounts[i];results[gl_WorkGroupID.x*76u+73u]=vec4(back,total,0,0);vec3 lo=dependencyMins[0],hi=dependencyMaxs[0];for(uint i=1u;i<64u;++i){lo=min(lo,dependencyMins[i]);hi=max(hi,dependencyMaxs[i]);}results[gl_WorkGroupID.x*76u+74u]=vec4(lo,0);results[gl_WorkGroupID.x*76u+75u]=vec4(hi,0);}
+}

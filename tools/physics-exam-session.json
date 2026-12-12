@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "exam",
+  "name": "Physics Lib — испытательный полигон",
+  "world_type": "mod",
+  "world_preset": "physics_exam.exam",
+  "room": {
+    "x": 26,
+    "y": 9,
+    "z": 24,
+    "ceiling": true,
+    "sun_preset": 1
+  },
+  "mods": [
+    "physics_exam"
+  ],
+  "mod_options": {},
+  "autosave_minutes": 5,
+  "updated": "2026-10-28 16:00",
+  "has_snapshot": true,
+  "player": {
+    "position": [
+      3,
+      0.95,
+      9
+    ],
+    "yaw": 3.3865713,
+    "pitch": 0.04,
+    "crouched": false
+  },
+  "entities": []
+}

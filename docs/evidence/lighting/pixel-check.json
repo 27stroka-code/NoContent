@@ -1,0 +1,6 @@
+{
+  "room": "25x25x25",
+  "shadow_pixels_floor_difference_gt25": 2341,
+  "mean_shadow_darkening_rgb": 132.96,
+  "unchanged_fraction": 0.9988
+}

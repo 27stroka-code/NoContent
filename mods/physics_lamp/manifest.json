@@ -1,0 +1,16 @@
+{
+  "id": "physics_lamp",
+  "name": "Physics Lib — The Lamp",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "clientEntry": "client/main.lua",
+  "dependencies": [],
+  "capabilities": ["physics_models", "ui_overlay", "input_capture", "camera_control", "world_lighting", "materials"],
+  "content": [
+    "physics_lamp.mount", "physics_lamp.glass", "physics_lamp.filament",
+    "physics_lamp.tray", "physics_lamp.water", "physics_lamp.striker",
+    "physics_lamp.shard_center", "physics_lamp.shard_corner", "physics_lamp.shard_x", "physics_lamp.shard_y"
+  ],
+  "description": "A powered lamp, a steel striker and a shallow cooling bath.",
+  "controls": "N — launch the striker | R — reset"
+}

@@ -1,0 +1,3 @@
+pluginManagement { repositories { gradlePluginPortal(); maven { url='https://maven.neoforged.net/releases' } } }
+rootProject.name='nocontent-minecraft-forge1201'
+include 'common','client','companion','packcompat'

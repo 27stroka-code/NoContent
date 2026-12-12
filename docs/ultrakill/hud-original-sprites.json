@@ -1,0 +1,47 @@
+[
+  {
+    "name": "SingleRevolver",
+    "path_id": -3175722120574009641,
+    "cab": "CAB-de51d3e6aa471d5bb7ced5fa03cdd504",
+    "file": "-3175722120574009641.png",
+    "output": "revolver-original.png",
+    "source_sha256": "f533f6e3b7c0ac18983ff64ee941933c6b810d28e0ab187b786573541ba127c6",
+    "conversion": "white RGB; unchanged original alpha"
+  },
+  {
+    "name": "Shotgun",
+    "path_id": -6659492476333151974,
+    "cab": "CAB-de51d3e6aa471d5bb7ced5fa03cdd504",
+    "file": "-6659492476333151974.png",
+    "output": "shotgun-original.png",
+    "source_sha256": "c526168bb1aa4505bb32790a1b6f5756335533bc433df37d4471de16adf1e28c",
+    "conversion": "white RGB; unchanged original alpha"
+  },
+  {
+    "name": "Railcannon",
+    "path_id": 575384892335243679,
+    "cab": "CAB-de51d3e6aa471d5bb7ced5fa03cdd504",
+    "file": "575384892335243679.png",
+    "output": "railgun-original.png",
+    "source_sha256": "2bad041bb72b22a37983f3198d1cb468980267d752d47eddcbe98c8ee6653be2",
+    "conversion": "white RGB; unchanged original alpha"
+  },
+  {
+    "name": "lightningboltbigvector",
+    "path_id": 8058923066403604433,
+    "cab": "CAB-de51d3e6aa471d5bb7ced5fa03cdd504",
+    "file": "8058923066403604433.png",
+    "output": "charge-original.png",
+    "source_sha256": "67790ab4523dd502ba1796301feb7321de37ea9869fe4895d967ac918f2edaa7",
+    "conversion": "white RGB; unchanged original alpha"
+  },
+  {
+    "name": "ArmFeedbacker",
+    "path_id": -9014061619156616854,
+    "cab": "CAB-de51d3e6aa471d5bb7ced5fa03cdd504",
+    "file": "-9014061619156616854.png",
+    "output": "feedbacker-original.png",
+    "source_sha256": "8eeb1819ee256b9202ecde910a546a3c93052e0f04a6e65cc24c5fc619eed02c",
+    "conversion": "white RGB; unchanged original alpha"
+  }
+]

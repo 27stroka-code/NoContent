@@ -1,0 +1,1122 @@
+{
+  "mod": "physics_exam",
+  "version": "0.5.0",
+  "files": [
+    {
+      "path": "NoContent.exe",
+      "bytes": 7745536,
+      "sha256": "aaf3018a36f238e236465b1cf2e43e1b1860220b7a384621c68768a949f6af1d"
+    },
+    {
+      "path": "renderers/vulkan/NoContent.exe",
+      "bytes": 7762432,
+      "sha256": "bd6a3a691e775aae8a97020e7d5d047f956ae26358be4604ffe9c220bce6819e"
+    },
+    {
+      "path": "mods/physics_exam/manifest.json",
+      "bytes": 9404,
+      "sha256": "b2cd99115c92d86438fafc3237235b79e3ad05f58ed74982e136a88df3f0d1c0"
+    },
+    {
+      "path": "mods/physics_exam/README.md",
+      "bytes": 1820,
+      "sha256": "2177221548a61bb3df8feb9ecfd5f84f634d8a9ca9a7695b2802b8a3c0ed327d"
+    },
+    {
+      "path": "mods/physics_exam/client/main.lua",
+      "bytes": 26692,
+      "sha256": "6da1f875d595895caa32ebf80bb3231a7680ab98c4499384c31b8da88c962d6f"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_00_b.glb",
+      "bytes": 3760,
+      "sha256": "03a07833be8fa628e944b7add2eea88a3dc3737c4741f3a802c0b302a1740e21"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_00_d.glb",
+      "bytes": 3756,
+      "sha256": "06215a1bd155286611546400eda497b660eb20fa61b8010163ad0ca3a7d15ae4"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_00_f.glb",
+      "bytes": 3760,
+      "sha256": "1d73d45719fc37a5347c1df5225288b32bcf2185a59325d77a48663078177b6d"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_00_s.glb",
+      "bytes": 3756,
+      "sha256": "06215a1bd155286611546400eda497b660eb20fa61b8010163ad0ca3a7d15ae4"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_01_b.glb",
+      "bytes": 3160,
+      "sha256": "4daeb79ad987b4deb1bd6d4acce9bf0362910a9a831294bf03d965253b6f4b99"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_01_d.glb",
+      "bytes": 3156,
+      "sha256": "afb9cc01f8c0d4343be9f99b5857c6906b2e3baddf19d6f70a234164bb0d427f"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_01_f.glb",
+      "bytes": 3160,
+      "sha256": "ba294df3570f6af0d1c44bc8723ed9b281f8966e67f664fa9436087e5c1556f2"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_01_s.glb",
+      "bytes": 3156,
+      "sha256": "afb9cc01f8c0d4343be9f99b5857c6906b2e3baddf19d6f70a234164bb0d427f"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_02_b.glb",
+      "bytes": 3744,
+      "sha256": "34ac6cfc967871b34b7f5982d6078e167e60473820bd5f846cea80a75fa136fc"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_02_d.glb",
+      "bytes": 3744,
+      "sha256": "155266b79f9ff3fba0aa680c638c3ee24c02b975ccc1f68f6c88f8aedba1c5f5"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_02_f.glb",
+      "bytes": 3744,
+      "sha256": "00e7ae6ceb66d2ea4368c4a3f4be50b387d8876d3c9d9f13cb7e4274c25ba6ce"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_02_s.glb",
+      "bytes": 3744,
+      "sha256": "155266b79f9ff3fba0aa680c638c3ee24c02b975ccc1f68f6c88f8aedba1c5f5"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_03_b.glb",
+      "bytes": 4372,
+      "sha256": "ebee42e1fcf1ce654161356545ed9e13be7c19018f9cb2e78c01d1d558f18fa4"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_03_d.glb",
+      "bytes": 4372,
+      "sha256": "70e1f92390ba28feb1c559e717e74f42559045db4abab294cc6c3cc3c4123081"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_03_f.glb",
+      "bytes": 4372,
+      "sha256": "032f2903ace44d33fc784776739a4ff6cc5bdde711ac19ac2e284bcc34f6b891"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_03_s.glb",
+      "bytes": 4372,
+      "sha256": "70e1f92390ba28feb1c559e717e74f42559045db4abab294cc6c3cc3c4123081"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_04_b.glb",
+      "bytes": 4348,
+      "sha256": "dd2b6b4029d7fc2d239321029ddde0a879500cb6f23079c5ad42cba9776cfe13"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_04_d.glb",
+      "bytes": 4344,
+      "sha256": "f9c4062221ccd467d3b4a88de4ac469a3bdf93a82ffa49eec4c6f766ec44667d"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_04_f.glb",
+      "bytes": 4348,
+      "sha256": "964e4619e7d034fb5f698ad0fc16f4a44afba31cd764abb80bbf8091203f90a4"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_04_s.glb",
+      "bytes": 4344,
+      "sha256": "f9c4062221ccd467d3b4a88de4ac469a3bdf93a82ffa49eec4c6f766ec44667d"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_05_b.glb",
+      "bytes": 3156,
+      "sha256": "46f7be58e2db084edf36f26a0d3e67921c764b50fd39ff7fa2d3649547438c24"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_05_d.glb",
+      "bytes": 3156,
+      "sha256": "0799b396e80b0fa4299784e36a2823f11fda25974a164b14924234c86f2e8977"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_05_f.glb",
+      "bytes": 3156,
+      "sha256": "57f961f29db37023eeb54da021419887d96633fb0d379d41158b0d50b5e17b61"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_05_s.glb",
+      "bytes": 3156,
+      "sha256": "0799b396e80b0fa4299784e36a2823f11fda25974a164b14924234c86f2e8977"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_06_b.glb",
+      "bytes": 3776,
+      "sha256": "12671ed74d985879bd8efd3d270e2ead89b532dbf5b9fcb873c617198fa75144"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_06_d.glb",
+      "bytes": 3772,
+      "sha256": "bc738b3954e6001ff87a31ad878feedf4676e12dc5abd41e6b98a21fc72655af"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_06_f.glb",
+      "bytes": 3776,
+      "sha256": "8244786c077b6276338c3278076288741751fc6052a817900d94eca72c393070"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_06_s.glb",
+      "bytes": 3772,
+      "sha256": "bc738b3954e6001ff87a31ad878feedf4676e12dc5abd41e6b98a21fc72655af"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_07_b.glb",
+      "bytes": 3744,
+      "sha256": "2810a885cacd18212b8b474e674d2280efaf1395709361da40a4a0c0f0199ac9"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_07_d.glb",
+      "bytes": 3744,
+      "sha256": "45db6d43b727205067d2f2a5b546231807ff6647832a866783b62853c8bddf85"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_07_f.glb",
+      "bytes": 3744,
+      "sha256": "fac29ac51ca68e5eadd5682557e5e0598b24255aab45d9faddb3d7eb177054d8"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_07_s.glb",
+      "bytes": 3744,
+      "sha256": "45db6d43b727205067d2f2a5b546231807ff6647832a866783b62853c8bddf85"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_08_b.glb",
+      "bytes": 4360,
+      "sha256": "e6685feea0b152c95528cfcf7d18acf7772d3b346fb8081ec50e1af221630334"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_08_d.glb",
+      "bytes": 4360,
+      "sha256": "3c1240c4d6ec36b14e9f6dd41373f12aab24fa741b6194a7b83d8e4555d5b7c2"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_08_f.glb",
+      "bytes": 4360,
+      "sha256": "0ed1cdcb1d74294f8bea82343513d751e2046ef61c9d9b4486e089c759510be4"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_08_s.glb",
+      "bytes": 4360,
+      "sha256": "3c1240c4d6ec36b14e9f6dd41373f12aab24fa741b6194a7b83d8e4555d5b7c2"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_09_b.glb",
+      "bytes": 3760,
+      "sha256": "1a804d4710cb425e2f6338f45cd7bce693869765124fe200e5ae04ca4dab0418"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_09_d.glb",
+      "bytes": 3760,
+      "sha256": "2da24f9497747b16916f1388297605a6c905735c0c52ae00be0682e3bf739ab6"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_09_f.glb",
+      "bytes": 3760,
+      "sha256": "b4f3c92e2b0becc4a6c3487a0b9d6cf607170d762d0228b61912c9e21829a05f"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_09_s.glb",
+      "bytes": 3760,
+      "sha256": "2da24f9497747b16916f1388297605a6c905735c0c52ae00be0682e3bf739ab6"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_10_b.glb",
+      "bytes": 4360,
+      "sha256": "9d395a5494e9cdd22ee601b5f13819c88b46c6753e4b18f0658f9f47085557ed"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_10_d.glb",
+      "bytes": 4356,
+      "sha256": "11c5b353fe6250e26f582a92a5751a4637d5992a3d42ba8a5cab693dd9c34c1f"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_10_f.glb",
+      "bytes": 4360,
+      "sha256": "31a9be060c85fba5b813948b72bbc2a12baba8313d6698307ec1b93954b03ac8"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_10_s.glb",
+      "bytes": 4356,
+      "sha256": "11c5b353fe6250e26f582a92a5751a4637d5992a3d42ba8a5cab693dd9c34c1f"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_11_b.glb",
+      "bytes": 3788,
+      "sha256": "b95495110be6907705fcca5b4933688cd86875da6289f538e6a1965d00fdcef3"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_11_d.glb",
+      "bytes": 3784,
+      "sha256": "30c4754930377d05b04dce991dcd800a5f01271ca6767240925a1f318dab0c20"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_11_f.glb",
+      "bytes": 3788,
+      "sha256": "41f06d5c7e82bff8392d66e7bbb0f3910d585c1eb19b8a2c11c7080fe8c27897"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_11_s.glb",
+      "bytes": 3784,
+      "sha256": "30c4754930377d05b04dce991dcd800a5f01271ca6767240925a1f318dab0c20"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_12_b.glb",
+      "bytes": 3792,
+      "sha256": "e103609b2619e3e7c1de855361c1cbf16d6d58ae38108d2ff5f0bf4eb505d066"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_12_d.glb",
+      "bytes": 3788,
+      "sha256": "e20f445fe801c70d68af34dbcb2244ccd7966eb84719582352342de332e21f28"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_12_f.glb",
+      "bytes": 3792,
+      "sha256": "9a8a72d5200e6117e8d1edfa31cda5153cb1824399aa8b798091697b38576828"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_12_s.glb",
+      "bytes": 3788,
+      "sha256": "e20f445fe801c70d68af34dbcb2244ccd7966eb84719582352342de332e21f28"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_13_b.glb",
+      "bytes": 4976,
+      "sha256": "9b71a72c82ea687bccab9911b16cc4e97bc9b80db4e2f83fdc4b99d7f8a8be2a"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_13_d.glb",
+      "bytes": 4976,
+      "sha256": "c55f81f4387640ee99ab41a877da23a0d688025bb21d2ead52163d6c95b30840"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_13_f.glb",
+      "bytes": 4976,
+      "sha256": "b97c8bbfcb6a69591d6711532377a104b92dc6efb6403f8ee1307ca8e38ee882"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_13_s.glb",
+      "bytes": 4976,
+      "sha256": "c55f81f4387640ee99ab41a877da23a0d688025bb21d2ead52163d6c95b30840"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_14_b.glb",
+      "bytes": 5580,
+      "sha256": "800d6346846a78145f62cb999e4636ddbead092c7b57fbd7a9d9247b39cbdd44"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_14_d.glb",
+      "bytes": 5580,
+      "sha256": "93b143e8fb7f0efba43e28b4e4d0857908998bcb8b94784c8844c798604925fd"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_14_f.glb",
+      "bytes": 5580,
+      "sha256": "4f73d7a6d41f76d5d92e6365b8452dbd29c1a8d9581af56db969e60f6fe0ce0d"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_14_s.glb",
+      "bytes": 5580,
+      "sha256": "93b143e8fb7f0efba43e28b4e4d0857908998bcb8b94784c8844c798604925fd"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_15_b.glb",
+      "bytes": 4392,
+      "sha256": "7e6e4cd13cf39aa594e8819eba7e94e071379bad2f1c95fd959652c02c18a4b2"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_15_d.glb",
+      "bytes": 4388,
+      "sha256": "74b144d269933f2ce1a0b1c4f04a7bf06117919132b0296f8376fb6f0703d7a1"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_15_f.glb",
+      "bytes": 4392,
+      "sha256": "76c23d6ccb9e28ef8bfe277672f71fcf2bc1fa977fa84e53b8a3a6ce69ab3ff7"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_15_s.glb",
+      "bytes": 4388,
+      "sha256": "74b144d269933f2ce1a0b1c4f04a7bf06117919132b0296f8376fb6f0703d7a1"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_16_b.glb",
+      "bytes": 4360,
+      "sha256": "e825bf05b034b0c141b918ec34888cb7a9f266cfad023982d3a34be3f10dbf1f"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_16_d.glb",
+      "bytes": 4356,
+      "sha256": "d612811c5acd261d9a74854eb101f820cd8a009ce5b96efd62b796cacfa7d003"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_16_f.glb",
+      "bytes": 4360,
+      "sha256": "98d37c724818bd54b238da7830df0895501b311583b9a689bb4049ae29072696"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_16_s.glb",
+      "bytes": 4356,
+      "sha256": "d612811c5acd261d9a74854eb101f820cd8a009ce5b96efd62b796cacfa7d003"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_17_b.glb",
+      "bytes": 4376,
+      "sha256": "6463f93d1d11a0b521a418d48b0ec7894ab6931d02a6987c0133eae31820873e"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_17_d.glb",
+      "bytes": 4372,
+      "sha256": "9da9837b8991eef7e7747281084402700b91cf80a228a67ac5cccc00848fab91"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_17_f.glb",
+      "bytes": 4376,
+      "sha256": "15726602ef130444217c0c3e72172108e0a0f5d4d26f4507f048b042c5c7a39b"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_17_s.glb",
+      "bytes": 4372,
+      "sha256": "9da9837b8991eef7e7747281084402700b91cf80a228a67ac5cccc00848fab91"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_18_b.glb",
+      "bytes": 3792,
+      "sha256": "6d6c2ebe9a3ea760b79a21c4fd220b82b915432aaf6fd67b858c4a0cd5aece1f"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_18_d.glb",
+      "bytes": 3788,
+      "sha256": "d3fca9a738d24d1069ea997206453ac0bbf4edf5e1ba483517f239ca9aa82200"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_18_f.glb",
+      "bytes": 3792,
+      "sha256": "4b8196694aed6a150d4de98246d32e7b75aebae093dfa262b11a9351ed61c023"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_18_s.glb",
+      "bytes": 3788,
+      "sha256": "d3fca9a738d24d1069ea997206453ac0bbf4edf5e1ba483517f239ca9aa82200"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_19_b.glb",
+      "bytes": 3788,
+      "sha256": "3e394e6f975af67aec4c4c19869f9db74cd74a69e4426aa04906ebf16734765a"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_19_d.glb",
+      "bytes": 3784,
+      "sha256": "dd1e407fea42e4be79e60f411f2326bda6d6d6ae7e43d302d2b06d2862a67cda"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_19_f.glb",
+      "bytes": 3788,
+      "sha256": "2eec2b7281ea614ce400318dd2ca0166ac168ee6ab1601827a825ca957b7c302"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_19_s.glb",
+      "bytes": 3784,
+      "sha256": "dd1e407fea42e4be79e60f411f2326bda6d6d6ae7e43d302d2b06d2862a67cda"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_20_b.glb",
+      "bytes": 3788,
+      "sha256": "374b031e00d1eadd3a240855ddd8f71f3adbe4d54200c3594a692ad9e0bf9ad5"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_20_d.glb",
+      "bytes": 3788,
+      "sha256": "34b38bab70ac0a160d7c2caa37ddf4cc5d5e779465b43eca3bcccffa93ffb5ad"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_20_f.glb",
+      "bytes": 3788,
+      "sha256": "5026b295a4da183550a18701b2f7043b995551cc2f06f892c7ecce85e2aed200"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_20_s.glb",
+      "bytes": 3788,
+      "sha256": "34b38bab70ac0a160d7c2caa37ddf4cc5d5e779465b43eca3bcccffa93ffb5ad"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_21_b.glb",
+      "bytes": 3176,
+      "sha256": "cce2139f80a3c13a8dfa65fd5f0717145680232c5668158fa1ae2bd4cec8bc9b"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_21_d.glb",
+      "bytes": 3172,
+      "sha256": "d8855e271e01e42167e87b16204e07ef3d9bc0ce5d7f9973230d7f9a743cb230"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_21_f.glb",
+      "bytes": 3176,
+      "sha256": "8638ef0b9fd2b98582021b972d00e694efc8d4d993bfb4640e3a721b3d1d65d7"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_21_s.glb",
+      "bytes": 3172,
+      "sha256": "d8855e271e01e42167e87b16204e07ef3d9bc0ce5d7f9973230d7f9a743cb230"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_22_b.glb",
+      "bytes": 3792,
+      "sha256": "e428b7a8635f4aee264db155a878adf143389a573abfe85f0154bea03880221a"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_22_d.glb",
+      "bytes": 3788,
+      "sha256": "7fa3b94a8ba2774cf1c04fffef6594eb7f3484303f8a7883f57ef43c8981d2e8"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_22_f.glb",
+      "bytes": 3792,
+      "sha256": "a9a7d15acbd6d5c9fcc46d6faad1b44722a7e75ca519bd07253b1e94a38eee32"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_22_s.glb",
+      "bytes": 3788,
+      "sha256": "7fa3b94a8ba2774cf1c04fffef6594eb7f3484303f8a7883f57ef43c8981d2e8"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_23_b.glb",
+      "bytes": 4376,
+      "sha256": "6eab8268c4fff93eab8e29248ad0bc6c41f3dd3cfc8367c558b59cc2315337ca"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_23_d.glb",
+      "bytes": 4372,
+      "sha256": "aed4d94a88dcfc60d3d7579cc8b226c931e7d4c81a52a441b104d064c0ec1322"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_23_f.glb",
+      "bytes": 4376,
+      "sha256": "c038763b051bb197275f171afeabdb09e930cfe9dd8a3e7b7a63b1951d8637e7"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thick_23_s.glb",
+      "bytes": 4372,
+      "sha256": "aed4d94a88dcfc60d3d7579cc8b226c931e7d4c81a52a441b104d064c0ec1322"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_00_b.glb",
+      "bytes": 3760,
+      "sha256": "072dc5372c6f04d59171f5ddde704def0af238653c39a28908e56b1454c46fa4"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_00_d.glb",
+      "bytes": 3760,
+      "sha256": "3a44bf88950dd222a4874f4b7790ad0d6730481248d89230ba9ce9cf045766fe"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_00_f.glb",
+      "bytes": 3760,
+      "sha256": "d1dfb7d3f361fa18344434988da5a92d3aadc730a5bbf91622f423bc93af7442"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_00_s.glb",
+      "bytes": 3760,
+      "sha256": "3a44bf88950dd222a4874f4b7790ad0d6730481248d89230ba9ce9cf045766fe"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_01_b.glb",
+      "bytes": 3160,
+      "sha256": "5fb84a5201b0fa1f363afe98b7002bcc4f2bc96a242a76e8e2404a2d9abb9a22"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_01_d.glb",
+      "bytes": 3160,
+      "sha256": "4544822f7922e340b27f3d2d391f549a51601da1661ef51c1ec8a448da51b034"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_01_f.glb",
+      "bytes": 3160,
+      "sha256": "21dce08670ee20f93ee322f46fef3f54465625f008094514049ce905bdb265a3"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_01_s.glb",
+      "bytes": 3160,
+      "sha256": "4544822f7922e340b27f3d2d391f549a51601da1661ef51c1ec8a448da51b034"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_02_b.glb",
+      "bytes": 3744,
+      "sha256": "00779e2993e2b427bb1abfc08586ffca01b7bbde3ff47827962721c67c7da949"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_02_d.glb",
+      "bytes": 3744,
+      "sha256": "be447a1f9778ea0610e5895f937daf948f40236eecc7286139d8bec77b6f103c"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_02_f.glb",
+      "bytes": 3744,
+      "sha256": "d8b887c81c747e7af2c9268771c68d1f97fb7038e6005015cd9cb43f36b54aa8"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_02_s.glb",
+      "bytes": 3744,
+      "sha256": "be447a1f9778ea0610e5895f937daf948f40236eecc7286139d8bec77b6f103c"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_03_b.glb",
+      "bytes": 4372,
+      "sha256": "e65bbdd45f34899380cda60f670ad21495d8de5f4c680b13a126ad78b6db87e8"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_03_d.glb",
+      "bytes": 4372,
+      "sha256": "84fbedde0b74e30d62f221343bb9391752d914bb09a0bef686503d0484f6c18b"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_03_f.glb",
+      "bytes": 4372,
+      "sha256": "6d06aca240d39e34b51c49e776b7a7692f07dbce19f8a7177dfed5104e20cd24"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_03_s.glb",
+      "bytes": 4372,
+      "sha256": "84fbedde0b74e30d62f221343bb9391752d914bb09a0bef686503d0484f6c18b"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_04_b.glb",
+      "bytes": 4348,
+      "sha256": "87a490d37681582682b726bfc51e04b54352fd5c9962cba89621697ed7885447"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_04_d.glb",
+      "bytes": 4348,
+      "sha256": "a98788485b417b7070bbee6e9eed8ffa4e18caf278fd356b84295aad129b12d8"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_04_f.glb",
+      "bytes": 4348,
+      "sha256": "13a0636e8252892e97ff8efd03ace1f4a9f9feb86ec96ae655582c08ab79337b"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_04_s.glb",
+      "bytes": 4348,
+      "sha256": "a98788485b417b7070bbee6e9eed8ffa4e18caf278fd356b84295aad129b12d8"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_05_b.glb",
+      "bytes": 3156,
+      "sha256": "37fd7e80c7a6a45e8fbf68e695be11376f13d06bc9b6a588fd0a9f487bebcb5e"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_05_d.glb",
+      "bytes": 3156,
+      "sha256": "84d2bda3f1b489008f29a48d837fc215b442fb7fa7a33ded924c9c1e423b37b4"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_05_f.glb",
+      "bytes": 3156,
+      "sha256": "32df206dfa77377691e8274204a889afd5ec2cd82038ad8bfdb88f9a8cff79de"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_05_s.glb",
+      "bytes": 3156,
+      "sha256": "84d2bda3f1b489008f29a48d837fc215b442fb7fa7a33ded924c9c1e423b37b4"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_06_b.glb",
+      "bytes": 3776,
+      "sha256": "e24ab6999c1d8a04a5e0f8f928eff411c0ce3f47efcded7c26e7bd7f8b160c93"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_06_d.glb",
+      "bytes": 3776,
+      "sha256": "cb4779c888b70af208827706251566bc4b51f98adb6846e987c387797e2570bf"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_06_f.glb",
+      "bytes": 3776,
+      "sha256": "1b42f5960d2f0631c0b8ce56c6004596f5f96dd3fef7dc019e0d8c6f67c40182"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_06_s.glb",
+      "bytes": 3776,
+      "sha256": "cb4779c888b70af208827706251566bc4b51f98adb6846e987c387797e2570bf"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_07_b.glb",
+      "bytes": 3744,
+      "sha256": "230b8cbf339b36bf54e9723719ec9ac0e7e2716e32b2cb3644b107a8bde5f480"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_07_d.glb",
+      "bytes": 3744,
+      "sha256": "5e068b385d710a73e0839227a95f351b71c64f99434e08f0356f366bf65c41a2"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_07_f.glb",
+      "bytes": 3744,
+      "sha256": "0cbb2eabf630168aaa2e2c9a2f3e437a233a2a3ac30f41a628015efc1383966e"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_07_s.glb",
+      "bytes": 3744,
+      "sha256": "5e068b385d710a73e0839227a95f351b71c64f99434e08f0356f366bf65c41a2"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_08_b.glb",
+      "bytes": 4360,
+      "sha256": "f03edd3cf76fef89b16fd85eceb52bc8b9d6430eaed3346c3d44bea23073caad"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_08_d.glb",
+      "bytes": 4360,
+      "sha256": "83d48b5ba6eb3ef53e336228acdf0491fbe97afb390083b78e4613b760851eff"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_08_f.glb",
+      "bytes": 4360,
+      "sha256": "e456e90fca44051cf6bf5414405ef7c74d878c872d1e19b327075456ae1c2103"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_08_s.glb",
+      "bytes": 4360,
+      "sha256": "83d48b5ba6eb3ef53e336228acdf0491fbe97afb390083b78e4613b760851eff"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_09_b.glb",
+      "bytes": 3760,
+      "sha256": "c9a090e0f0c13e50cfeac417f421fae00a68018f7de3d0965815fc233744ddff"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_09_d.glb",
+      "bytes": 3760,
+      "sha256": "e84b2e7f750fffde083fef7de578f68992eb286837f6422e618ae5d7b0663e0c"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_09_f.glb",
+      "bytes": 3760,
+      "sha256": "30c3d02b304d68a7e9a7c7de6dee2fa4c6bb985b8640bc32da6b95293ee277f5"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_09_s.glb",
+      "bytes": 3760,
+      "sha256": "e84b2e7f750fffde083fef7de578f68992eb286837f6422e618ae5d7b0663e0c"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_10_b.glb",
+      "bytes": 4360,
+      "sha256": "c5a6b5c80e44eb9701a7007bca6fe7ed0782b907c6a0b16043c9bb52544c77c3"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_10_d.glb",
+      "bytes": 4360,
+      "sha256": "654042202a2294e72b2124bbe731176e5e353d2336d7e5fd71edad0bc19d891a"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_10_f.glb",
+      "bytes": 4360,
+      "sha256": "a181fab4bc4e3517a8d3ac836a38aab13a385953719ce2da389be1d2a65b7ca2"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_10_s.glb",
+      "bytes": 4360,
+      "sha256": "654042202a2294e72b2124bbe731176e5e353d2336d7e5fd71edad0bc19d891a"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_11_b.glb",
+      "bytes": 3788,
+      "sha256": "fa941b6e4d87cfcf74a137416b82b259f4119f1d18d315fbfd588e6d7fd8a593"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_11_d.glb",
+      "bytes": 3788,
+      "sha256": "351f26e1058357127389c3b338c6e07dbfe4fcf5cd7568c61304e44e4e603952"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_11_f.glb",
+      "bytes": 3788,
+      "sha256": "e33bd7c1c8fdc2e95d52bc6d9456859094f1c601bd241ef0caab34c173971d6b"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_11_s.glb",
+      "bytes": 3788,
+      "sha256": "351f26e1058357127389c3b338c6e07dbfe4fcf5cd7568c61304e44e4e603952"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_12_b.glb",
+      "bytes": 3792,
+      "sha256": "b0f20db3f3af1a18f99fb0cc84dee115bb9de263dbb35a1a32acbd3bbe2d72ed"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_12_d.glb",
+      "bytes": 3792,
+      "sha256": "e06739c1c2c87a6f7dce7ddd451582c73db419b73a3a54ae04ba44bbff8d8a82"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_12_f.glb",
+      "bytes": 3792,
+      "sha256": "9f8ff334ecae8115a8374553d516c278cd2f9d85039e3cbdc3693e068b02a560"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_12_s.glb",
+      "bytes": 3792,
+      "sha256": "e06739c1c2c87a6f7dce7ddd451582c73db419b73a3a54ae04ba44bbff8d8a82"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_13_b.glb",
+      "bytes": 4976,
+      "sha256": "a37d23341c850524692d954df3ad2ce8798bca66c38c5cbbc865aacbbf607eed"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_13_d.glb",
+      "bytes": 4976,
+      "sha256": "e52b6886ca568716e0b207ee62904da5c8e5524c5c5abb3a6219880960fcf9ce"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_13_f.glb",
+      "bytes": 4976,
+      "sha256": "0a426d20f1dc768b55ca7e801b74d231b457b3ad73a052c535597f10f2ae369a"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_13_s.glb",
+      "bytes": 4976,
+      "sha256": "e52b6886ca568716e0b207ee62904da5c8e5524c5c5abb3a6219880960fcf9ce"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_14_b.glb",
+      "bytes": 5580,
+      "sha256": "6d91292e71942ac454f220a2bf6e9553c2f4570e179187cde8725c1a94d9b193"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_14_d.glb",
+      "bytes": 5580,
+      "sha256": "9442bc31bd40ef47f07ef0866cea35f86f1d39dbfac41d455e353356cc1919e4"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_14_f.glb",
+      "bytes": 5580,
+      "sha256": "28ee29e41de093e930db0e624c10f4bd866e2941d8a7ef21661558fa37d1504d"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_14_s.glb",
+      "bytes": 5580,
+      "sha256": "9442bc31bd40ef47f07ef0866cea35f86f1d39dbfac41d455e353356cc1919e4"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_15_b.glb",
+      "bytes": 4392,
+      "sha256": "b21dda567f8573550e2342d80fb1aacd1c7e6ad3391efafe1f063390917079ca"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_15_d.glb",
+      "bytes": 4392,
+      "sha256": "0f81bdc56aa8ec046fef3bc85995b53b20002c7df8d774790513a3c9e65e1ac7"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_15_f.glb",
+      "bytes": 4392,
+      "sha256": "37eb0df6f43586deeaf4880e2713437455364ba3132941fd265a2f06ecdd5621"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_15_s.glb",
+      "bytes": 4392,
+      "sha256": "0f81bdc56aa8ec046fef3bc85995b53b20002c7df8d774790513a3c9e65e1ac7"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_16_b.glb",
+      "bytes": 4360,
+      "sha256": "f51abc0352e511daba38b55b264f2d8c7a9f9c4665217c5e9d12b8e75ee26893"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_16_d.glb",
+      "bytes": 4360,
+      "sha256": "f7cfd6ad19626907a30e67c9bf7a6e86a779046391f13795e5cb91c707e789a9"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_16_f.glb",
+      "bytes": 4360,
+      "sha256": "ed94853d132e02ce47a3bc78624bc5daa8c4c4ecdce08f85e58e80ef1b0bafff"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_16_s.glb",
+      "bytes": 4360,
+      "sha256": "f7cfd6ad19626907a30e67c9bf7a6e86a779046391f13795e5cb91c707e789a9"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_17_b.glb",
+      "bytes": 4376,
+      "sha256": "0e5f095df513b4ee5c617da5a6a9f371ec51dbcaa847e33544dc9629ddbabdd4"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_17_d.glb",
+      "bytes": 4376,
+      "sha256": "fe7cacf0236ee10e0e9c98c284196f68316b4b4fe631c673df60228c5f762f3d"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_17_f.glb",
+      "bytes": 4376,
+      "sha256": "0a01297edc525b705dc47f193d0a954ef43ed0400c5bf7774125b2988e41cff4"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_17_s.glb",
+      "bytes": 4376,
+      "sha256": "fe7cacf0236ee10e0e9c98c284196f68316b4b4fe631c673df60228c5f762f3d"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_18_b.glb",
+      "bytes": 3792,
+      "sha256": "d0d0aa0040c088da6235993e04220a19f2157ee82c7ab24e1f8e21cc8248bd8a"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_18_d.glb",
+      "bytes": 3792,
+      "sha256": "8d04f0c0d39abaf006543b9b3b742a545f172fd88fb15d3a37f932f28a3a91c9"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_18_f.glb",
+      "bytes": 3792,
+      "sha256": "64ef9b0aa646119b27907c97efc07cf44106a4f68ea9221f2f79deabbd85802f"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_18_s.glb",
+      "bytes": 3792,
+      "sha256": "8d04f0c0d39abaf006543b9b3b742a545f172fd88fb15d3a37f932f28a3a91c9"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_19_b.glb",
+      "bytes": 3788,
+      "sha256": "828660e0803a2a3efd887da6400d5c7f78744c4a965ac4b8163e445c0bc41ece"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_19_d.glb",
+      "bytes": 3788,
+      "sha256": "4ce332c7cb6173422d226d597dd27d039e62da373d98807e3aaa60746a693c83"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_19_f.glb",
+      "bytes": 3788,
+      "sha256": "1ca387e7de094dfacbd77b51de6356babe8d7eedf226d5f60e9c78dc02f558f4"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_19_s.glb",
+      "bytes": 3788,
+      "sha256": "4ce332c7cb6173422d226d597dd27d039e62da373d98807e3aaa60746a693c83"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_20_b.glb",
+      "bytes": 3788,
+      "sha256": "b93b56e42b9167e46fa30d251d081a17efcd51c02bfeb31fa02755cb2be4a5f6"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_20_d.glb",
+      "bytes": 3788,
+      "sha256": "9be8005e158434cdcee266b31d92b3c7fcfc6bc13ed2bea3a039c091897cb251"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_20_f.glb",
+      "bytes": 3788,
+      "sha256": "5680bd3119bd922b33f29b17fab7e5e22763d841f0c99666a8a14ab73e1bce0d"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_20_s.glb",
+      "bytes": 3788,
+      "sha256": "9be8005e158434cdcee266b31d92b3c7fcfc6bc13ed2bea3a039c091897cb251"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_21_b.glb",
+      "bytes": 3176,
+      "sha256": "afef43f3c2d4b099304dfc19ca2979297e233a77b8d831efe58d4fa7406c17da"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_21_d.glb",
+      "bytes": 3176,
+      "sha256": "f67848020aea6fc690ac04eaba6bd6fb7e510b27435de0ff97b21c6cef0ab233"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_21_f.glb",
+      "bytes": 3176,
+      "sha256": "9267eeff3694ed4f9f2b49e6afdd7b759856757f3dde2355ef76b09bdd74ca09"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_21_s.glb",
+      "bytes": 3176,
+      "sha256": "f67848020aea6fc690ac04eaba6bd6fb7e510b27435de0ff97b21c6cef0ab233"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_22_b.glb",
+      "bytes": 3792,
+      "sha256": "0e5967d8f14368d79ddcc5863202480bf1b5cb1b6e768f1b4ae9028584417cd4"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_22_d.glb",
+      "bytes": 3792,
+      "sha256": "98fb5e8a408abe1bcd2f9e85c3ca54aafce93a2cc9c28a4008e45f11ad38a65a"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_22_f.glb",
+      "bytes": 3792,
+      "sha256": "30b5e80029d6ca7dd2bfa385de0c04447980246dba0ec176dfb94a7f76c4e5d4"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_22_s.glb",
+      "bytes": 3792,
+      "sha256": "98fb5e8a408abe1bcd2f9e85c3ca54aafce93a2cc9c28a4008e45f11ad38a65a"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_23_b.glb",
+      "bytes": 4376,
+      "sha256": "b132e06b0d98dad274005d830ac29f520a8de0f6bdd670701ca56490542d1b36"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_23_d.glb",
+      "bytes": 4376,
+      "sha256": "366dbb168eca16224af9b5d32a068943a80d7bcc104b83615a30f7fdb1c7db85"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_23_f.glb",
+      "bytes": 4376,
+      "sha256": "1eda7da4d3d6fa0dfadd5eee01869996a18f56d4755602cb0d0d69b2401d5891"
+    },
+    {
+      "path": "mods/physics_exam/models/fr_thin_23_s.glb",
+      "bytes": 4376,
+      "sha256": "366dbb168eca16224af9b5d32a068943a80d7bcc104b83615a30f7fdb1c7db85"
+    },
+    {
+      "path": "mods/physics_exam/models/show_water.glb",
+      "bytes": 1468,
+      "sha256": "b185fa2699493f69c01a0820535a28028c487cb00c7f98fe9b95d7eb769e38cb"
+    },
+    {
+      "path": "mods/physics_exam/server/prefabs.json",
+      "bytes": 290731,
+      "sha256": "1b6ebc8957b33293e77f01942978ce5162e913e1671263031a236af573a74338"
+    },
+    {
+      "path": "mods/physics_exam/server/worlds.json",
+      "bytes": 221,
+      "sha256": "1144a7fa2042d0db5392dbbc20bea698a2f5bbe0e786a8dc4e725094da892a7c"
+    },
+    {
+      "path": "mods/physics_exam/sounds/concrete.wav",
+      "bytes": 18566,
+      "sha256": "4b544d853d0b111383273042294e792156443854910153011e723ef81ea04628"
+    },
+    {
+      "path": "mods/physics_exam/sounds/metal.wav",
+      "bytes": 18566,
+      "sha256": "a994798cf8133c3ffd9679ded6d59a4771cea8067ab141ab9de40de7a4350623"
+    },
+    {
+      "path": "mods/physics_exam/sounds/water.wav",
+      "bytes": 18566,
+      "sha256": "3fd43e5979d97cdada16f203d2212a87ba40c6704b7f82271adbebdb27f64fbc"
+    },
+    {
+      "path": "mods/physics_exam/textures/wood-oak.png",
+      "bytes": 1222635,
+      "sha256": "4bb0e20f4438753254a46c12a98a18d0a9d7edf184c30ebda2c042326006d9c7"
+    },
+    {
+      "path": "mods/physics_exam/ui/hud.json",
+      "bytes": 2051,
+      "sha256": "4a4a19220f891117c2cd0d729d22877f7c7ca7f7faba30b3e296b96ea728745c"
+    },
+    {
+      "path": "docs/PHYSICS_EXAM.md",
+      "bytes": 8341,
+      "sha256": "ab9285cd80a5e692bec020bef22b7a77fbcc0a0126387b07a84bec6c3f0b0bec"
+    },
+    {
+      "path": "docs/PHYSICS_LIB.md",
+      "bytes": 22543,
+      "sha256": "8c1c34ca5c53defdd69dd32dbc9c33f11f1651b2982e4afb4f2813dedbdd68b3"
+    },
+    {
+      "path": "tools/physics-exam-session.json",
+      "bytes": 589,
+      "sha256": "96f29e4078c7f9d2395142eaeec6c75691dfa2ab400f31887ba5b7411a6a74b3"
+    },
+    {
+      "path": "tools/Start-PhysicsExam.ps1",
+      "bytes": 1155,
+      "sha256": "6e5fcbbc50cfbb0bdc60fb808dc86137a8df9402a22dc435587913cb4ba33cdd"
+    },
+    {
+      "path": "tools/generate_physics_showcase.py",
+      "bytes": 11413,
+      "sha256": "ffa0ab12ce446b831abb3fd9d5ecc64f3412aa8762caa684c4f7897343f18691"
+    },
+    {
+      "path": "docs/evidence/physics-showcase/CHANGES.md",
+      "bytes": 5167,
+      "sha256": "ba1a6e20d0c1eb915056cd75bdfa8f6c02edd8f3e15fd4ab7308072b04d7948b"
+    },
+    {
+      "path": "docs/evidence/physics-showcase/destruction-gl.png",
+      "bytes": 364750,
+      "sha256": "31b9966294e929dd4ad72e9b573bfa513fdf6460b827110b138ba545c5a2c8ac"
+    },
+    {
+      "path": "docs/evidence/physics-showcase/geometry.json",
+      "bytes": 2731,
+      "sha256": "c350fea6ea16ba3391e20448c45c0f0aff443d191c7fdcb8f52148b7b611ad16"
+    },
+    {
+      "path": "docs/evidence/physics-showcase/native-results.json",
+      "bytes": 6352,
+      "sha256": "71c3589c652a3517f669af7a3f207021a05819114f9a5694b060ed77a43e0c51"
+    },
+    {
+      "path": "docs/evidence/physics-showcase/opengl-ctest.log",
+      "bytes": 3871,
+      "sha256": "096659386de7c1d574b9c124f00e0a8f392a596c31959d3138bc6f49703e9ce0"
+    },
+    {
+      "path": "docs/evidence/physics-showcase/physics-numerical.log",
+      "bytes": 23794,
+      "sha256": "5f13ff6eb64a61b17a449521143250a30f963c88b327f796c7161b5710843f46"
+    },
+    {
+      "path": "docs/evidence/physics-showcase/REQUEST.md",
+      "bytes": 25442,
+      "sha256": "3a162ff25e78385a9a2a3ece39abce86eecff75ed09dd73522bd89cedeac3366"
+    },
+    {
+      "path": "docs/evidence/physics-showcase/structure-gl.png",
+      "bytes": 331363,
+      "sha256": "0a08517627a7fc10dcd787386cd660f782baf830edf12062c484561a48ffb0a0"
+    },
+    {
+      "path": "docs/evidence/physics-showcase/VALIDATION.md",
+      "bytes": 9552,
+      "sha256": "7b908964e066477ef3ca451bf5b02ea64b8ad36b3e84dee490faa2e72fb1f08e"
+    },
+    {
+      "path": "docs/evidence/physics-showcase/vulkan-ctest.log",
+      "bytes": 3871,
+      "sha256": "fec44e48ecb3637a1623fba7de78f6c157f76fcaa623a35cdf86ab04692e461e"
+    },
+    {
+      "path": "docs/evidence/physics-showcase/vulkan-parallel-cpu-overload.log",
+      "bytes": 48686,
+      "sha256": "224ffce53cd3c89cda0a3f0e8e2aecde47d90ef38b19bdd36d89a00b8b457424"
+    },
+    {
+      "path": "docs/evidence/physics-showcase/water-gl.png",
+      "bytes": 380422,
+      "sha256": "321b8b8f389a9bcf04c11803d3ecc69a9dac4b0bfc05c5c7a3d355c5b730708a"
+    },
+    {
+      "path": "docs/evidence/physics-showcase/WORK.md",
+      "bytes": 4802,
+      "sha256": "486caed63f487aad84c79e7c4118c1c8ff6f81c7ba0886586e0df45567eccda7"
+    }
+  ],
+  "total_bytes": 19145540
+}

@@ -1,0 +1,23 @@
+{
+  "feature": "physics_exam stylized wood texture revision 2",
+  "date": "2026-10-28T17:36:23.116121",
+  "backup": "C:\\NoContent-backups\\physics-exam-stylized-wood-20261028-173623",
+  "texture": "mods\\physics_exam\\textures\\wood-oak.png",
+  "sha256": "4BB0E20F4438753254A46C12A98A18D0A9D7EDF184C30EBDA2C042326006D9C7",
+  "previous_sha256": {
+    "source": "CAF2D6A58E36F3D2597EC2BA7432EDBE931D4022931F4947D925A5EE4C092419",
+    "package": "CAF2D6A58E36F3D2597EC2BA7432EDBE931D4022931F4947D925A5EE4C092419"
+  },
+  "dimensions": [
+    1254,
+    1254
+  ],
+  "mode": "RGB",
+  "bytes": 1222635,
+  "imagegen": "built-in edit/style-transfer",
+  "prompt": "docs\\evidence\\physics-exam\\WOOD_TEXTURE_STYLIZED_PROMPT.md",
+  "code_changed": false,
+  "physics_changed": false,
+  "userdata_changed": false,
+  "verification": "PNG decode and installed source/package SHA256 equality; no code changes"
+}

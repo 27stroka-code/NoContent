@@ -1,0 +1,15 @@
+{
+  "steel_texture": "textures/brushed-steel.png",
+  "resolution": [
+    1254,
+    1254
+  ],
+  "metallic": 0.9,
+  "roughness": 0.49,
+  "paint_metallic": 0.04,
+  "paint_roughness": 0.59,
+  "physics_recipes_unchanged": 28,
+  "coating_roughness": 0.6,
+  "rounding_max_m": 0.018,
+  "rounding_min_dimension_fraction": 0.13
+}

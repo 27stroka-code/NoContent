@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "events": [
+    {"id":"impact","label":"Impact","mode":"event"},
+    {"id":"damage","label":"Panel damage","mode":"event"},
+    {"id":"thermal","label":"Temperature","mode":"state"},
+    {"id":"joint_broken","label":"Joint break","mode":"event"},
+    {"id":"fracture","label":"Fracture","mode":"event"},
+    {"id":"fluid_enter","label":"Fluid entry","mode":"event"}
+  ],
+  "metrics": [
+    {"id":"body_size","label":"Body dimensions","field":"body_size","type":"vector","group":"Setup","unit":"m","min":0,"max":3,"events":["impact"]},
+    {"id":"other_size","label":"Other body dimensions","field":"other_size","type":"vector","group":"Setup","unit":"m","min":0,"max":5,"events":["impact"]},
+    {"id":"wall_thickness","label":"Other body's local Z size","field":"other_size_z","group":"Setup","unit":"m","min":0,"max":1,"events":["impact"]},
+    {"id":"body_mass","label":"Body mass","field":"body_mass","group":"Setup","unit":"kg","min":0,"max":2400,"events":["impact"]},
+    {"id":"body_density","label":"Material density","field":"body_density","group":"Setup","unit":"kg/m3","min":0,"max":8000,"events":["impact"]},
+    {"id":"body_material","label":"Body material","field":"material","source":"event_meta","type":"category","categories":["core:concrete","core:steel","core:wood","core:glass"],"group":"Setup","unit":"id","events":["impact","damage"]},
+    {"id":"other_material","label":"Other body material","field":"other_material","source":"event_meta","type":"category","categories":["core:concrete","core:steel","core:wood","core:glass"],"group":"Setup","unit":"id","events":["impact","damage"]},
+    {"id":"incoming_velocity","label":"Incoming velocity","field":"incoming_velocity","type":"vector","group":"Contact","unit":"m/s","min":-20,"max":20,"events":["impact"]},
+    {"id":"incoming_spin","label":"Incoming angular velocity","field":"incoming_spin","type":"vector","group":"Contact","unit":"rad/s","min":-20,"max":20,"events":["impact"]},
+    {"id":"body_up","label":"Body up direction","field":"body_up","type":"vector","group":"Contact","unit":"ratio","min":-1,"max":1,"events":["impact"]},
+    {"id":"contact_point","label":"Contact point","field":"contact_point","type":"vector","group":"Contact","unit":"m","min":-10,"max":10,"events":["impact"]},
+    {"id":"contact_normal","label":"Contact normal","field":"contact_normal","type":"vector","group":"Contact","unit":"ratio","min":-1,"max":1,"events":["impact"]},
+    {"id":"contact_feature","label":"Box contact feature","field":"box_feature","type":"category","categories":["face","edge","corner"],"group":"Contact","unit":"id","events":["impact"]},
+    {"id":"contact_area","label":"Sampled manifold area","field":"manifold_area","group":"Contact","unit":"m2","min":0,"max":2,"events":["impact"]},
+    {"id":"wall_damage","label":"Wall maximum zone damage","field":"max_damage","source":"damage","group":"Outcome","unit":"ratio","min":0,"max":1,"events":["impact","damage"]},
+    {"id":"live_wall_damage","label":"Current wall damage","field":"wall_damage","source":"live","group":"Live state","unit":"ratio","min":0,"max":1,"events":["impact"]},
+    {"id":"live_wall_temperature","label":"Current wall temperature","field":"wall_temperature","source":"live","group":"Live state","unit":"K","min":293.15,"max":400,"events":["impact"]},
+    {"id":"live_projectile_temperature","label":"Current projectile temperature","field":"projectile_temperature","source":"live","group":"Live state","unit":"K","min":293.15,"max":423.15,"events":["impact"]},
+    {"id":"live_projectile_velocity","label":"Current projectile velocity","field":"projectile_velocity","source":"live","type":"vector","group":"Live state","unit":"m/s","min":-60,"max":60,"events":["impact"]},
+    {"id":"wall_cracked","label":"Wall crack flag","field":"cracked","source":"damage","group":"Outcome","unit":"0 or 1","min":0,"max":1,"events":["impact","damage"]},
+    {"id":"wall_stress","label":"Wall compressive stress","field":"compressive_stress","source":"damage","group":"Outcome","unit":"Pa","min":0,"max":100000000,"events":["impact","damage"]},
+    {"id":"temperature","label":"Temperature","field":"temperature_k","group":"Outcome","unit":"K","min":273,"max":573,"events":["thermal"]},
+    {"id":"joint_area","label":"Joint cross-section","field":"area_m2","group":"Setup","unit":"m2","min":0,"max":1,"events":["joint_broken"]},
+    {"id":"joint_axial_load","label":"Joint axial load","field":"axial_force_n","group":"Contact","unit":"N","min":-100000,"max":100000,"events":["joint_broken"]},
+    {"id":"joint_fatigue","label":"Joint fatigue at failure","field":"fatigue_damage","group":"Outcome","unit":"ratio","min":0,"max":1,"events":["joint_broken"]},
+    {"id":"fragment_count","label":"Fragment count","field":"fragments","group":"Outcome","unit":"count","min":0,"max":128,"events":["fracture"]},
+    {"id":"submerged_fraction","label":"Submerged fraction","field":"submerged_fraction","group":"Contact","unit":"ratio","min":0,"max":1,"events":["fluid_enter"]}
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "feature": "physics_exam 0.4.0: intermediate damage, visible cracks and physical surface spall",
+  "date": "2026-10-28T17:56:04.178544",
+  "backup": "C:\\NoContent-backups\\physics-exam-spall-20261028-175603",
+  "userdata_modified": false,
+  "enabled_mods_modified": false,
+  "doriax_modified": false,
+  "verification": [
+    "Release GL/VK build",
+    "Physics Lib + Materials Lib CTests GL/VK",
+    "isolated native GL/VK: all six impacts, mid-speed surface spall, persistent crack batch, blocking backing and mass conservation"
+  ],
+  "files": [
+    {
+      "path": "NoContent.exe",
+      "bytes": 7662080,
+      "sha256": "C253CE0AFF2D8B38EB15197548A063B837A6218FB6E3908D72D9171E8C1F40B9"
+    },
+    {
+      "path": "renderers\\vulkan\\NoContent.exe",
+      "bytes": 7679488,
+      "sha256": "1604FADB114BB67A947B4EDB21A052F036CF07B7D3BF74B114E4BE33026E60A2"
+    },
+    {
+      "path": "mods\\physics_exam\\client\\main.lua",
+      "bytes": 17674,
+      "sha256": "C42E85C0C9FC321DF794D2877C2240E1A4E83EC7DC5756616760CF14E80A776C"
+    },
+    {
+      "path": "mods\\physics_exam\\manifest.json",
+      "bytes": 1576,
+      "sha256": "BA20810A9620C83D0F820DB522859245723F6ADA765DE073E75DEB158CEF5D97"
+    },
+    {
+      "path": "mods\\physics_exam\\README.md",
+      "bytes": 6677,
+      "sha256": "C5E76FEE02293277E4E748C9EFBE9CBA3C810069F734D991BCC14C16B8572DE1"
+    },
+    {
+      "path": "mods\\physics_exam\\server\\prefabs.json",
+      "bytes": 10660,
+      "sha256": "7E593DBFB56B310841BA2421270615BF1A7F072973BC3D467C96CAC395A77EE1"
+    },
+    {
+      "path": "mods\\physics_exam\\server\\worlds.json",
+      "bytes": 207,
+      "sha256": "B654C9B6B3DF380305C5CC3F208B1913A9249A07E6AE2A722A3A541042A678F1"
+    },
+    {
+      "path": "mods\\physics_exam\\textures\\wood-oak.png",
+      "bytes": 1222635,
+      "sha256": "4BB0E20F4438753254A46C12A98A18D0A9D7EDF184C30EBDA2C042326006D9C7"
+    },
+    {
+      "path": "mods\\physics_exam\\ui\\hud.json",
+      "bytes": 2051,
+      "sha256": "4A4A19220F891117C2CD0D729D22877F7C7CA7F7FABA30B3E296B96EA728745C"
+    },
+    {
+      "path": "docs\\PHYSICS_EXAM.md",
+      "bytes": 6677,
+      "sha256": "C5E76FEE02293277E4E748C9EFBE9CBA3C810069F734D991BCC14C16B8572DE1"
+    },
+    {
+      "path": "docs\\PHYSICS_LIB.md",
+      "bytes": 17558,
+      "sha256": "3FC4D5822E3ED2F0B7CAC6883C9A40E7898D59A0CCDD832E82C061B3955DDEEB"
+    },
+    {
+      "path": "docs\\PHYSICS_MODELS.md",
+      "bytes": 21636,
+      "sha256": "48A5C99D8EFF5755CB23F012D70B4BA63DB4BE2A568017696E54ABF69238DE67"
+    },
+    {
+      "path": "docs\\evidence\\physics-exam\\spall-gl-acceptance.txt",
+      "bytes": 86,
+      "sha256": "FFE2087D0E1585352CE8A81A0B624708BB86AE3E6D3CACDDBA5EAF55BBAEB277"
+    },
+    {
+      "path": "docs\\evidence\\physics-exam\\spall-gl-ctest.log",
+      "bytes": 10849,
+      "sha256": "8C1F90F04D4505AB7C58B96E1E31E471568C8588045BB958F6582B65D442E190"
+    },
+    {
+      "path": "docs\\evidence\\physics-exam\\spall-gl-native.log",
+      "bytes": 139,
+      "sha256": "51FAF18C92743931F61B43A24CE8FEE10577CFCA577D1782BD4BF79930F737EA"
+    },
+    {
+      "path": "docs\\evidence\\physics-exam\\spall-gl-transitions.log",
+      "bytes": 545,
+      "sha256": "0FE8A235EF49F736A282E5DBBB5374913730AFE42C689B573EB942B9141FFD04"
+    },
+    {
+      "path": "docs\\evidence\\physics-exam\\spall-vk-acceptance.txt",
+      "bytes": 86,
+      "sha256": "FFE2087D0E1585352CE8A81A0B624708BB86AE3E6D3CACDDBA5EAF55BBAEB277"
+    },
+    {
+      "path": "docs\\evidence\\physics-exam\\spall-vk-ctest.log",
+      "bytes": 10849,
+      "sha256": "BABB525726E0708761BC99826A6F3067E0661E60BF31FAC2620AFBCE69D12B25"
+    },
+    {
+      "path": "docs\\evidence\\physics-exam\\spall-vk-native.log",
+      "bytes": 139,
+      "sha256": "2B405881070BC29BB8DC9C95877BBFBC8A0A5E53DEAB229C853B9C1070CDE300"
+    },
+    {
+      "path": "docs\\evidence\\physics-exam\\spall-vk-transitions.log",
+      "bytes": 545,
+      "sha256": "40F6819D200396343C4082C62D100E8A1DF1568B7179B7938848DB69D78782E0"
+    },
+    {
+      "path": "docs\\evidence\\physics-exam\\SPALL_FIX.md",
+      "bytes": 4752,
+      "sha256": "8FF9B2EDED6ABCCF5E35D83AFC2126FE4B3CC72C0DAD5DBCBBD51F85192DAD9B"
+    }
+  ]
+}

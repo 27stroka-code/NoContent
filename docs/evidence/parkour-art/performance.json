@@ -1,0 +1,42 @@
+[
+  {
+    "backend": "gl",
+    "height": 1200.0,
+    "baseline": false,
+    "samples": 1501,
+    "gpu_ms": 2.008325849433711,
+    "frame_ms": 2.7514224516988675,
+    "stage": "before",
+    "fps": 363.4483680914028
+  },
+  {
+    "backend": "gl",
+    "height": 1200.0,
+    "baseline": false,
+    "samples": 1501,
+    "gpu_ms": 0.3913351419053964,
+    "frame_ms": 1.350263491005996,
+    "stage": "after",
+    "fps": 740.5961922698236
+  },
+  {
+    "backend": "vk",
+    "height": 1200.0,
+    "baseline": false,
+    "samples": 1501,
+    "gpu_ms": 2.6576943770819454,
+    "frame_ms": 9.263583011325784,
+    "stage": "before",
+    "fps": 107.94959129500823
+  },
+  {
+    "backend": "vk",
+    "height": 1200.0,
+    "baseline": false,
+    "samples": 1501,
+    "gpu_ms": 1.4848552498334444,
+    "frame_ms": 9.5202017988008,
+    "stage": "after",
+    "fps": 105.03979024120726
+  }
+]

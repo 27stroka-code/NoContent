@@ -1,0 +1,17 @@
+{
+  "reflection_lab.sample": {
+    "label": "Material sample",
+    "parts": [{"shape":"box","size":[1.91,0.16,4.4]}],
+    "physics": {"type":"static"}
+  },
+  "reflection_lab.target": {
+    "label": "Reflection target",
+    "parts": [{"shape":"box","size":[0.95,1.8,0.46]}],
+    "physics": {"type":"static"}
+  },
+  "reflection_lab.strip": {
+    "label": "Emissive strip",
+    "parts": [{"shape":"box","size":[0.72,0.13,0.15]}],
+    "physics": {"type":"static"}
+  }
+}

@@ -1,0 +1,483 @@
+{
+  "installed_at": "2026-11-05T21:39:36.062382+03:00",
+  "destination": "C:\\NoContent-Portable\\NoContent",
+  "backup": "C:\\NoContent-backups\\cinematic-shadows-20261105-213935",
+  "mod": "fpei_plot",
+  "version": "0.2.2",
+  "files_verified": 94,
+  "bytes": 52360096,
+  "protected_shader_hashes_verified": 218,
+  "files": [
+    {
+      "file": "mods/fpei_plot/manifest.json",
+      "bytes": 1381,
+      "sha256": "e32cb365e9762840076ef6fb552b3d7ff4c4aa13b3c3d26b23267eae56203418"
+    },
+    {
+      "file": "mods/fpei_plot/README.md",
+      "bytes": 2893,
+      "sha256": "c32dbaa31bb3182d192d3d039099a580a3d5a8be1e9485edaacde28d0c9bdb77"
+    },
+    {
+      "file": "mods/fpei_plot/client/main.lua",
+      "bytes": 22765,
+      "sha256": "d9697432c0ffbb2415188d6aeb7e762065407cedf9b2bc34bec380ad11cdec4f"
+    },
+    {
+      "file": "mods/fpei_plot/models/architecture.glb",
+      "bytes": 5926828,
+      "sha256": "34237b5dfb8668528e5fda5f1b8b243205427b77898909cee6883431512d9635"
+    },
+    {
+      "file": "mods/fpei_plot/models/carriage-pbr.glb",
+      "bytes": 2542600,
+      "sha256": "6d7edc1c1cd7d314e537f2dc457b59d2a7b9598a1071eba76b632efd66559d51"
+    },
+    {
+      "file": "mods/fpei_plot/models/cctv-pbr.glb",
+      "bytes": 2586676,
+      "sha256": "fbe3c3b198ca317a8b29ccbeaa7f9e8e454f7c6b42486bc365cfeb217c40b98f"
+    },
+    {
+      "file": "mods/fpei_plot/models/door-pbr.glb",
+      "bytes": 2675672,
+      "sha256": "2938eb9ad7ec2a86930ee4c3cda2335f903f57ff3d943af43760e8b6f2ad6b1d"
+    },
+    {
+      "file": "mods/fpei_plot/models/lever-pbr.glb",
+      "bytes": 2542644,
+      "sha256": "b341bda927d0b43f469565b0f135398f4d9c27a1eb46a3355a237f873209014f"
+    },
+    {
+      "file": "mods/fpei_plot/models/load-pbr.glb",
+      "bytes": 2586704,
+      "sha256": "6eed1430f6d16c6d9f1e986b4ead3064d4e0a56f6dd641720631c1bc4e9d70c7"
+    },
+    {
+      "file": "mods/fpei_plot/models/pin-pbr.glb",
+      "bytes": 2542612,
+      "sha256": "f95cab75a75b0e91862791d43abebb34702d996f8723784281fd411ecef89eb7"
+    },
+    {
+      "file": "mods/fpei_plot/models/plate-pbr.glb",
+      "bytes": 2586676,
+      "sha256": "54e9b5ae902e2e326210dff92556dca60c42b628c3fb7f6ad1ae9556c0b8d5ae"
+    },
+    {
+      "file": "mods/fpei_plot/models/plug-pbr.glb",
+      "bytes": 2631620,
+      "sha256": "7f9b21ebee01ce8f1cfa6037f7f56272264ac04e4e901bde91b51d0bc337c50d"
+    },
+    {
+      "file": "mods/fpei_plot/models/signs_a.glb",
+      "bytes": 49168,
+      "sha256": "850b2ea52dd6db4648e0cfbad826f294f50e258561f8189160531b2d4de7f625"
+    },
+    {
+      "file": "mods/fpei_plot/models/signs_b.glb",
+      "bytes": 38968,
+      "sha256": "06b7c5f24dd07aafef42e14dd91bea0227f3c0b797154093f920e6b0a84e3ab3"
+    },
+    {
+      "file": "mods/fpei_plot/server/prefabs.json",
+      "bytes": 21102,
+      "sha256": "4fc6c677da65abf75e3bf6442d6bb257680958a4adf9a02e393693fe0ba01bf2"
+    },
+    {
+      "file": "mods/fpei_plot/server/worlds.json",
+      "bytes": 209,
+      "sha256": "37713174a80c4fc335641a4fce640bfdb9ecd6e8b0b0e9d05ffd51a3a8aee015"
+    },
+    {
+      "file": "mods/fpei_plot/sounds/hum.wav",
+      "bytes": 132344,
+      "sha256": "5206ff9991c40e531b3242812121a6e3cb12ae91a3be2ee81f80163ec2a8bba3"
+    },
+    {
+      "file": "mods/fpei_plot/sounds/lock.wav",
+      "bytes": 13274,
+      "sha256": "754b5b8a483ad6b34f49b64985d0797ae899298e88cfb329e86449178aa53766"
+    },
+    {
+      "file": "mods/fpei_plot/sounds/metal.wav",
+      "bytes": 26504,
+      "sha256": "37f96eef0d0845e04a58bfca1ca9e4b1a6a7c28870469e66952468bee5a9ee3e"
+    },
+    {
+      "file": "mods/fpei_plot/sounds/motor.wav",
+      "bytes": 52964,
+      "sha256": "58ef6d247205f6e53a4d16f798a8101d9242fc9f1591e6800401e079d0b7a867"
+    },
+    {
+      "file": "mods/fpei_plot/sounds/power.wav",
+      "bytes": 110294,
+      "sha256": "ed4382606430867895d61dddde53ed9c1df14a42863de781a1cb6bb15f32c0f0"
+    },
+    {
+      "file": "mods/fpei_plot/textures/brushed-steel.png",
+      "bytes": 2452242,
+      "sha256": "a0597afd24869c8e144a809e98a4938fbdfa0c2c8c1632add82b1fc50da40ee0"
+    },
+    {
+      "file": "mods/fpei_plot/textures/concrete.png",
+      "bytes": 2629592,
+      "sha256": "8581f2b2332a7d1f13a9eb08bb7f71535e8e51839c779f1bec37fe910161748a"
+    },
+    {
+      "file": "mods/fpei_plot/textures/door_sign.png",
+      "bytes": 8464,
+      "sha256": "9900684bb0356020213bd38a6e838bb386d9c2f7ce55515b6bc234e6ada4f1b8"
+    },
+    {
+      "file": "mods/fpei_plot/textures/far.png",
+      "bytes": 6879,
+      "sha256": "244671b45f5e732822c2b087e570c8677184f8fcefd62992b66242d1bd3b2e6f"
+    },
+    {
+      "file": "mods/fpei_plot/textures/hoist.png",
+      "bytes": 8615,
+      "sha256": "78a4f701ca9262c5c974c6fce86de44e69beed74b47d95e1ed5edeeaa9e80b10"
+    },
+    {
+      "file": "mods/fpei_plot/textures/near.png",
+      "bytes": 6891,
+      "sha256": "078b6d93b60afdf277782e61a86c103a6dea3582718f1680d524590b6c640814"
+    },
+    {
+      "file": "mods/fpei_plot/textures/next.png",
+      "bytes": 7326,
+      "sha256": "bdab682da4c298b1ab7c4d004316421070e75218932ceef99a50f6d92a4b4f5e"
+    },
+    {
+      "file": "mods/fpei_plot/textures/power.png",
+      "bytes": 12170,
+      "sha256": "b18412bbd7c7255e7245210774d019ffe2e18dc99847e16310e32e14e7214b76"
+    },
+    {
+      "file": "mods/fpei_plot/textures/selector.png",
+      "bytes": 10337,
+      "sha256": "958834cd36cafddb564bb7e6ebc97fdb09b5ff9c80672eb2b9c764a07d8d0ea7"
+    },
+    {
+      "file": "mods/fpei_plot/textures/title.png",
+      "bytes": 8544,
+      "sha256": "5315aed6436ff850db92c2ee68d749bd1a96f6f6de4461b93ae1fe5a462d3500"
+    },
+    {
+      "file": "mods/fpei_plot/ui/hud.json",
+      "bytes": 3871,
+      "sha256": "1a7c553d2ef70c7ec2767fb8a09974c4f5964aec7d576f99a0e9f704c2fd601e"
+    },
+    {
+      "file": "docs/plot/FPEI_BRIEF.md",
+      "bytes": 12821,
+      "sha256": "ab1ac02fa5e18ac2f90343a7da8cc6a1f59fca74c4ff7770c77312c056cd9909"
+    },
+    {
+      "file": "docs/plot/FPEI_CAMERA_BRIEF.md",
+      "bytes": 10377,
+      "sha256": "db390e4529ef693114f59eca2e2f04cd8d29dd1381f5e077dc2cc806d64d4884"
+    },
+    {
+      "file": "docs/plot/FPEI_SCENE.md",
+      "bytes": 20032,
+      "sha256": "f25bf485c7c0927ee63f8285767163f77b11da982b2a39da0bdfd8ea833bddf5"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/cable.png",
+      "bytes": 633905,
+      "sha256": "4f2700dfad7ebd7094a542cdd0b286d6ef8827f377579b02b9bc109ae84677a8"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/ctest-gl.log",
+      "bytes": 5054,
+      "sha256": "4400a52c7b10a30ae1e03bb74a42149d0c1075c110f3d11ae0a44c0687dbd8c9"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/ctest-vk.log",
+      "bytes": 5054,
+      "sha256": "b665a5de9e90511aecdd3a7744d67357fa6b6e0b2256eaf76605ec28ecaaeb9f"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/emergency.png",
+      "bytes": 629476,
+      "sha256": "9d1679f2884e75418546ea6bde4ce2d7448afb9ccfef9d1bf0d1035168dbde69"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/headless-scene.log",
+      "bytes": 7580,
+      "sha256": "a2a0055362b618b94430a3c2a8e215e38ee9ef96bb8beb7a910b2b7b7688e9a3"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/legacy-camera-regression.log",
+      "bytes": 143,
+      "sha256": "935f9795bb1aa583ca79c6a8354f630611ec1b947eb30d1ca7d37fb344b0a1fa"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/metal-assets.json",
+      "bytes": 335,
+      "sha256": "2a034564a2244117226db1fdaf70a66347533bbdf2c6ebc9b3c9cb28a3c8ffae"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/native-gl-result.txt",
+      "bytes": 141,
+      "sha256": "7f7e423918c100e1f353038f1edb7bbbc57634beb110af5156a20e4d65846b1d"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/native-gl.log",
+      "bytes": 9647,
+      "sha256": "c3dc4b920a71e4a23410d10cb0bb0a81698ca9620213d202de11d0a25727a0f6"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/native-restart-gl.log",
+      "bytes": 8512,
+      "sha256": "c2f5d344323a09e64e6e6cff9951a3b86ba1db6cdaa382224cef8bc6a3835658"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/native-restart-result.txt",
+      "bytes": 116,
+      "sha256": "a478f1d0d677047154bfb31699741ec6ee1e7323bc72e09e4a466284207d9bfe"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/native-vk-result.txt",
+      "bytes": 141,
+      "sha256": "a63a3847a7811bcc97bc283d6309bc5aac652925d56a054c57001f1d566285e6"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/native-vk.log",
+      "bytes": 9223,
+      "sha256": "289203e11369d045f86d921ba781f4bb4e933d3cdb8b9ddd01e5dc285cb1e4a2"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/open.png",
+      "bytes": 1166304,
+      "sha256": "b6470768f17fa385bacb960842ce7109f0c32308ea2c502534e6f4abf33641b0"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/physics-before-metal.json",
+      "bytes": 2556,
+      "sha256": "f1941b96be1b685fe08b46bb93331b22b17e089378daccd46177b82fc42418fa"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/powered.png",
+      "bytes": 1057246,
+      "sha256": "a0c9d7be793adedd1ca32b163a2adbc0ceb69563ce5984edb91957d94800ca29"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/taa-coverage.json",
+      "bytes": 2299,
+      "sha256": "649394fc540d86c62f08128d3adef7664a2d706acbaf0afd9ffcbfb78ca3ec08"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/taa-edges.json",
+      "bytes": 402,
+      "sha256": "b1bf3f2c331e1e2e1acd47b4260819aedfa961e8ce133b07063c4a12e2235ef4"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/VALIDATION.md",
+      "bytes": 6686,
+      "sha256": "f29c25c1434ba3c7a2f1c6b240bc5032e5646ea6e674988820ce9d4efd5af780"
+    },
+    {
+      "file": "tools/Start-FPEI.ps1",
+      "bytes": 1305,
+      "sha256": "b317d0618d29886aca6220ee0db3fd6b4dc980384d7ac74b86f9e36d767bae75"
+    },
+    {
+      "file": "tools/fpei-session.json",
+      "bytes": 543,
+      "sha256": "0af7ac2007bab5b6ece64fef8b0ebe0058bd4a68d81bf8447ccce60103b1aa3d"
+    },
+    {
+      "file": "Запустить There is a Plot.cmd",
+      "bytes": 126,
+      "sha256": "0abd2afe97c93668367713e281469ba7ed41acef9b73fbc8c2e9d7b14c58796e"
+    },
+    {
+      "file": "Запустить There is a Plot Vulkan.cmd",
+      "bytes": 126,
+      "sha256": "110dbfdc34a257edab3af0b0dedf0b74e37f7263a833352f2ba91366a759e616"
+    },
+    {
+      "file": "docs/TAA.md",
+      "bytes": 11295,
+      "sha256": "2481e2bb09c95f82265d26a9455901c938d31f0f96a609026dd79a46896a67d7"
+    },
+    {
+      "file": "docs/CAMERA_AND_AVATAR_API_V0.md",
+      "bytes": 8694,
+      "sha256": "717c275d48c7de7b116cfdb1171b343b49a60be284742d19e7226bf4af4cc8c4"
+    },
+    {
+      "file": "assets/shaders/taa/resolve.glsl",
+      "bytes": 4882,
+      "sha256": "294db89eeb9b3c928c94dd2aee9d15307861ad930ce14b8fb8f0794e5c70fce7"
+    },
+    {
+      "file": "assets/shaders/taa_glsl410.sdat",
+      "bytes": 6322,
+      "sha256": "d83eaa7d1b829f6520caa1ec3028e71bb138b3a8d31804b620f08156d29e7eb8"
+    },
+    {
+      "file": "assets/shaders/taa_spirv10.sdat",
+      "bytes": 22371,
+      "sha256": "bc400b75870c3500d3016b11e5bde28eb799c43c0b8525899dc077f140d392eb"
+    },
+    {
+      "file": "NoContent.exe",
+      "bytes": 7849472,
+      "sha256": "cbdc0c38f4d9b3e7bdeb35f6ab5448809404b9bdeb23afe22a45f4cb0db686ed"
+    },
+    {
+      "file": "renderers/vulkan/NoContent.exe",
+      "bytes": 7866880,
+      "sha256": "05e3ea5704ecdcb9e8c4e4def26cbbea39b247f1003f84405abd341e4758b5f3"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/cable-reload/FIX.md",
+      "bytes": 3988,
+      "sha256": "4182f59ad81f32670b9ea006aab0c63b1799c876d012234b973a008917167f49"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/cable-reload/fpei-cable-full-gl.log",
+      "bytes": 141,
+      "sha256": "7f7e423918c100e1f353038f1edb7bbbc57634beb110af5156a20e4d65846b1d"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/cable-reload/fpei-cable-full-vk.log",
+      "bytes": 141,
+      "sha256": "a63a3847a7811bcc97bc283d6309bc5aac652925d56a054c57001f1d566285e6"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/cable-reload/fpei-cable-test.log",
+      "bytes": 7628,
+      "sha256": "3965987365fd87096eca96dd23fbc5c24e847228351e502834168c215ceb8ae1"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/cable-reload/fpei-power-recovery-gl.log",
+      "bytes": 117,
+      "sha256": "23db8c9375da78e3b248aac8f9e48d019a7b135e78cf2274c8ecc6f4567b6ce9"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/cable-reload/fpei-power-recovery-vk.log",
+      "bytes": 117,
+      "sha256": "46243f8f291057c015bd345e97b61d454fa02a14dce51b481f1a22ddfb41f9d0"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/cable-reload/fpei-real-reload-gl.log",
+      "bytes": 116,
+      "sha256": "a478f1d0d677047154bfb31699741ec6ee1e7323bc72e09e4a466284207d9bfe"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/cable-reload/fpei-real-reload-vk.log",
+      "bytes": 116,
+      "sha256": "9b1436a14e61a13881bf823ea9a6a728bdd0b5d8837eaf759caecd2a020aa20e"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/cable-reload/fpei-user-session-recovery-vk.log",
+      "bytes": 125,
+      "sha256": "7c8c68cdca4d94a93cf667ed76a44579e195e8815fc03f5d7ec9e1cbf5b60e5a"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/cable-reload/full-native-gl.log",
+      "bytes": 9730,
+      "sha256": "575f0de1c226c072073b7f1855025ba86dea094c6a428d06ecc407a457df0594"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/cable-reload/full-native-vk.log",
+      "bytes": 9306,
+      "sha256": "4c21be8feff4507c387dba68ab440a954e1675cc0f4e1fab9cace17a0e847a23"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/cable-reload/user-copy-native-vk.log",
+      "bytes": 13058,
+      "sha256": "5a00e6340006231479de5860d657ac45895cde1fb584653aa213761b3af61e1f"
+    },
+    {
+      "file": "docs/WORLD_HUD_ANCHORS.md",
+      "bytes": 3846,
+      "sha256": "b2bc581089b7a349970d4a8b9ef18cd1195f6afbbdfb60acd73b895b7880f72f"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/interaction-prompts/fpei-presentation-test.log",
+      "bytes": 15967,
+      "sha256": "42f29627253e859028e016c0429eaf5a88fe35c68649657f50520ce460205b04"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/interaction-prompts/fpei-prompt-native-gl.log",
+      "bytes": 141,
+      "sha256": "7f7e423918c100e1f353038f1edb7bbbc57634beb110af5156a20e4d65846b1d"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/interaction-prompts/fpei-prompt-native-vk.log",
+      "bytes": 141,
+      "sha256": "a63a3847a7811bcc97bc283d6309bc5aac652925d56a054c57001f1d566285e6"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/interaction-prompts/fpei-prompt-reload-vk.log",
+      "bytes": 116,
+      "sha256": "9b1436a14e61a13881bf823ea9a6a728bdd0b5d8837eaf759caecd2a020aa20e"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/interaction-prompts/fpei-prompt-test.log",
+      "bytes": 7670,
+      "sha256": "023b8480fc9bbc59ada126251a82dd083eb9ed9277d38222054cdd74f8922ba0"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/interaction-prompts/prompt-render-gl.log",
+      "bytes": 14095,
+      "sha256": "7736a8296b790a7c8898eae18f97403ce533b231d6df574869453459bb52da9e"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/interaction-prompts/prompt-render-vk.log",
+      "bytes": 13806,
+      "sha256": "85bfa20fa1c3a7883348673f61c26a1d9745136058fc91d5d0c379d3a53334fb"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/interaction-prompts/prompt.png",
+      "bytes": 579622,
+      "sha256": "40403412972424c54f81672f357ae9e8030bd93342897803caa6e3e7717f91db"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/interaction-prompts/VALIDATION.md",
+      "bytes": 4692,
+      "sha256": "9edc205740ad4c20c73b518bfc32cf4411115dafb7b29d84fa0a485f27a52451"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/interaction-prompts/world-hud-check-vk.log",
+      "bytes": 68,
+      "sha256": "ce237c361bddd38dad5247894d12bb608b727762f967ddf2747b1fca860be8da"
+    },
+    {
+      "file": "docs/evidence/fpei-plot/interaction-prompts/world-hud-check.log",
+      "bytes": 68,
+      "sha256": "9c8e2ffaca803e3a773952dd36da17ad2f3346bba9876449d7cf69103e29ea50"
+    },
+    {
+      "file": "assets/shaders/hdr_chromatic_glsl410.sdat",
+      "bytes": 1789,
+      "sha256": "db72538cf7dc13f39fb6eba650f6832cc254f1a9445cd04e277654db4667f953"
+    },
+    {
+      "file": "assets/shaders/hdr_chromatic_spirv10.sdat",
+      "bytes": 8003,
+      "sha256": "6a59794d9c7d1c2e01e361f306537d2a329512fd1806ea28d9b95d0cb94ff209"
+    },
+    {
+      "file": "assets/shaders/sun_shafts_hdr_glsl410.sdat",
+      "bytes": 14755,
+      "sha256": "70857375d4385e48ea0f9fbd8249a84116a765e4481153b157f7824cfdecbadc"
+    },
+    {
+      "file": "assets/shaders/sun_shafts_hdr_spirv10.sdat",
+      "bytes": 38681,
+      "sha256": "93f6a7525b50a42114dc89e7772f170c455c016e2447bdee573808e591a46557"
+    },
+    {
+      "file": "docs/CINEMATIC_POSTPROCESS.md",
+      "bytes": 3158,
+      "sha256": "479da55fb40e6c4191a572ce08f3d57e5e5c8502bd09a867e148c1c1160a9a0c"
+    }
+  ],
+  "physics_recipes_verified": 28
+}

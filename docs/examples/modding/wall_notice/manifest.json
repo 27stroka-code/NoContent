@@ -1,0 +1,14 @@
+{
+  "id": "wall_notice",
+  "name": "Wall Notice",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "clientEntry": "client/main.lua",
+  "dependencies": [
+    "event_demo"
+  ],
+  "capabilities": [
+    "ui_overlay"
+  ],
+  "content": []
+}

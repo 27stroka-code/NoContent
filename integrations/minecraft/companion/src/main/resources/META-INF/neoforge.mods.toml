@@ -1,0 +1,22 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mixins]]
+config="nocontent-server.mixins.json"
+[[mods]]
+modId="nc_bridge_companion"
+version="0.1.0"
+displayName="NoContent Server Compatibility"
+description='''Optional negotiated ULTRAKILL capabilities. Does not replace winterF server mods.'''
+[[dependencies.nc_bridge_companion]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.238,21.2)"
+ordering="NONE"
+side="SERVER"
+[[dependencies.nc_bridge_companion]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="SERVER"

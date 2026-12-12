@@ -1,0 +1,4 @@
+{
+ "gi_check.panel":{"label":"Red bounce source","parts":[{"shape":"box","size":[0.3,3,5],"color":[1,0.02,0.02]}],"physics":{"type":"static"}},
+ "gi_check.block":{"label":"Dynamic occluder","parts":[{"shape":"box","size":[3,3,0.4],"color":[0.9,0.9,0.9]}],"physics":{"type":"static"}}
+}

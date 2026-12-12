@@ -1,0 +1,1 @@
+PASS Terminal discovered with session_files, stale catalog refreshed, normal session launched twice, workspace persisted

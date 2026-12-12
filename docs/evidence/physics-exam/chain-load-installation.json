@@ -1,0 +1,62 @@
+{
+  "feature": "physics_exam 0.4.1: N starts chain load, B works from ready",
+  "date": "2026-10-28T18:16:31.140682",
+  "backup": "C:\\NoContent-backups\\physics-exam-chain-load-20261028-181631",
+  "executables_changed": false,
+  "userdata_changed": false,
+  "verification": [
+    "Lua 5.4 syntax",
+    "isolated native OpenGL and Vulkan: delayed N and direct B, actual break and falling chain"
+  ],
+  "executable_sha256": {
+    "NoContent.exe": "C253CE0AFF2D8B38EB15197548A063B837A6218FB6E3908D72D9171E8C1F40B9",
+    "renderers\\vulkan\\NoContent.exe": "1604FADB114BB67A947B4EDB21A052F036CF07B7D3BF74B114E4BE33026E60A2"
+  },
+  "files": [
+    {
+      "path": "mods\\physics_exam\\client\\main.lua",
+      "bytes": 18071,
+      "sha256": "0E5B49819B68911C644EC4B88893EA8D758E20429C0938317F81A0497285DEC1"
+    },
+    {
+      "path": "mods\\physics_exam\\manifest.json",
+      "bytes": 1582,
+      "sha256": "C3CEBC05B9B25698BFBE5C7F9A992C14B3D7B83EEC59A0940B57308BB6A8A54A"
+    },
+    {
+      "path": "mods\\physics_exam\\README.md",
+      "bytes": 7033,
+      "sha256": "82E1C7C2EF89AAD82376485B8086ECDF97D3940A70AA7578D702E557496F5755"
+    },
+    {
+      "path": "docs\\PHYSICS_EXAM.md",
+      "bytes": 7033,
+      "sha256": "82E1C7C2EF89AAD82376485B8086ECDF97D3940A70AA7578D702E557496F5755"
+    },
+    {
+      "path": "docs\\evidence\\physics-exam\\CHAIN_LOAD_FIX.md",
+      "bytes": 2913,
+      "sha256": "50C1A718262990F091BA509F5652FB43F131A9BBAABCC1357C01551E86C826E4"
+    },
+    {
+      "path": "docs\\evidence\\physics-exam\\chain-load-gl-native.log",
+      "bytes": 254,
+      "sha256": "0C662D2AEFE28D78A4C81F084F52612791D77DFC416FEF49FB7E44CF2B24BE7D"
+    },
+    {
+      "path": "docs\\evidence\\physics-exam\\chain-load-vk-native.log",
+      "bytes": 254,
+      "sha256": "41022C94609AF46837A904F250BD908B2E54374A694874D435CDF8BF60DE3724"
+    },
+    {
+      "path": "docs\\evidence\\physics-exam\\chain-load-gl-acceptance.txt",
+      "bytes": 199,
+      "sha256": "0275A6F7C8F3759895DD0FE771D188246103B431B418F588D65BFF054FA60D55"
+    },
+    {
+      "path": "docs\\evidence\\physics-exam\\chain-load-vk-acceptance.txt",
+      "bytes": 199,
+      "sha256": "0275A6F7C8F3759895DD0FE771D188246103B431B418F588D65BFF054FA60D55"
+    }
+  ]
+}

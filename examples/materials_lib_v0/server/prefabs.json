@@ -1,0 +1,6 @@
+{
+  "materials_lib_v0.cube": {
+    "label": "Materials Lib cube", "parts": [{"shape":"box", "size":[0.8,0.8,0.8]}],
+    "physics": {"type":"dynamic", "density":40}
+  }
+}

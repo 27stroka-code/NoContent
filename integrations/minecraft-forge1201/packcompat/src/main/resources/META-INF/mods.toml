@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="nc_bridge_packcompat"
+version="0.1.0"
+displayTest="IGNORE_ALL_VERSION"
+displayName="NoContent Archive Compatibility Addon"
+description='''Isolated Forge 1.20.1 pack integration: controller ownership and runtime diagnostics. Content remains implemented by its original mods.'''
+[[dependencies.nc_bridge_packcompat]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.28]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.nc_bridge_packcompat]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.nc_bridge_packcompat]]
+modId="nc_bridge_companion"
+mandatory=true
+versionRange="[0.1.0]"
+ordering="AFTER"
+side="BOTH"

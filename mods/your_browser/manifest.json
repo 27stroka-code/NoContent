@@ -1,0 +1,11 @@
+{
+  "id": "your_browser",
+  "name": "Your Browser",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "dependencies": [],
+  "content": [],
+  "clientEntry": "client/main.lua",
+  "capabilities": [],
+  "description": "Интерактивный браузер на 3D-экране. Открывается значком глобуса в Q Workspace. Требуются обновлённая NoContent и компонент Your Browser для Windows x64."
+}

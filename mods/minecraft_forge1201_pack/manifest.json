@@ -1,0 +1,24 @@
+{
+  "id": "minecraft_forge1201_pack",
+  "version": "0.1.0",
+  "apiVersion": 1,
+  "name": "Minecraft Bridge В· Forge 1.20.1 Archive",
+  "description": "Separate compatibility addon for the selected Minecraft 1.20.1 / Forge 47.4.28 pack. F7 shows the actual runtime and server capabilities.",
+  "dependencies": [
+    "minecraft_bridge"
+  ],
+  "clientEntry": "client/main.lua",
+  "content": [],
+  "capabilities": [
+    "minecraft_runtime",
+    "ui_overlay"
+  ],
+  "settings": [
+    {
+      "id": "intro",
+      "label": "Show Forge pack connection hint",
+      "type": "boolean",
+      "default": true
+    }
+  ]
+}

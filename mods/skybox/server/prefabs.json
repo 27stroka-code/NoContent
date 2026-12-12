@@ -1,0 +1,32 @@
+{
+  "skybox.island": {
+    "label": "Парящий остров",
+    "world_model": "models/island.glb",
+    "parts": [
+      {"shape":"box","size":[18.5,8.6,10],"offset":[-9.25,-4,-7]},
+      {"shape":"box","size":[18.5,8.6,10],"offset":[9.25,-4,-7]},
+      {"shape":"box","size":[10,8.6,14],"offset":[-13.5,-4,5]}
+    ],
+    "physics": {
+      "type":"static", "density":0.1, "friction":0.85, "restitution":0,
+      "colliders":[
+        {"shape":"box","size":[18.5,1.2,10],"offset":[-9.25,-0.6,-7]},
+        {"shape":"box","size":[18.5,1.2,10],"offset":[9.25,-0.6,-7]},
+        {"shape":"box","size":[10,1.2,14],"offset":[-13.5,-0.6,5]}
+      ]
+    }
+  },
+  "skybox.tree": {
+    "label": "Дерево — 19 м",
+    "world_model":"models/tree.glb",
+    "world_animation":"wind",
+    "parts":[{"shape":"box","size":[25.5,19,25.5],"offset":[0,9.5,0]}],
+    "physics": {
+      "type":"static", "density":1, "friction":0.8, "restitution":0,
+      "colliders":[
+        {"shape":"cylinder","radius":0.72,"height":9.5,"offset":[0,4.75,0]},
+        {"shape":"box","size":[2.8,0.25,2.8],"offset":[0,0.125,0]}
+      ]
+    }
+  }
+}

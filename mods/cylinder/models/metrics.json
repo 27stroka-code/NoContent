@@ -1,0 +1,79 @@
+{
+  "wall_height_m": 89.0,
+  "inner_radius_m": 25.0,
+  "wall_thickness_m": 10.0,
+  "outer_radius_m": 35.0,
+  "collision_triangles": 34970,
+  "collision_regions": 73,
+  "pond": {
+    "center": [
+      10,
+      0,
+      0
+    ],
+    "radius_x": 7,
+    "radius_z": 6,
+    "depth": 5
+  },
+  "dune": {
+    "center": [
+      -11,
+      3,
+      0
+    ],
+    "radius": 9,
+    "height": 3
+  },
+  "stairs": {
+    "steps": 500,
+    "turns": 2,
+    "rise_m": 0.178,
+    "width_m": 3.0,
+    "path_length_m": 295.3097094374406
+  },
+  "shell": {
+    "triangles": 14958,
+    "decoded_values": 326238,
+    "bytes": 3936128,
+    "bounds_min": [
+      -35.0,
+      -6.0,
+      -35.0
+    ],
+    "bounds_max": [
+      35.0,
+      90.0,
+      35.0
+    ]
+  },
+  "sand": {
+    "triangles": 19008,
+    "decoded_values": 172836,
+    "bytes": 849712,
+    "bounds_min": [
+      -25.0,
+      -5.0,
+      -25.0
+    ],
+    "bounds_max": [
+      25.0,
+      3.0,
+      25.0
+    ]
+  },
+  "water": {
+    "triangles": 2208,
+    "decoded_values": 24293,
+    "bytes": 256512,
+    "bounds_min": [
+      3.0,
+      0.0,
+      -6.0
+    ],
+    "bounds_max": [
+      17.0,
+      0.0,
+      6.0
+    ]
+  }
+}

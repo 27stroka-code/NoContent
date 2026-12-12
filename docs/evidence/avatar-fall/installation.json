@@ -1,0 +1,27 @@
+{
+  "installed_at": "2026-10-27T20:51:37.932395+03:00",
+  "destination": "C:\\NoContent-Portable\\NoContent",
+  "backup": "C:\\NoContent-backups\\avatar-fall-20261027-205137",
+  "changed_files": [
+    "NoContent.exe",
+    "renderers/vulkan/NoContent.exe",
+    "docs/PLAYER_AVATAR.md",
+    "docs/evidence/avatar-fall/gl-build.log",
+    "docs/evidence/avatar-fall/gl-crouch_down90.log",
+    "docs/evidence/avatar-fall/gl-crouch_down90.png",
+    "docs/evidence/avatar-fall/gl-fall.log",
+    "docs/evidence/avatar-fall/gl-fall.png",
+    "docs/evidence/avatar-fall/gl-fall_down.log",
+    "docs/evidence/avatar-fall/gl-fall_down.png",
+    "docs/evidence/avatar-fall/gl-fall_half.log",
+    "docs/evidence/avatar-fall/gl-fall_half.png",
+    "docs/evidence/avatar-fall/VALIDATION.md",
+    "docs/evidence/avatar-fall/vk-build.log",
+    "docs/evidence/avatar-fall/vk-fall-indoors.log"
+  ],
+  "user_data_modified": false,
+  "binaries": {
+    "NoContent.exe": "D1054A6C6A228BD401240215D3578322507EFC750F965137FB4F4F02C426BEA0",
+    "renderers/vulkan/NoContent.exe": "D82C8284D17C722F5CA54E72E0E357E4DA1E07DE21B5E879CE104DFD7096ACE3"
+  }
+}

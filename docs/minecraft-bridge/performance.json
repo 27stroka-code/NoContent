@@ -1,0 +1,75 @@
+{
+  "scope": "Short local integrated winterF world; companion installed; stationary/pad; no new chunk travel; no unchanged-server baseline",
+  "active_seconds": 16.508,
+  "inactive": {
+    "host_frame_ms": {
+      "p50": 13.3373,
+      "p95": 17.7416,
+      "p99": 40.9012
+    },
+    "bridge_update_with_upload_ms": {
+      "p50": 4.5735,
+      "p95": 11.55,
+      "p99": 23.244
+    },
+    "server_tick_ms": {
+      "p50": 33.1833,
+      "p95": 64.2153,
+      "p99": 79.1182
+    },
+    "companion_step_ms": {
+      "p50": 0.0009,
+      "p95": 0.0015,
+      "p99": 0.0019
+    },
+    "server_samples": 201,
+    "host_samples": 2744
+  },
+  "active": {
+    "host_frame_ms": {
+      "p50": 13.336,
+      "p95": 15.1115,
+      "p99": 33.7565
+    },
+    "bridge_update_with_upload_ms": {
+      "p50": 4.4459,
+      "p95": 6.7189,
+      "p99": 11.4254
+    },
+    "server_tick_ms": {
+      "p50": 8.3541,
+      "p95": 49.2003,
+      "p99": 51.1905
+    },
+    "companion_step_ms": {
+      "p50": 0.1893,
+      "p95": 0.5371,
+      "p99": 0.8365
+    },
+    "server_samples": 330,
+    "host_samples": 1186
+  },
+  "java_capture_ms": {
+    "p50": 2.1706,
+    "p95": 4.5783,
+    "p99": 6.5708
+  },
+  "java_frame_ms": {
+    "p50": 16.7706,
+    "p95": 20.2979,
+    "p99": 26.1731
+  },
+  "resolution": [
+    [
+      "960",
+      "540"
+    ]
+  ],
+  "java_max_heap_mib": 3199.6,
+  "cpp_cpu_machine_percent": 3.6,
+  "cpp_max_working_set_mib": 187.4,
+  "java_cpu_machine_percent": 66.0,
+  "java_max_working_set_mib": 4597.3,
+  "ipc_frame_mib_per_s": 58.13,
+  "received_frames_per_s": 29.39
+}

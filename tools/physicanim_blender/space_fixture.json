@@ -1,0 +1,14 @@
+{
+  "target": {"size":[4,2.4,0.3],"material":"core:concrete","position":[0,1.22,-1.7],"damage_model":"core:damage_accumulation","damage_parameters":{"supports":"clamped","cells_x":3,"cells_y":3}},
+  "visual_position":[0.95,1.42,-1.37],
+  "camera":{"position":[2.25,2.25,3.8],"target":[0,1.32,-1.45]},
+  "thermal":{"wall_k":293.15,"projectile_k":393.15,"specific_heat":880,"conductance":2000000},
+  "shots":[
+    {"size":[0.52,0.52,0.52],"material":"core:concrete","position":[0,1.43,0.9],"velocity":[0,0,-12],"euler":[0,0,0]},
+    {"size":[0.62,0.62,0.62],"material":"core:concrete","position":[-0.18,1.43,0.9],"velocity":[1.35,0,-18],"euler":[0,32,0]},
+    {"size":[0.72,0.72,0.72],"material":"core:concrete","position":[0.15,1.43,0.9],"velocity":[-1.6,0,-28],"euler":[26,32,0]},
+    {"size":[0.61,0.61,0.61],"material":"core:concrete","position":[0,1.43,0.9],"velocity":[0.6,0,-20],"euler":[0,0,0]},
+    {"size":[0.61,0.61,0.61],"mass":2100,"material":"core:concrete","position":[0,1.43,0.9],"velocity":[0,0,-55],"euler":[0,0,0]},
+    {"size":[0.61,0.61,0.61],"mass":2100,"material":"core:concrete","position":[0,1.43,0.9],"velocity":[0,0,-70],"euler":[0,0,0]}
+  ]
+}

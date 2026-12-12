@@ -1,0 +1,19 @@
+Your Browser for NoContent (Windows x64, Doriax 0.8.5)
+
+1. Close NoContent. Install the NoContent build that supports Your Browser.
+2. Extract this archive into the folder containing NoContent.exe.
+3. Place your_browser.zip in mods and enable Your Browser in the session.
+   Press Q, open the Workspace dock, and select the globe icon.
+   A physical browser panel appears in front of you. Its address bar and
+   navigation buttons sit along the top of the screen and respond in Q.
+4. Enter an HTTPS address, then press Enter or click Go.
+5. In Q, drag the panel's rim or corners to resize it. Point at the panel
+   and press E to pick it up. Right click to drop it. Press Esc first if
+   the page has keyboard focus. The X on the screen removes the panel.
+
+The component lives in components/your-browser. Remove that directory with
+NoContent closed to remove the browser. It is shared by OpenGL and Vulkan.
+The browser has one tab and uses a temporary browsing context.
+
+CEF 158.0.6+g23f1736, Chromium 158.0.8127.89.
+See CEF-LICENSE.txt and CHROMIUM-CREDITS.html inside the component.

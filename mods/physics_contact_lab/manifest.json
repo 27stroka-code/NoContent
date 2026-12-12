@@ -1,0 +1,23 @@
+{
+  "id": "physics_contact_lab",
+  "name": "Physics Lib — Spring Contact Lab",
+  "version": "0.4.0",
+  "apiVersion": 1,
+  "clientEntry": "client/main.lua",
+  "dependencies": [],
+  "capabilities": [
+    "physics_models",
+    "materials",
+    "ui_overlay",
+    "input_capture",
+    "camera_control",
+    "world_query"
+  ],
+  "content": [
+    "physics_contact_lab.anchor",
+    "physics_contact_lab.load",
+    "physics_contact_lab.wall"
+  ],
+  "description": "Real spring load versus concrete wall. Compact diagnostics; midpoint estimates never enable fracture.",
+  "controls": "N launch/next; 1-4 select case; R reset; C free/overview. Q > Inspector for details."
+}

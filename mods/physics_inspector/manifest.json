@@ -1,0 +1,7 @@
+{
+  "id": "physics_inspector", "name": "Physics Debug Inspector", "version": "0.8.0", "apiVersion": 1,
+  "dependencies": [], "clientEntry": "client/main.lua", "content": [],
+  "capabilities": ["ui_overlay", "physics_debug", "world_query", "session_files"],
+  "description": "Read-only physics diagnostics in Q Workspace. Bodies, models, forces, contacts, damage, energy and constraints.",
+  "controls": "Q > Physics Inspector. Select a body, switch tabs, freeze a snapshot or export it."
+}

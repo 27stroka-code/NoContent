@@ -1,0 +1,21 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="nc_bridge_client"
+version="0.1.0"
+displayTest="IGNORE_ALL_VERSION"
+displayName="NoContent Minecraft Bridge Client"
+description='''Local rendering/input adapter for NoContent. Uses the selected Minecraft launcher profile.'''
+[[dependencies.nc_bridge_client]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.28]"
+ordering="NONE"
+side="CLIENT"
+[[dependencies.nc_bridge_client]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="CLIENT"

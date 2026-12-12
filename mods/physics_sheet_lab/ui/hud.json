@@ -1,0 +1,6 @@
+[
+  {"id":"controls","type":"text","anchor":"stretch","x":23,"y":25,"width":780,"height":24,"font_size":15,
+   "text":"N   test cut    Q, click   draw / commit    Q + E   grab","color":[0.99,0.97,0.88,1]},
+  {"id":"status","type":"text","anchor":"stretch","x":23,"y":53,"width":720,"height":20,"font_size":13,
+   "text":" ","color":[0.91,0.94,0.96,1]}
+]

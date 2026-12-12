@@ -1,0 +1,15 @@
+{
+  "backend": "vk",
+  "quality": "medium",
+  "dynamic": false,
+  "turn": false,
+  "room": 25.0,
+  "frames": 3321,
+  "gpu_frame_mean_ms": 1.6483206010137605,
+  "frame_mean_ms": 4.349219406227366,
+  "local_video_bytes": 180731904.0,
+  "gi_atlas_bytes": 2211840.0,
+  "traced_rays": 990122.0,
+  "probes": 1728.0,
+  "fps": 229.92631702327196
+}

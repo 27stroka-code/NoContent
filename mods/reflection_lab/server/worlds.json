@@ -1,0 +1,8 @@
+[
+  {
+    "id": "materials",
+    "name": "Reflection Lab — материалы и отражения",
+    "room": {"x": 18, "y": 6, "z": 21, "ceiling": true},
+    "objects": []
+  }
+]

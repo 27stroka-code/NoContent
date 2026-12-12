@@ -1,0 +1,21 @@
+{
+  "id": "physics_friction_lab",
+  "name": "Physics Lib — Friction Lab",
+  "version": "0.1.0",
+  "apiVersion": 1,
+  "clientEntry": "client/main.lua",
+  "dependencies": [],
+  "capabilities": [
+    "physics_models",
+    "materials",
+    "camera_control",
+    "input_capture",
+    "ui_overlay"
+  ],
+  "content": [
+    "physics_friction_lab.ramp",
+    "physics_friction_lab.box"
+  ],
+  "description": "Один ящик и один уклон со сменными накладками. Physics Lib сообщает о скольжении.",
+  "controls": "1 — лёд | 2 — сталь | 3 — дерево | 4 — резина | N — отпустить ящик | R — сброс"
+}

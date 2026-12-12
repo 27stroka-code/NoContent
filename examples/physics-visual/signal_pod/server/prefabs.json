@@ -1,0 +1,18 @@
+{
+  "signal_pod.beacon":{
+    "label":"Signal Pod", "world_model":"models/beacon.glb", "world_animation":"Folded",
+    "parts":[{"shape":"box","size":[2,1,0.75]}],
+    "physics":{"type":"dynamic","mass":2,"friction":0.65,"restitution":0.06,
+      "colliders":[{"shape":"box","size":[0.94,0.8,0.73]}]}
+  },
+  "signal_pod.dock":{
+    "label":"Reference", "world_model":"models/beacon.glb", "world_animation":"Folded",
+    "parts":[{"shape":"box","size":[2,1,0.75]}],
+    "physics":{"type":"static","colliders":[{"shape":"box","size":[0.94,0.8,0.73]}]}
+  },
+  "signal_pod.parked":{
+    "label":"Parked", "world_model":"models/parked.glb",
+    "parts":[{"shape":"box","size":[1.2,1,0.75]}],
+    "physics":{"type":"static","colliders":[{"shape":"box","size":[0.94,0.8,0.73]}]}
+  }
+}

@@ -1,0 +1,13 @@
+Physics Lib public API demo
+simulation_seconds=5.0000002607703
+wall_fractured=1
+wall_impulse=69812.626953125
+authority=server
+wall_damage=1.0
+drag_speed=3.206695318222
+slick_speed=2.3084764480591
+joint_broken=1
+grip_speed=0.0
+submerged_volume=0.16146971247037
+cube_speed=23.0
+completed=true

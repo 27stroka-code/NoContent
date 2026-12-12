@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "id": "sheet",
+  "name": "Physics Lib — Cardboard Lab",
+  "world_type": "mod",
+  "world_preset": "physics_sheet_lab.bench",
+  "room": {"x": 14, "y": 7, "z": 14, "ceiling": false, "sun_preset": 1},
+  "mods": ["physics_sheet_lab"],
+  "mod_options": {},
+  "autosave_minutes": 5,
+  "updated": "2026-11-21 00:00",
+  "has_snapshot": true,
+  "player": {"position": [3.6, 0.95, 2.3], "yaw": 0, "pitch": 0, "crouched": false},
+  "entities": []
+}

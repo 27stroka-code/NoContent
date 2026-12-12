@@ -1,0 +1,10 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3060/PCIe/SSE2",
+  "raw_temporal_deviation": 0.04851834900036306,
+  "previous_taa_deviation": 0.029645076005910515,
+  "taa_deviation": 0.0015786504751589753,
+  "sky_previous_deviation": 0.029645076005910515,
+  "sky_deviation": 0.0015786504751589753,
+  "flash_first_frame_error": 0.0019607843137254832,
+  "disocclusion_first_frame_error": 0.001568627450980395
+}

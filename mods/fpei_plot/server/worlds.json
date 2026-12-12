@@ -1,0 +1,13 @@
+[
+  {
+    "id": "auxiliary",
+    "name": "There is a Plot \u2014 FPEI / Auxiliary 07",
+    "room": {
+      "x": 16,
+      "y": 9,
+      "z": 36,
+      "ceiling": true
+    },
+    "objects": []
+  }
+]

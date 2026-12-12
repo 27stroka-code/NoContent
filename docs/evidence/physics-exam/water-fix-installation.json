@@ -1,0 +1,20 @@
+{
+  "date": "2026-10-28T16:39:53.628686+03:00",
+  "mod": "physics_exam",
+  "version": "0.2.1",
+  "cause": "Doriax/Jolt BoxShape default convex radius rejected the 0.04 m service collider at water creation",
+  "fix": "0.25 m service boxes, still 20 m below visual water and guide lines",
+  "native_checks": [
+    "OpenGL: water -> N -> chain -> N/B -> water -> N -> wall -> water -> N",
+    "Vulkan: same registered-action callback transitions"
+  ],
+  "acceptance": "11 callbacks completed; final water scene has 6 bodies including 3 dynamic wood bodies; no MOD_ERROR or physics_body_load_failed",
+  "user_window_controlled": false,
+  "cpp_changed": false,
+  "backup": "C:\\NoContent-backups\\physics-exam-water-20261028-163953",
+  "changed_paths": [
+    "mods/physics_exam/server/prefabs.json",
+    "mods/physics_exam/client/main.lua",
+    "mods/physics_exam/manifest.json"
+  ]
+}

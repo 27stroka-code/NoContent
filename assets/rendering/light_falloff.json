@@ -1,0 +1,6 @@
+{
+  "sun_fill_strength": 1.0,
+  "sun_bounce_reference_irradiance": 0.12,
+  "minimum_sky_fill": 0.18,
+  "balanced_sky_fill": 0.34
+}

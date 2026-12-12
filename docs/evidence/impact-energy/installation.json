@@ -1,0 +1,183 @@
+{
+  "version": "physics_exam 0.6.0 / ImpactEnergyLedger experimental v0",
+  "date": "2026-10-29",
+  "verified_at_utc": "2026-10-29T08:37:17.103937+00:00",
+  "installed_root": "C:\\NoContent-Portable\\NoContent",
+  "backup": "C:\\NoContent-backups\\impact-ledger-install-20261029-113716",
+  "source_backup": "C:/NoContent-backups/impact-ledger-20261029",
+  "checks": {
+    "gl": 32,
+    "vk": 32,
+    "native_cases": 11
+  },
+  "files": [
+    {
+      "path": "NoContent.exe",
+      "sha256": "4b456735c510ed6f1cd303bb5c43336c51fe7db5f73e91499c8e45eea78e0f50",
+      "bytes": 7764992,
+      "previous_sha256": "aaf3018a36f238e236465b1cf2e43e1b1860220b7a384621c68768a949f6af1d"
+    },
+    {
+      "path": "renderers/vulkan/NoContent.exe",
+      "sha256": "e22a9d02467a32e604b862c4c12fddc034fbcdde32819c9b3e4b22fedce3d18c",
+      "bytes": 7782400,
+      "previous_sha256": "bd6a3a691e775aae8a97020e7d5d047f956ae26358be4604ffe9c220bce6819e"
+    },
+    {
+      "path": "mods/physics_exam/client/main.lua",
+      "sha256": "50fa0c76335790123526845fc4c6c3909ee0951e5d2c54905d0d6cbcc19f09b0",
+      "bytes": 27242,
+      "previous_sha256": "6da1f875d595895caa32ebf80bb3231a7680ab98c4499384c31b8da88c962d6f"
+    },
+    {
+      "path": "mods/physics_exam/manifest.json",
+      "sha256": "f792a308e143fed4fa36ea1e34eaeb2ac1614aee0a86beaec48829466c46f1b4",
+      "bytes": 9404,
+      "previous_sha256": "b2cd99115c92d86438fafc3237235b79e3ad05f58ed74982e136a88df3f0d1c0"
+    },
+    {
+      "path": "mods/physics_exam/README.md",
+      "sha256": "f6262f6df9e53e889a68f1d8ef0efbded086f01447ccbf4f12afdcadd11656bb",
+      "bytes": 1961,
+      "previous_sha256": "2177221548a61bb3df8feb9ecfd5f84f634d8a9ca9a7695b2802b8a3c0ed327d"
+    },
+    {
+      "path": "docs/PHYSICS_LIB.md",
+      "sha256": "5b6e2471c89f3db1ee7b7ebd3a16861943472a2cf5b9ab4eab0fe2f1cb26444a",
+      "bytes": 23274,
+      "previous_sha256": "8c1c34ca5c53defdd69dd32dbc9c33f11f1651b2982e4afb4f2813dedbdd68b3"
+    },
+    {
+      "path": "docs/PHYSICS_EXAM.md",
+      "sha256": "c37dbc48dd220eb4c8d03cbd165cf4e37be381e422c979e234c7553cfbf15ff7",
+      "bytes": 8549,
+      "previous_sha256": "ab9285cd80a5e692bec020bef22b7a77fbcc0a0126387b07a84bec6c3f0b0bec"
+    },
+    {
+      "path": "docs/PHYSICS_IMPACT_ENERGY.md",
+      "sha256": "28c9e920b37b5f1942befff2ebaa5decefd7bc98bae3dc6f583c795538433bf6",
+      "bytes": 10858,
+      "previous_sha256": null
+    },
+    {
+      "path": "tools/test_physics_showcase_native.py",
+      "sha256": "99a0b2e57810db3bdefced485b058220fe230eb604db99ce5dabd000c1490b0d",
+      "bytes": 13894,
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/evidence/impact-energy/centre-gl.png",
+      "sha256": "48ec25f985d1a6413333f5bc376294c5953320d8088f546d6a1b6234eedd1033",
+      "bytes": 358017,
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/evidence/impact-energy/gl-baseline.log",
+      "sha256": "ddabe5e416419d53e517194404694391968f7739596058e0a11d92864e1867a9",
+      "bytes": 374,
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/evidence/impact-energy/gl-center.log",
+      "sha256": "4e5f7f0e4d8174321e6107b2285f7176a3b94f30c1804b54e44c303349a252cb",
+      "bytes": 529,
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/evidence/impact-energy/gl-edge.log",
+      "sha256": "33d199d2b8efb50831151f013d71bad53cc05f9cc313253ce0f318b8679e8022",
+      "bytes": 478,
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/evidence/impact-energy/gl-restore.log",
+      "sha256": "c86fd6fa2c434dd6e7dc6e375446aab39a34682fab6b2d7a9d68f933187da766",
+      "bytes": 273,
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/evidence/impact-energy/gl-save.log",
+      "sha256": "0e344c8bae55423fbc2fc76e9e77fb3fc3a97088c9ea9632001097f2ff3ea035",
+      "bytes": 273,
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/evidence/impact-energy/gl-structure.log",
+      "sha256": "b442bd918c543616602cb5dff7baefabf5f69b4d69bdc922719e2cad7f9ec203",
+      "bytes": 494,
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/evidence/impact-energy/gl-water.log",
+      "sha256": "a41778fe16eaad49a329955e2df23aa6da4789040b4c5464919f0b2390725b46",
+      "bytes": 558,
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/evidence/impact-energy/native-results.json",
+      "sha256": "8f220d6697fcff23047c22529968dff5aa80ca12129ddc0ccc96db71c1095de6",
+      "bytes": 1156,
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/evidence/impact-energy/opengl-ctest.log",
+      "sha256": "93e2278111e93e3a940e58b09b0567f2a8be4240c80a249a19768fafe6770b79",
+      "bytes": 3992,
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/evidence/impact-energy/opengl-tests-detail.log",
+      "sha256": "4bb41c06baaa1a73cc4f3b7152cf70890e6d9e26da3c76b0a146572b6d6b2cab",
+      "bytes": 330963,
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/evidence/impact-energy/support-gl.png",
+      "sha256": "7283af648dd7dce0056c999fa7718b3e0c8987db80163c3f3b06f2ed02989a11",
+      "bytes": 372647,
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/evidence/impact-energy/VALIDATION.md",
+      "sha256": "563ef2700557b5283a1445d709e0d5f0861988308c542911d09fb57818d727d9",
+      "bytes": 7653,
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/evidence/impact-energy/vk-center.log",
+      "sha256": "4f34f9abd331a4548cf154b65af5655e28e87dcff3d2b2aa4d8e6785c7df9b61",
+      "bytes": 528,
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/evidence/impact-energy/vk-edge.log",
+      "sha256": "15f388c3c9e14a8e168be3b07efca595987e03cb32f7ffefbea24e21018c1df0",
+      "bytes": 479,
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/evidence/impact-energy/vk-restore.log",
+      "sha256": "8201a6f24a4f5bc1033ae76ae49a73e3e0bd7a27eb9c19729a6371ddf1baa36b",
+      "bytes": 273,
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/evidence/impact-energy/vk-save.log",
+      "sha256": "b6a550aa5b6924aeb751b7e08974234c6a095bceba4b9296f9b5ce4186a47441",
+      "bytes": 273,
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/evidence/impact-energy/vulkan-ctest.log",
+      "sha256": "e3299ef026a50c6b57ebc608794ec811e9c056f2004a185e96b38b98924a7a94",
+      "bytes": 3992,
+      "previous_sha256": null
+    },
+    {
+      "path": "docs/evidence/impact-energy/vulkan-tests-detail.log",
+      "sha256": "01978d95eaee9d2d85781af546d5651da420a832bbb1bf6db96c7fa19ca74db5",
+      "bytes": 331270,
+      "previous_sha256": null
+    }
+  ]
+}

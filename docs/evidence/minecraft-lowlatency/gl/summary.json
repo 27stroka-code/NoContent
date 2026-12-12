@@ -1,0 +1,35 @@
+{
+  "scope": "Local survival winterF, real Java + native bridge; input ACK excludes display and Minecraft server RTT",
+  "active_seconds": 5.029,
+  "received_fps": 59.66,
+  "resolution": [
+    "1920x1080"
+  ],
+  "upload_and_bridge_ms": {
+    "p50": 3.66,
+    "p95": 14.773,
+    "p99": 15.381
+  },
+  "input_application_ack_ms": {
+    "p50": 6.224,
+    "p95": 16.893,
+    "p99": 22.337
+  },
+  "host_frame_ms": {
+    "p50": 13.327,
+    "p95": 15.996,
+    "p99": 17.513
+  },
+  "java_capture_ms": {
+    "p50": 4.225,
+    "p95": 7.121,
+    "p99": 7.827
+  },
+  "java_frame_ms": {
+    "p50": 8.763,
+    "p95": 11.701,
+    "p99": 13.624
+  },
+  "gpu_upload_bytes_per_full_hd_frame": 8294400,
+  "previous_float_upload_bytes_at_same_resolution": 33177600
+}

@@ -1,0 +1,7 @@
+{
+  "scope": "Actual Java client reconciliation; frame-sampled errors, not monitor latency",
+  "samples": 903,
+  "max_reconciliation_error_m": 0.00016390975088215404,
+  "hard_corrections": 0,
+  "max_pending_moves": 16
+}

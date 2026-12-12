@@ -1,0 +1,1 @@
+{"id":"third_person","name":"Вид от третьего лица","version":"1.0.0","apiVersion":1,"dependencies":[],"content":[],"clientEntry":"client/main.lua","capabilities":["camera_control","input_capture"],"description":"Камера за игроком, которая приближается к нему при препятствиях.","controls":"F3 — смена вида. Зажать F3 и прокрутить колёсико — расстояние камеры до 7 м."}

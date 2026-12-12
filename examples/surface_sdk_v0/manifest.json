@@ -1,0 +1,6 @@
+{
+  "id": "surface_sdk_v0", "name": "Surface SDK example", "version": "0.1.0", "apiVersion": 1,
+  "dependencies": [], "clientEntry": "client/main.lua", "content": ["surface_sdk_v0.sample"],
+  "capabilities": ["world_lighting", "world_geometry"],
+  "description": "Optional surface colour hook with mandatory PBR/GI fallback. Enable only in a test session."
+}

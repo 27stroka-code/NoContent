@@ -1,0 +1,3 @@
+legacyForge.runs {
+ gameTestServer { type='gameTestServer'; gameDirectory=project.file('run-gametest'); systemProperty 'forge.enabledGameTestNamespaces','nc_bridge_companion' }
+}

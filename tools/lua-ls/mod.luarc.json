@@ -1,0 +1,12 @@
+{
+  "runtime.version": "Lua 5.5",
+  "workspace.library": ["../../tools/lua-ls/library"],
+  "workspace.checkThirdParty": false,
+  "runtime.builtin": {
+    "coroutine": "disable",
+    "debug": "disable",
+    "io": "disable",
+    "os": "disable",
+    "package": "disable"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "physics_friction_lab.ramp": {
+    "label": "Ramp",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          14,
+          0.4,
+          3
+        ],
+        "color": [
+          0.35,
+          0.45,
+          0.5
+        ]
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "friction": 0.5,
+      "restitution": 0
+    }
+  },
+  "physics_friction_lab.box": {
+    "label": "Steel box",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          0.8,
+          0.8,
+          0.8
+        ],
+        "color": [
+          0.88,
+          0.56,
+          0.23
+        ]
+      }
+    ],
+    "physics": {
+      "type": "dynamic",
+      "friction": 0.5,
+      "restitution": 0
+    }
+  }
+}

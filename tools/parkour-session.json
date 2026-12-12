@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "id": "parkour",
+  "name": "NoContent: Parkour",
+  "world_type": "mod",
+  "world_preset": "parkour.ascent",
+  "room": {
+    "x": 128,
+    "y": 128,
+    "z": 128,
+    "ceiling": false,
+    "sun_preset": 1
+  },
+  "mods": [
+    "parkour"
+  ],
+  "mod_options": {
+    "parkour": {
+      "debug": false
+    }
+  },
+  "autosave_minutes": 5,
+  "updated": "2026-11-07 12:00",
+  "has_snapshot": false,
+  "player": {
+    "position": [
+      23.0,
+      0.95,
+      0.0
+    ],
+    "yaw": 0.01801606855405496,
+    "pitch": 0.08,
+    "crouched": false
+  },
+  "entities": []
+}

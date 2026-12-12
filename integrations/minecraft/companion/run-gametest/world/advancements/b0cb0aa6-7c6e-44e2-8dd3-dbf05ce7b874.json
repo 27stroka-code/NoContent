@@ -1,0 +1,9 @@
+{
+  "minecraft:adventure/shoot_arrow": {
+    "criteria": {
+      "shot_arrow": "2026-10-22 19:21:44 +0300"
+    },
+    "done": true
+  },
+  "DataVersion": 3955
+}

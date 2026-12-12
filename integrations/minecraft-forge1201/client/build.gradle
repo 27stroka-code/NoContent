@@ -1,0 +1,43 @@
+// Client adapter: the only owner of the Minecraft connection and Java rendering.
+sourceSets.test.compileClasspath += sourceSets.main.compileClasspath
+sourceSets.test.runtimeClasspath += sourceSets.main.runtimeClasspath
+// TransportTest is an executable socket regression test, not a JUnit fixture.
+tasks.named('test') { failOnNoDiscoveredTests = false }
+tasks.register('transportTest', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'dev.nocontent.bridge.client.TransportTest'
+}
+tasks.named('check') { dependsOn 'transportTest' }
+tasks.register('movementTest', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'dev.nocontent.bridge.client.MovementTest'
+}
+tasks.named('check') { dependsOn 'movementTest' }
+tasks.register('motionSyncTest', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'dev.nocontent.bridge.client.MotionSyncTest'
+}
+tasks.named('check') { dependsOn 'motionSyncTest' }
+legacyForge.runs.client {
+    systemProperty 'log4j.configurationFile', file('build/moddev/clientLog4j2.xml').toURI().toString()
+    systemProperty 'log4j2.configurationFile', file('build/moddev/clientLog4j2.xml').toURI().toString()
+    if (project.hasProperty('profileDir')) gameDirectory = file(project.property('profileDir'))
+    if (project.hasProperty('bridgeEndpoint')) systemProperty 'nocontent.endpoint', project.property('bridgeEndpoint')
+    if (project.hasProperty('showRuntime')) systemProperty 'nocontent.showRuntime', 'true'
+    if (project.hasProperty('worldQa')) systemProperty 'nocontent.worldQa', 'true'
+    if (project.hasProperty('ownerQa')) {
+        systemProperty 'nocontent.worldQa', 'true'
+        systemProperty 'nocontent.ownerQa', 'true'
+    }
+    if (project.hasProperty('bridgeProfile')) systemProperty 'nocontent.profile', 'true'
+    if (project.hasProperty('predictionQa')) systemProperty 'nocontent.predictionQa', 'true'
+    if (project.hasProperty('mechanicsQa')) systemProperty 'nocontent.mechanicsQa', 'true'
+    if (project.hasProperty('uiQa')) systemProperty 'nocontent.uiQaPath', project.property('uiQa')
+    if (project.hasProperty('offhandQa')) {
+        systemProperty 'nocontent.offhandQa', 'true'
+        systemProperty 'nocontent.uiQaPath', project.property('offhandQa')
+    }
+}

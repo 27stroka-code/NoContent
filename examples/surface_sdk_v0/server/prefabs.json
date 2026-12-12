@@ -1,0 +1,6 @@
+{
+  "surface_sdk_v0.sample": {
+    "label": "SDK surface", "parts": [{"shape": "box", "size": [1.5, 1.5, 1.5]}],
+    "physics": {"type": "static"}, "material": "materials/sample.json"
+  }
+}

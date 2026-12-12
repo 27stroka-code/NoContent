@@ -1,0 +1,21 @@
+{
+  "backend": "gl",
+  "package": "folder",
+  "first_run_exit": 0,
+  "restore_exit": 0,
+  "restored_entities": 16,
+  "metrics": {
+    "simulation_seconds": "5.0000002607703",
+    "authority": "server",
+    "wall_impulse": "69812.626953125",
+    "submerged_volume": "0.16146971247037",
+    "slick_speed": "2.3084764480591",
+    "grip_speed": "0.0",
+    "joint_broken": "1",
+    "wall_damage": "1.0",
+    "drag_speed": "3.206695318222",
+    "cube_speed": "23.0",
+    "wall_fractured": "1",
+    "completed": "true"
+  }
+}

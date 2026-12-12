@@ -1,0 +1,237 @@
+[
+  {
+    "id": "chapter",
+    "type": "text",
+    "anchor": "stretch",
+    "x": 28,
+    "y": 55,
+    "width": 1050,
+    "height": 32,
+    "font_size": 18,
+    "text": " ",
+    "color": [
+      0.85,
+      0.86,
+      0.8,
+      1
+    ]
+  },
+  {
+    "id": "hint",
+    "type": "text",
+    "anchor": "stretch",
+    "x": 28,
+    "y": 680,
+    "width": 1050,
+    "height": 32,
+    "font_size": 16,
+    "text": " ",
+    "color": [
+      0.85,
+      0.86,
+      0.8,
+      1
+    ]
+  },
+  {
+    "id": "caption",
+    "type": "text",
+    "anchor": "stretch",
+    "x": 28,
+    "y": 644,
+    "width": 1050,
+    "height": 32,
+    "font_size": 15,
+    "text": " ",
+    "color": [
+      0.85,
+      0.86,
+      0.8,
+      1
+    ]
+  },
+  {
+    "id": "metric",
+    "type": "text",
+    "anchor": "stretch",
+    "x": 28,
+    "y": 88,
+    "width": 1050,
+    "height": 32,
+    "font_size": 12,
+    "text": " ",
+    "color": [
+      0.85,
+      0.86,
+      0.8,
+      1
+    ]
+  },
+  {
+    "id": "feed",
+    "type": "text",
+    "anchor": "stretch",
+    "x": 28,
+    "y": 24,
+    "width": 1100,
+    "height": 28,
+    "font_size": 14,
+    "text": " ",
+    "color": [
+      0.65,
+      0.77,
+      0.71,
+      1
+    ]
+  },
+  {
+    "id": "key_power",
+    "type": "image",
+    "anchor": "stretch",
+    "world_position": [
+      -2.05,
+      1.35,
+      -2.8
+    ],
+    "world_occlusion": true,
+    "x": 12,
+    "y": -28,
+    "width": 22,
+    "height": 22,
+    "color": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "world_entrance_duration": 0.32,
+    "world_entrance_x": -12,
+    "world_entrance_y": 18
+  },
+  {
+    "id": "key_power_glyph",
+    "type": "text",
+    "anchor": "stretch",
+    "world_position": [
+      -2.05,
+      1.35,
+      -2.8
+    ],
+    "world_occlusion": true,
+    "x": 18,
+    "y": -27,
+    "width": 12,
+    "height": 20,
+    "font_size": 17,
+    "text": "F",
+    "color": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "world_entrance_duration": 0.32,
+    "world_entrance_x": -12,
+    "world_entrance_y": 18
+  },
+  {
+    "id": "key_selector",
+    "type": "image",
+    "anchor": "stretch",
+    "world_position": [
+      1.4,
+      1.35,
+      2
+    ],
+    "world_occlusion": true,
+    "x": 12,
+    "y": -28,
+    "width": 22,
+    "height": 22,
+    "color": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "world_entrance_duration": 0.32,
+    "world_entrance_x": -12,
+    "world_entrance_y": 18
+  },
+  {
+    "id": "key_selector_glyph",
+    "type": "text",
+    "anchor": "stretch",
+    "world_position": [
+      1.4,
+      1.35,
+      2
+    ],
+    "world_occlusion": true,
+    "x": 18,
+    "y": -27,
+    "width": 12,
+    "height": 20,
+    "font_size": 17,
+    "text": "F",
+    "color": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "world_entrance_duration": 0.32,
+    "world_entrance_x": -12,
+    "world_entrance_y": 18
+  },
+  {
+    "id": "key_hoist",
+    "type": "image",
+    "anchor": "stretch",
+    "world_position": [
+      1.4,
+      1.35,
+      4.4
+    ],
+    "world_occlusion": true,
+    "x": 12,
+    "y": -28,
+    "width": 22,
+    "height": 22,
+    "color": [
+      1,
+      1,
+      1,
+      0
+    ],
+    "world_entrance_duration": 0.32,
+    "world_entrance_x": -12,
+    "world_entrance_y": 18
+  },
+  {
+    "id": "key_hoist_glyph",
+    "type": "text",
+    "anchor": "stretch",
+    "world_position": [
+      1.4,
+      1.35,
+      4.4
+    ],
+    "world_occlusion": true,
+    "x": 18,
+    "y": -27,
+    "width": 12,
+    "height": 20,
+    "font_size": 17,
+    "text": "F",
+    "color": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "world_entrance_duration": 0.32,
+    "world_entrance_x": -12,
+    "world_entrance_y": 18
+  }
+]

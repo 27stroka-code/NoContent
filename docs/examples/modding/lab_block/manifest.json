@@ -1,0 +1,15 @@
+{
+  "id": "lab_block",
+  "name": "Учебный куб",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "hot_reload": true,
+  "clientEntry": "client/main.lua",
+  "dependencies": [],
+  "capabilities": ["ui_overlay"],
+  "content": ["lab_block.block"],
+  "controls": "G — создать или подбросить куб",
+  "settings": [
+    {"id": "lift", "label": "Сила броска, Н·с", "type": "number", "min": 1, "max": 12, "default": 4}
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "time_utc": "2026-10-21T16:35:20.991510+00:00",
+  "files": [
+    {
+      "path": "C:\\NoContent-Portable\\NoContent\\NoContent.exe",
+      "bytes": 6717952,
+      "sha256": "ffd3d2805435b7fa60951721941282b7696748c3a71ce4b0e45fcb7694569635"
+    },
+    {
+      "path": "C:\\NoContent-Portable\\NoContent\\renderers\\vulkan\\NoContent.exe",
+      "bytes": 6738432,
+      "sha256": "dc1f5dac2de325e43615ae94cbcf4af1ac6b86a8dab5966ff1939aa8fe577ac6"
+    },
+    {
+      "path": "C:\\Users\\user\\AppData\\Roaming\\.minecraft\\versions\\winterF\\mods\\nocontent-bridge-client-0.1.0.jar",
+      "bytes": 51159,
+      "sha256": "9e361d763aac5619b8e2483aadf1b52d564f526c3bddd550726801dea6b2ba7f"
+    },
+    {
+      "path": "C:\\Users\\user\\AppData\\Roaming\\.minecraft\\versions\\winterF\\mods\\nocontent-bridge-companion-0.1.0.jar",
+      "bytes": 57031,
+      "sha256": "b49a09a7097a65339b727ddc2880b24f9f41d64804b34824dcf95d71ba2ab50d"
+    }
+  ],
+  "restart_required": [
+    "Minecraft winterF",
+    "NoContent"
+  ],
+  "backups": "C:\\NoContent-backups\\minecraft-prediction-20261021"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "lighting_api_v0",
+  "name": "Lighting API v0 example",
+  "version": "0.2.0",
+  "apiVersion": 1,
+  "dependencies": [],
+  "clientEntry": "client/main.lua",
+  "content": [],
+  "capabilities": ["world_lighting", "world_geometry"],
+  "description": "Optional experimental point-light example; enable only in a test session."
+}

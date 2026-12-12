@@ -1,0 +1,8 @@
+[
+  {
+    "id": "bench",
+    "name": "Physics Lib — Cardboard Lab",
+    "room": {"x": 14, "y": 7, "z": 14, "ceiling": false},
+    "objects": []
+  }
+]

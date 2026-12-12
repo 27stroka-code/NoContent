@@ -1,0 +1,5 @@
+fixed_support,compressed,initial_load_speed,retired_store_J,requested_J,measured_gain_J
+0,0,-2,1.42313,1.42313,1.42311
+0,1,2,1.63916,1.63916,1.63915
+1,0,-2,5.35232,2.67616,2.67613
+1,1,2,5.35233,2.67616,2.67614

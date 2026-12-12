@@ -1,0 +1,1 @@
+{"interaction.training_cube":{"label":"Training cube · 4 kg","parts":[{"shape":"box","size":[0.6,0.6,0.6],"color":[0.3,0.8,0.55]}],"physics":{"type":"dynamic","mass":4,"friction":0.6,"restitution":0.15}}}

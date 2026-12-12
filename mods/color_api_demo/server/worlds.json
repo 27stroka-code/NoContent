@@ -1,0 +1,13 @@
+[
+  {
+    "id": "studio",
+    "name": "Color Studio — Color API v0",
+    "room": {
+      "x": 24,
+      "y": 8,
+      "z": 22,
+      "ceiling": true
+    },
+    "objects": []
+  }
+]

@@ -1,0 +1,130 @@
+{
+  "color_api_demo.panel": {
+    "label": "panel",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          0.76,
+          0.8,
+          0.16
+        ],
+        "color": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "density": 1200
+    }
+  },
+  "color_api_demo.orb": {
+    "label": "orb",
+    "parts": [
+      {
+        "shape": "sphere",
+        "radius": 0.38,
+        "color": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "density": 1200
+    }
+  },
+  "color_api_demo.unit": {
+    "label": "unit",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": [
+          1,
+          1,
+          1
+        ]
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "density": 1200
+    }
+  },
+  "color_api_demo.floor": {
+    "label": "floor",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": [
+          0.12,
+          0.14,
+          0.18
+        ]
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "density": 1200
+    }
+  },
+  "color_api_demo.backdrop": {
+    "label": "backdrop",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": [
+          0.07,
+          0.08,
+          0.11
+        ]
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "density": 1200
+    }
+  },
+  "color_api_demo.plinth": {
+    "label": "plinth",
+    "parts": [
+      {
+        "shape": "box",
+        "size": [
+          1,
+          1,
+          1
+        ],
+        "color": [
+          0.19,
+          0.21,
+          0.25
+        ]
+      }
+    ],
+    "physics": {
+      "type": "static",
+      "density": 1200
+    }
+  }
+}

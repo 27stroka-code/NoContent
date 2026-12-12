@@ -1,0 +1,22 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mixins]]
+config="nocontent-client.mixins.json"
+[[mods]]
+modId="nc_bridge_client"
+version="0.1.0"
+displayName="NoContent Minecraft Bridge Client"
+description='''Local rendering/input adapter for NoContent. Requires an authenticated Minecraft launcher profile.'''
+[[dependencies.nc_bridge_client]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.238,21.2)"
+ordering="NONE"
+side="CLIENT"
+[[dependencies.nc_bridge_client]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="CLIENT"

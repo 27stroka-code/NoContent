@@ -1,0 +1,1334 @@
+{
+  "experimental_version": 0,
+  "abi": "nc.surface_color.v0",
+  "variants": {
+    "mesh_PucNorAms_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucNorAms_glsl410_a57570241fac02b08974.sdat",
+      "baseline_fnv64": "841d8899f6670f7d"
+    },
+    "mesh_PucNorAms_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucNorAms_spirv10_7dbc5c314d8949d6c453.sdat",
+      "baseline_fnv64": "fe17491ced51dd71"
+    },
+    "mesh_PucNorAmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucNorAmsDlo_glsl410_6c03fb6611dea2afa055.sdat",
+      "baseline_fnv64": "c108c88b503e35d8"
+    },
+    "mesh_PucNorAmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucNorAmsDlo_spirv10_fb0f566a7236e03e57ee.sdat",
+      "baseline_fnv64": "00f0aa5b220c46de"
+    },
+    "mesh_PucNorFog_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucNorFog_glsl410_a8b128ed933aa4b55da4.sdat",
+      "baseline_fnv64": "cf5eb93f77295a5c"
+    },
+    "mesh_PucNorFog_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucNorFog_spirv10_51a03a0c578b39bf7d39.sdat",
+      "baseline_fnv64": "a7426e741aa1c11c"
+    },
+    "mesh_PucNorFogAms_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucNorFogAms_glsl410_b2fe8500a3c1b9698bd0.sdat",
+      "baseline_fnv64": "f1dddcb3bb25bd8b"
+    },
+    "mesh_PucNorFogAms_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucNorFogAms_spirv10_bf630a21062da795da06.sdat",
+      "baseline_fnv64": "12dea1f806a8e0ff"
+    },
+    "mesh_PucNorFogAmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucNorFogAmsDlo_glsl410_f1c8c648b400eec3b16b.sdat",
+      "baseline_fnv64": "650681a7a347579a"
+    },
+    "mesh_PucNorFogAmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucNorFogAmsDlo_spirv10_fbca3840e1a02350b1ad.sdat",
+      "baseline_fnv64": "d3108299f9047300"
+    },
+    "mesh_PucNorFogAop_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucNorFogAop_glsl410_032e28542838eaf6d0e0.sdat",
+      "baseline_fnv64": "1d7fff03743860f7"
+    },
+    "mesh_PucNorFogAop_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucNorFogAop_spirv10_c652bb110fa9cfefbc6f.sdat",
+      "baseline_fnv64": "7823d44185eb30b2"
+    },
+    "mesh_PucNorFogAopDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucNorFogAopDlo_glsl410_d39a8cf533ff023a3277.sdat",
+      "baseline_fnv64": "a9873b0f4a0db584"
+    },
+    "mesh_PucNorFogAopDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucNorFogAopDlo_spirv10_0249efba34c1540cfe34.sdat",
+      "baseline_fnv64": "4e94b3757a67dac4"
+    },
+    "mesh_PucNorFogDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucNorFogDlo_glsl410_05fe0c5717775fa6dd94.sdat",
+      "baseline_fnv64": "21628e02cdce2d1e"
+    },
+    "mesh_PucNorFogDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucNorFogDlo_spirv10_26ca9c7bd08dd58e88cf.sdat",
+      "baseline_fnv64": "c0fe461ee09882f5"
+    },
+    "mesh_PucNorFogIst_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucNorFogIst_glsl410_72dc619f8248ddca48d0.sdat",
+      "baseline_fnv64": "da8394c89a493c42"
+    },
+    "mesh_PucNorFogIst_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucNorFogIst_spirv10_82e4c05da665f10ea309.sdat",
+      "baseline_fnv64": "b72740d70bd70bc4"
+    },
+    "mesh_PucNorFogIstDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucNorFogIstDlo_glsl410_0b14d245a99a91f490f2.sdat",
+      "baseline_fnv64": "388305ab553ef419"
+    },
+    "mesh_PucNorFogIstDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucNorFogIstDlo_spirv10_f4f9f074519c94e53c51.sdat",
+      "baseline_fnv64": "0dcc82f3c451ec2f"
+    },
+    "mesh_PucNorVc4_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucNorVc4_glsl410_55d40f3dde41d3e3bf50.sdat",
+      "baseline_fnv64": "7faa52570a379b5c"
+    },
+    "mesh_PucNorVc4_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucNorVc4_spirv10_582dcd50eefed35a07c0.sdat",
+      "baseline_fnv64": "297e12f0792e8d9b"
+    },
+    "mesh_PucNorVc4Ams_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucNorVc4Ams_glsl410_bf5b80cdac6c424d892f.sdat",
+      "baseline_fnv64": "d23f9431361a7b68"
+    },
+    "mesh_PucNorVc4Ams_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucNorVc4Ams_spirv10_4776988ecb118f72d159.sdat",
+      "baseline_fnv64": "7a14691eed612c16"
+    },
+    "mesh_PucNorVc4AmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucNorVc4AmsDlo_glsl410_8f9be267fd3429449195.sdat",
+      "baseline_fnv64": "36bcdc39ec45400e"
+    },
+    "mesh_PucNorVc4AmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucNorVc4AmsDlo_spirv10_e100b68cd6399cf677e0.sdat",
+      "baseline_fnv64": "2606324b71a63371"
+    },
+    "mesh_PucNorVc4Dlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucNorVc4Dlo_glsl410_ebfe2339788015cc6377.sdat",
+      "baseline_fnv64": "25738969161436c9"
+    },
+    "mesh_PucNorVc4Dlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucNorVc4Dlo_spirv10_ebd69b4d416b5178c205.sdat",
+      "baseline_fnv64": "ddec82e823c6f62d"
+    },
+    "mesh_PucNorVc4Fog_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucNorVc4Fog_glsl410_b9aaf3c9fbed8aab6f30.sdat",
+      "baseline_fnv64": "677445153c74ebc4"
+    },
+    "mesh_PucNorVc4Fog_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucNorVc4Fog_spirv10_3a5207f1677e2947e283.sdat",
+      "baseline_fnv64": "cca60ca5f725253e"
+    },
+    "mesh_PucNorVc4FogAms_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucNorVc4FogAms_glsl410_887344c420ba269f1792.sdat",
+      "baseline_fnv64": "8d3c4c1b9b31fb93"
+    },
+    "mesh_PucNorVc4FogAms_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucNorVc4FogAms_spirv10_2c3c62ddda455b66cb9c.sdat",
+      "baseline_fnv64": "f04817e9a94b42e9"
+    },
+    "mesh_PucNorVc4FogAmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucNorVc4FogAmsDlo_glsl410_b4dcb8cd463a217f6cf3.sdat",
+      "baseline_fnv64": "e50fa7a2f2ec825e"
+    },
+    "mesh_PucNorVc4FogAmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucNorVc4FogAmsDlo_spirv10_8bddeaee7ff7cd0db1d2.sdat",
+      "baseline_fnv64": "65c8eea578dd58cd"
+    },
+    "mesh_PucNorVc4FogDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucNorVc4FogDlo_glsl410_a2004e7d8673c1c0596f.sdat",
+      "baseline_fnv64": "8998030f85edc6d5"
+    },
+    "mesh_PucNorVc4FogDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucNorVc4FogDlo_spirv10_bd021580b2da3681269f.sdat",
+      "baseline_fnv64": "db700648a36d586f"
+    },
+    "mesh_PucNorVc4FogIst_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucNorVc4FogIst_glsl410_482f1ce1afdecbee0f95.sdat",
+      "baseline_fnv64": "ae0a74fc7d87c47e"
+    },
+    "mesh_PucNorVc4FogIst_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucNorVc4FogIst_spirv10_a3c9fe5465e223d87446.sdat",
+      "baseline_fnv64": "bbed4b097e0e0e2c"
+    },
+    "mesh_PucNorVc4FogIstDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucNorVc4FogIstDlo_glsl410_9428652d1121c0e6a717.sdat",
+      "baseline_fnv64": "2caadfb290098891"
+    },
+    "mesh_PucNorVc4FogIstDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucNorVc4FogIstDlo_spirv10_2c0f7a3f912931375da6.sdat",
+      "baseline_fnv64": "0a4ba6d04839c1cf"
+    },
+    "mesh_PucNorVc4Ist_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucNorVc4Ist_glsl410_61c202744d91f02a36f8.sdat",
+      "baseline_fnv64": "620f47e69f4a7ec8"
+    },
+    "mesh_PucNorVc4Ist_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucNorVc4Ist_spirv10_41bee83200e59945d4f4.sdat",
+      "baseline_fnv64": "76f59031c0cb1feb"
+    },
+    "mesh_PucNorVc4IstDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucNorVc4IstDlo_glsl410_ad1d00696b88d3c1ce3e.sdat",
+      "baseline_fnv64": "5fc129a1674b69ef"
+    },
+    "mesh_PucNorVc4IstDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucNorVc4IstDlo_spirv10_627e70d23a4d77392e32.sdat",
+      "baseline_fnv64": "25ac8ec5df237c4f"
+    },
+    "mesh_PucShwNorAms_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucShwNorAms_glsl410_3957e670381fa2d323d4.sdat",
+      "baseline_fnv64": "2bd49471f655188e"
+    },
+    "mesh_PucShwNorAms_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucShwNorAms_spirv10_805ea0478adc7266a527.sdat",
+      "baseline_fnv64": "421366a42f73b43d"
+    },
+    "mesh_PucShwNorAmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucShwNorAmsDlo_glsl410_0932b89ea061ef50acc0.sdat",
+      "baseline_fnv64": "886ccd19f168a41d"
+    },
+    "mesh_PucShwNorAmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucShwNorAmsDlo_spirv10_6f45fe0b36dfc844a743.sdat",
+      "baseline_fnv64": "d44a95bc6bf35182"
+    },
+    "mesh_PucShwNorFogAms_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucShwNorFogAms_glsl410_1b5afccfaff8013c3a90.sdat",
+      "baseline_fnv64": "00ed14fba8dc51bf"
+    },
+    "mesh_PucShwNorFogAms_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucShwNorFogAms_spirv10_2f91b6fb19df4a9053b7.sdat",
+      "baseline_fnv64": "91bd5e6eaee9fd81"
+    },
+    "mesh_PucShwNorFogAmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucShwNorFogAmsDlo_glsl410_735c7e9f8629974c7f13.sdat",
+      "baseline_fnv64": "144e8a311b8155bb"
+    },
+    "mesh_PucShwNorFogAmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucShwNorFogAmsDlo_spirv10_3a34db3008b29519d8d0.sdat",
+      "baseline_fnv64": "82c944702ec984b0"
+    },
+    "mesh_PucShwNorVc4_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucShwNorVc4_glsl410_f36abce13d3a355d590e.sdat",
+      "baseline_fnv64": "d0eb098470fafbf3"
+    },
+    "mesh_PucShwNorVc4_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucShwNorVc4_spirv10_5bfde627c8d8d5d8b5a5.sdat",
+      "baseline_fnv64": "7dcabaada828d377"
+    },
+    "mesh_PucShwNorVc4Ams_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucShwNorVc4Ams_glsl410_3886671ae730236f382d.sdat",
+      "baseline_fnv64": "d03ef6a212744696"
+    },
+    "mesh_PucShwNorVc4Ams_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucShwNorVc4Ams_spirv10_5b6cfb7e0a633ac2ac8c.sdat",
+      "baseline_fnv64": "d400cbba5b26607a"
+    },
+    "mesh_PucShwNorVc4AmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucShwNorVc4AmsDlo_glsl410_de192f60df3e3cb4d82a.sdat",
+      "baseline_fnv64": "c44ad9f78ec92cb4"
+    },
+    "mesh_PucShwNorVc4AmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucShwNorVc4AmsDlo_spirv10_fa6bccf95d966b26780f.sdat",
+      "baseline_fnv64": "e8a9056ecc2dd7cf"
+    },
+    "mesh_PucShwNorVc4Dlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucShwNorVc4Dlo_glsl410_4f4266274900d959f1dd.sdat",
+      "baseline_fnv64": "12c21a721887bc80"
+    },
+    "mesh_PucShwNorVc4Dlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucShwNorVc4Dlo_spirv10_0b173abd593e44a3e47d.sdat",
+      "baseline_fnv64": "086aa9d8e1643631"
+    },
+    "mesh_PucShwNorVc4Fog_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucShwNorVc4Fog_glsl410_213ceffdc32ec2780122.sdat",
+      "baseline_fnv64": "2d937de12eff2375"
+    },
+    "mesh_PucShwNorVc4Fog_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucShwNorVc4Fog_spirv10_6b0e51bbfbf633f86985.sdat",
+      "baseline_fnv64": "b533809f9aebfa7f"
+    },
+    "mesh_PucShwNorVc4FogAms_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucShwNorVc4FogAms_glsl410_279e3fbe03cb9bb0ed96.sdat",
+      "baseline_fnv64": "9c1d33ef80b25e41"
+    },
+    "mesh_PucShwNorVc4FogAms_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucShwNorVc4FogAms_spirv10_e5552de52174f2cdd60f.sdat",
+      "baseline_fnv64": "cc7de5dd57fc33fa"
+    },
+    "mesh_PucShwNorVc4FogAmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucShwNorVc4FogAmsDlo_glsl410_e4d32d94e493cdc87a62.sdat",
+      "baseline_fnv64": "10e74f064945a589"
+    },
+    "mesh_PucShwNorVc4FogAmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucShwNorVc4FogAmsDlo_spirv10_e76050d732f476de41d2.sdat",
+      "baseline_fnv64": "409c3cae9aa40d57"
+    },
+    "mesh_PucShwNorVc4FogDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_PucShwNorVc4FogDlo_glsl410_1b4759c10e69250a439f.sdat",
+      "baseline_fnv64": "d334630cc781c85b"
+    },
+    "mesh_PucShwNorVc4FogDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_PucShwNorVc4FogDlo_spirv10_57eaa8ba8da07ebcd5f2.sdat",
+      "baseline_fnv64": "1676207c5f5f76fd"
+    },
+    "mesh_Uv1PucNorAms_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorAms_glsl410_33f8085826de1a9a1cfb.sdat",
+      "baseline_fnv64": "bf217cc398327fcd"
+    },
+    "mesh_Uv1PucNorAms_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorAms_spirv10_640b72f1b21c08a3e270.sdat",
+      "baseline_fnv64": "bba60f89501c51bf"
+    },
+    "mesh_Uv1PucNorAmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorAmsDlo_glsl410_718df69061fb0ec2bd16.sdat",
+      "baseline_fnv64": "0de3148e9ba94dbd"
+    },
+    "mesh_Uv1PucNorAmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorAmsDlo_spirv10_8a82c91c25429a2a801f.sdat",
+      "baseline_fnv64": "cc53decc5d7c21b9"
+    },
+    "mesh_Uv1PucNorFogAms_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorFogAms_glsl410_11f2e36e82bea5d01688.sdat",
+      "baseline_fnv64": "d9cbd8db7a89e38b"
+    },
+    "mesh_Uv1PucNorFogAms_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorFogAms_spirv10_d9deaf97fb9b9265acfb.sdat",
+      "baseline_fnv64": "c33b2582d1f30408"
+    },
+    "mesh_Uv1PucNorFogAmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorFogAmsDlo_glsl410_4df3948fd2b092da3f14.sdat",
+      "baseline_fnv64": "9989eb19e08e136d"
+    },
+    "mesh_Uv1PucNorFogAmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorFogAmsDlo_spirv10_f117958b1ceba2bef909.sdat",
+      "baseline_fnv64": "863c964ecd794835"
+    },
+    "mesh_Uv1PucNorNmp_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmp_glsl410_8ad3af057902c845b06e.sdat",
+      "baseline_fnv64": "125655ec5a81ff19"
+    },
+    "mesh_Uv1PucNorNmp_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmp_spirv10_dbf9a469939277ee6835.sdat",
+      "baseline_fnv64": "cfe2a43890100aaf"
+    },
+    "mesh_Uv1PucNorNmpAms_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpAms_glsl410_281ee3332f5c48f55504.sdat",
+      "baseline_fnv64": "b1e3c03b27da728a"
+    },
+    "mesh_Uv1PucNorNmpAms_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpAms_spirv10_a3daa25d44c97a987449.sdat",
+      "baseline_fnv64": "d506d403f144201f"
+    },
+    "mesh_Uv1PucNorNmpAmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpAmsDlo_glsl410_9c29e28289207ffab7a8.sdat",
+      "baseline_fnv64": "b54534ff4f08f02d"
+    },
+    "mesh_Uv1PucNorNmpAmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpAmsDlo_spirv10_685bf98ecd83b1844d54.sdat",
+      "baseline_fnv64": "e788c7176ce66713"
+    },
+    "mesh_Uv1PucNorNmpAop_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpAop_glsl410_bc0438796937ef43d58e.sdat",
+      "baseline_fnv64": "6b5a61e71310f1f8"
+    },
+    "mesh_Uv1PucNorNmpAop_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpAop_spirv10_779022e127efdff91b2d.sdat",
+      "baseline_fnv64": "006518cda7d1dc47"
+    },
+    "mesh_Uv1PucNorNmpAopDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpAopDlo_glsl410_1dcdd488411cd9997068.sdat",
+      "baseline_fnv64": "04db1160ecafa43e"
+    },
+    "mesh_Uv1PucNorNmpAopDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpAopDlo_spirv10_ff0e82260bf4b94188bc.sdat",
+      "baseline_fnv64": "2c5a8d1b3a7bb9fc"
+    },
+    "mesh_Uv1PucNorNmpDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpDlo_glsl410_e76053f2d832c8a2ccf2.sdat",
+      "baseline_fnv64": "f8e36b308bb590f1"
+    },
+    "mesh_Uv1PucNorNmpDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpDlo_spirv10_7fddf8c74a489f2ff246.sdat",
+      "baseline_fnv64": "936ad615af73d034"
+    },
+    "mesh_Uv1PucNorNmpFog_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpFog_glsl410_6d05a5b49d1268048d7a.sdat",
+      "baseline_fnv64": "cc955c2159b01adc"
+    },
+    "mesh_Uv1PucNorNmpFog_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpFog_spirv10_995ffae922fff7c0c4e2.sdat",
+      "baseline_fnv64": "cc911747276ce722"
+    },
+    "mesh_Uv1PucNorNmpFogAms_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpFogAms_glsl410_49815db83ac716b81f2b.sdat",
+      "baseline_fnv64": "c8263cd5c59a38da"
+    },
+    "mesh_Uv1PucNorNmpFogAms_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpFogAms_spirv10_8ba3c8f00d516fdd2346.sdat",
+      "baseline_fnv64": "69c6dcb340350bb6"
+    },
+    "mesh_Uv1PucNorNmpFogAmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpFogAmsDlo_glsl410_efb7830eb544f262f87b.sdat",
+      "baseline_fnv64": "2330932c5fc3f7c8"
+    },
+    "mesh_Uv1PucNorNmpFogAmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpFogAmsDlo_spirv10_761d854d7dfdedec9135.sdat",
+      "baseline_fnv64": "2c55be23b5f1b442"
+    },
+    "mesh_Uv1PucNorNmpFogAop_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpFogAop_glsl410_eba3b1c9aaf3a03bac20.sdat",
+      "baseline_fnv64": "7293d24eab4a8f61"
+    },
+    "mesh_Uv1PucNorNmpFogAop_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpFogAop_spirv10_60de5afa9470c0f69f68.sdat",
+      "baseline_fnv64": "5a8028bd9325ca62"
+    },
+    "mesh_Uv1PucNorNmpFogAopDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpFogAopDlo_glsl410_ea4246255fb7754c6c9a.sdat",
+      "baseline_fnv64": "ad31555231670c7e"
+    },
+    "mesh_Uv1PucNorNmpFogAopDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpFogAopDlo_spirv10_b827e93b9c9bdcf9d113.sdat",
+      "baseline_fnv64": "99a667551eb239da"
+    },
+    "mesh_Uv1PucNorNmpFogDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpFogDlo_glsl410_102765f8ff26cb402f48.sdat",
+      "baseline_fnv64": "dac12fea6c6b11f9"
+    },
+    "mesh_Uv1PucNorNmpFogDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpFogDlo_spirv10_36fcc434086f140857a1.sdat",
+      "baseline_fnv64": "ac42531ed1d72b9a"
+    },
+    "mesh_Uv1PucNorNmpTan_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTan_glsl410_727f3525287d2c7a4580.sdat",
+      "baseline_fnv64": "e2aa3d037518d79b"
+    },
+    "mesh_Uv1PucNorNmpTan_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTan_spirv10_6250e0d6b38a8404a76b.sdat",
+      "baseline_fnv64": "f87760a4d21678f7"
+    },
+    "mesh_Uv1PucNorNmpTanAms_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanAms_glsl410_c42400d81ca38fd4a027.sdat",
+      "baseline_fnv64": "01fa16459422038e"
+    },
+    "mesh_Uv1PucNorNmpTanAms_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanAms_spirv10_859981ce509b2a45144f.sdat",
+      "baseline_fnv64": "03195fdce7be778d"
+    },
+    "mesh_Uv1PucNorNmpTanAmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanAmsDlo_glsl410_26d8787ff20520e06459.sdat",
+      "baseline_fnv64": "bb66b4bbb147962b"
+    },
+    "mesh_Uv1PucNorNmpTanAmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanAmsDlo_spirv10_749ad265d3f74c62d640.sdat",
+      "baseline_fnv64": "3053a0aa78794f7b"
+    },
+    "mesh_Uv1PucNorNmpTanAop_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanAop_glsl410_521173c32c898ef39a7e.sdat",
+      "baseline_fnv64": "8bf3bf10c7ae0ff4"
+    },
+    "mesh_Uv1PucNorNmpTanAop_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanAop_spirv10_f7bf3816c887e4cb7b44.sdat",
+      "baseline_fnv64": "7715eb5e201ffd66"
+    },
+    "mesh_Uv1PucNorNmpTanAopDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanAopDlo_glsl410_cbc4e777157bc349270a.sdat",
+      "baseline_fnv64": "e1b0539809d80aaa"
+    },
+    "mesh_Uv1PucNorNmpTanAopDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanAopDlo_spirv10_6717f4d06e491f3f6de1.sdat",
+      "baseline_fnv64": "3266855df880510d"
+    },
+    "mesh_Uv1PucNorNmpTanDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanDlo_glsl410_88d3da2f511e31302f73.sdat",
+      "baseline_fnv64": "e74572cdfb83b89b"
+    },
+    "mesh_Uv1PucNorNmpTanDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanDlo_spirv10_4a7b217df09db99749ad.sdat",
+      "baseline_fnv64": "5685e8538e29a472"
+    },
+    "mesh_Uv1PucNorNmpTanFog_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanFog_glsl410_528e047fb21d5dc911a0.sdat",
+      "baseline_fnv64": "8d8a5f147bb2ecb0"
+    },
+    "mesh_Uv1PucNorNmpTanFog_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanFog_spirv10_ff05e80c70fa3e5133f6.sdat",
+      "baseline_fnv64": "2859afd3b0fa3b66"
+    },
+    "mesh_Uv1PucNorNmpTanFogAms_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanFogAms_glsl410_843d9cebcb4c9f76f7d7.sdat",
+      "baseline_fnv64": "28ac4f2efa64919e"
+    },
+    "mesh_Uv1PucNorNmpTanFogAms_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanFogAms_spirv10_b74ab7cee404ee5cd055.sdat",
+      "baseline_fnv64": "9328efae03465ed0"
+    },
+    "mesh_Uv1PucNorNmpTanFogAmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanFogAmsDlo_glsl410_10720310e4ec376702bd.sdat",
+      "baseline_fnv64": "877ce196ac80179e"
+    },
+    "mesh_Uv1PucNorNmpTanFogAmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanFogAmsDlo_spirv10_f779ce4085d4d1f18953.sdat",
+      "baseline_fnv64": "9d5a87b768834180"
+    },
+    "mesh_Uv1PucNorNmpTanFogAop_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanFogAop_glsl410_a84e209775c4c3005b90.sdat",
+      "baseline_fnv64": "d092b5a9a96585df"
+    },
+    "mesh_Uv1PucNorNmpTanFogAop_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanFogAop_spirv10_1efde9de1312b7c9e5e1.sdat",
+      "baseline_fnv64": "f9ed22400d16cf0e"
+    },
+    "mesh_Uv1PucNorNmpTanFogAopDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanFogAopDlo_glsl410_4ed318424f6ed6897fab.sdat",
+      "baseline_fnv64": "750fc65e71c32f98"
+    },
+    "mesh_Uv1PucNorNmpTanFogAopDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanFogAopDlo_spirv10_6cc1c5251e35ea761f25.sdat",
+      "baseline_fnv64": "d3071b4fe363ae99"
+    },
+    "mesh_Uv1PucNorNmpTanFogDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanFogDlo_glsl410_cfaebe38b8547fcf2a2a.sdat",
+      "baseline_fnv64": "04a5e24c426defbd"
+    },
+    "mesh_Uv1PucNorNmpTanFogDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanFogDlo_spirv10_6074cab165106e07a606.sdat",
+      "baseline_fnv64": "2e88e78def204e3b"
+    },
+    "mesh_Uv1PucNorNmpTanVc4_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanVc4_glsl410_c1846a6e8586f903f66e.sdat",
+      "baseline_fnv64": "1602e4cef28e6af2"
+    },
+    "mesh_Uv1PucNorNmpTanVc4_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanVc4_spirv10_1eb83e5de97ee1143107.sdat",
+      "baseline_fnv64": "24a5a540f1e55b8c"
+    },
+    "mesh_Uv1PucNorNmpTanVc4Ams_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanVc4Ams_glsl410_9e4fb3ae2c2124876fd2.sdat",
+      "baseline_fnv64": "2b3da36c2247f58b"
+    },
+    "mesh_Uv1PucNorNmpTanVc4Ams_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanVc4Ams_spirv10_34f07c05861387b6bb9f.sdat",
+      "baseline_fnv64": "d35575f02c87d5a0"
+    },
+    "mesh_Uv1PucNorNmpTanVc4AmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanVc4AmsDlo_glsl410_a2acbe7761ae71725778.sdat",
+      "baseline_fnv64": "9b88d275a53f24b2"
+    },
+    "mesh_Uv1PucNorNmpTanVc4AmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanVc4AmsDlo_spirv10_b97d772ba76a8ab98488.sdat",
+      "baseline_fnv64": "1154b373a32444a0"
+    },
+    "mesh_Uv1PucNorNmpTanVc4Aop_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanVc4Aop_glsl410_145e24a944e414d202ab.sdat",
+      "baseline_fnv64": "4e9f286029bac1c7"
+    },
+    "mesh_Uv1PucNorNmpTanVc4Aop_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanVc4Aop_spirv10_1a2aaeefc2db262762d7.sdat",
+      "baseline_fnv64": "855e06efc89a55a4"
+    },
+    "mesh_Uv1PucNorNmpTanVc4AopDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanVc4AopDlo_glsl410_17ac3e4db75d8222a302.sdat",
+      "baseline_fnv64": "7536a0b1967e07ec"
+    },
+    "mesh_Uv1PucNorNmpTanVc4AopDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanVc4AopDlo_spirv10_e7f3b5edf3cb37e00963.sdat",
+      "baseline_fnv64": "da08d3ca1624ed34"
+    },
+    "mesh_Uv1PucNorNmpTanVc4Dlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanVc4Dlo_glsl410_3e53a0b524a679fcedd4.sdat",
+      "baseline_fnv64": "be3d6431887760e2"
+    },
+    "mesh_Uv1PucNorNmpTanVc4Dlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanVc4Dlo_spirv10_9499d51fd4c909127840.sdat",
+      "baseline_fnv64": "23f5995026b0c640"
+    },
+    "mesh_Uv1PucNorNmpTanVc4Fog_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanVc4Fog_glsl410_a6fe58fc6d3222430bc3.sdat",
+      "baseline_fnv64": "541b32274d45d972"
+    },
+    "mesh_Uv1PucNorNmpTanVc4Fog_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanVc4Fog_spirv10_ff843101d90c34ef95ee.sdat",
+      "baseline_fnv64": "bf9e2388a634f719"
+    },
+    "mesh_Uv1PucNorNmpTanVc4FogAms_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanVc4FogAms_glsl410_6142ff415af47e2a864b.sdat",
+      "baseline_fnv64": "f46ea287b88a7dc3"
+    },
+    "mesh_Uv1PucNorNmpTanVc4FogAms_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanVc4FogAms_spirv10_3466904ec98ba9d33655.sdat",
+      "baseline_fnv64": "cf2e95b1125b3c2f"
+    },
+    "mesh_Uv1PucNorNmpTanVc4FogAmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanVc4FogAmsDlo_glsl410_ff2c974f43af690e1ac4.sdat",
+      "baseline_fnv64": "a45bdd4faa3ed49a"
+    },
+    "mesh_Uv1PucNorNmpTanVc4FogAmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanVc4FogAmsDlo_spirv10_2017dcb67c4ac6275878.sdat",
+      "baseline_fnv64": "a7593cf1bae7c96e"
+    },
+    "mesh_Uv1PucNorNmpTanVc4FogAop_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanVc4FogAop_glsl410_35143ca490329c42072f.sdat",
+      "baseline_fnv64": "5e445b86d43324b1"
+    },
+    "mesh_Uv1PucNorNmpTanVc4FogAop_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanVc4FogAop_spirv10_f82997d7f1701784001e.sdat",
+      "baseline_fnv64": "7190a1009080a622"
+    },
+    "mesh_Uv1PucNorNmpTanVc4FogAopDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanVc4FogAopDlo_glsl410_ce0c519c6d744ea1e221.sdat",
+      "baseline_fnv64": "7ad7d883bd068d2b"
+    },
+    "mesh_Uv1PucNorNmpTanVc4FogAopDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanVc4FogAopDlo_spirv10_fe793412021c304a555e.sdat",
+      "baseline_fnv64": "5d463850f725130a"
+    },
+    "mesh_Uv1PucNorNmpTanVc4FogDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanVc4FogDlo_glsl410_6c179a63cd779e09e4e5.sdat",
+      "baseline_fnv64": "c451521c9fe69150"
+    },
+    "mesh_Uv1PucNorNmpTanVc4FogDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpTanVc4FogDlo_spirv10_5f9b9e3fb5a96368f7be.sdat",
+      "baseline_fnv64": "74d5311e840dcf9e"
+    },
+    "mesh_Uv1PucNorNmpVc4_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpVc4_glsl410_44d76020808b94ee45e9.sdat",
+      "baseline_fnv64": "17d345e567d61ab3"
+    },
+    "mesh_Uv1PucNorNmpVc4_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpVc4_spirv10_a12e4be43dfc30883bd4.sdat",
+      "baseline_fnv64": "f950aad6bcfbd752"
+    },
+    "mesh_Uv1PucNorNmpVc4Ams_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpVc4Ams_glsl410_e359f51def7244f1f902.sdat",
+      "baseline_fnv64": "4ccfab4fc92a6212"
+    },
+    "mesh_Uv1PucNorNmpVc4Ams_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpVc4Ams_spirv10_bf8f9e4166291a283342.sdat",
+      "baseline_fnv64": "8144d96b84427407"
+    },
+    "mesh_Uv1PucNorNmpVc4AmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpVc4AmsDlo_glsl410_fa00e031d4c3f84a6019.sdat",
+      "baseline_fnv64": "5b358e71892d6c71"
+    },
+    "mesh_Uv1PucNorNmpVc4AmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpVc4AmsDlo_spirv10_b6b7126a76c4271d778a.sdat",
+      "baseline_fnv64": "4ae84f4c52a018a9"
+    },
+    "mesh_Uv1PucNorNmpVc4Aop_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpVc4Aop_glsl410_05a48695db0b24aacd73.sdat",
+      "baseline_fnv64": "1522173988448210"
+    },
+    "mesh_Uv1PucNorNmpVc4Aop_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpVc4Aop_spirv10_a0534c461fdaf77a3f28.sdat",
+      "baseline_fnv64": "4e6a7f35887b329b"
+    },
+    "mesh_Uv1PucNorNmpVc4AopDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpVc4AopDlo_glsl410_a30eaaaa8ea409c31442.sdat",
+      "baseline_fnv64": "8d27ec5f5426da75"
+    },
+    "mesh_Uv1PucNorNmpVc4AopDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpVc4AopDlo_spirv10_c334dcbc399054c690d9.sdat",
+      "baseline_fnv64": "fb658fc52ec44c17"
+    },
+    "mesh_Uv1PucNorNmpVc4Dlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpVc4Dlo_glsl410_5334725b00063b421d3c.sdat",
+      "baseline_fnv64": "9e1fe7472e2d6367"
+    },
+    "mesh_Uv1PucNorNmpVc4Dlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpVc4Dlo_spirv10_6650ce718c29207866b7.sdat",
+      "baseline_fnv64": "b663bfe969532379"
+    },
+    "mesh_Uv1PucNorNmpVc4Fog_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpVc4Fog_glsl410_6b4e67f0d0e35548bb95.sdat",
+      "baseline_fnv64": "dbc36ab467effd37"
+    },
+    "mesh_Uv1PucNorNmpVc4Fog_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpVc4Fog_spirv10_4290f72f3c7711640b60.sdat",
+      "baseline_fnv64": "abc86914e16cf33f"
+    },
+    "mesh_Uv1PucNorNmpVc4FogAms_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpVc4FogAms_glsl410_18860575e0aacf655c4f.sdat",
+      "baseline_fnv64": "fb6d616e7309c75e"
+    },
+    "mesh_Uv1PucNorNmpVc4FogAms_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpVc4FogAms_spirv10_dd797851bbd959a554b4.sdat",
+      "baseline_fnv64": "2a2f96e58f9a22cd"
+    },
+    "mesh_Uv1PucNorNmpVc4FogAmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpVc4FogAmsDlo_glsl410_c4af07a19ceaab890f62.sdat",
+      "baseline_fnv64": "ed1e81651101df53"
+    },
+    "mesh_Uv1PucNorNmpVc4FogAmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpVc4FogAmsDlo_spirv10_034a7be2c7f55f3ef650.sdat",
+      "baseline_fnv64": "183dff1425bbbd2b"
+    },
+    "mesh_Uv1PucNorNmpVc4FogAop_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpVc4FogAop_glsl410_c08e3dda7e46e064fbae.sdat",
+      "baseline_fnv64": "4e325e94e1d461f0"
+    },
+    "mesh_Uv1PucNorNmpVc4FogAop_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpVc4FogAop_spirv10_d054e2b2f542556bafe2.sdat",
+      "baseline_fnv64": "a6e7a1638124c554"
+    },
+    "mesh_Uv1PucNorNmpVc4FogAopDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpVc4FogAopDlo_glsl410_bb3d7952543450421d44.sdat",
+      "baseline_fnv64": "1fdd497304e296b6"
+    },
+    "mesh_Uv1PucNorNmpVc4FogAopDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpVc4FogAopDlo_spirv10_7eec8f33077309b6e327.sdat",
+      "baseline_fnv64": "a2ba2f58215ac0b2"
+    },
+    "mesh_Uv1PucNorNmpVc4FogDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpVc4FogDlo_glsl410_72cb931fc897f01b66d2.sdat",
+      "baseline_fnv64": "3340a80d4fc92b77"
+    },
+    "mesh_Uv1PucNorNmpVc4FogDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorNmpVc4FogDlo_spirv10_8c4fb259ff802024e859.sdat",
+      "baseline_fnv64": "ae075475d50b6636"
+    },
+    "mesh_Uv1PucNorVc4_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorVc4_glsl410_7b3cf079a96ef8edc562.sdat",
+      "baseline_fnv64": "f4a6b2ec5e576c12"
+    },
+    "mesh_Uv1PucNorVc4_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorVc4_spirv10_1c9a8ee25ba8b78616c7.sdat",
+      "baseline_fnv64": "5e9b01e8ba75819f"
+    },
+    "mesh_Uv1PucNorVc4Ams_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorVc4Ams_glsl410_b3599738adabd85cdec8.sdat",
+      "baseline_fnv64": "84a6ecb593905e8d"
+    },
+    "mesh_Uv1PucNorVc4Ams_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorVc4Ams_spirv10_29dc9c318a8cdcb9f95f.sdat",
+      "baseline_fnv64": "1738ed3cc9b01dcf"
+    },
+    "mesh_Uv1PucNorVc4AmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorVc4AmsDlo_glsl410_02993d488cddda2d7bd6.sdat",
+      "baseline_fnv64": "4980d08929fea4d9"
+    },
+    "mesh_Uv1PucNorVc4AmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorVc4AmsDlo_spirv10_ceb881aa1056fa15ac19.sdat",
+      "baseline_fnv64": "138649472f1afbe3"
+    },
+    "mesh_Uv1PucNorVc4Dlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorVc4Dlo_glsl410_cc1972e42871c9ed763a.sdat",
+      "baseline_fnv64": "eeeb938c30f4f5cc"
+    },
+    "mesh_Uv1PucNorVc4Dlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorVc4Dlo_spirv10_bb8840bfb50dd8a10b1c.sdat",
+      "baseline_fnv64": "535403060503899a"
+    },
+    "mesh_Uv1PucNorVc4Fog_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorVc4Fog_glsl410_66a7f78fdedbd611a17a.sdat",
+      "baseline_fnv64": "3fe239dbd3b95680"
+    },
+    "mesh_Uv1PucNorVc4Fog_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorVc4Fog_spirv10_c742befb12f5eaa58fc5.sdat",
+      "baseline_fnv64": "7fb9cdc2515b6ce3"
+    },
+    "mesh_Uv1PucNorVc4FogAms_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorVc4FogAms_glsl410_a38de933aa6529f175f5.sdat",
+      "baseline_fnv64": "335efd29b82288eb"
+    },
+    "mesh_Uv1PucNorVc4FogAms_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorVc4FogAms_spirv10_6dd5fd63be6f93ce269a.sdat",
+      "baseline_fnv64": "01fb04032399c3b3"
+    },
+    "mesh_Uv1PucNorVc4FogAmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorVc4FogAmsDlo_glsl410_e5d39b1101e9e3364924.sdat",
+      "baseline_fnv64": "f4ff0af72e48fa79"
+    },
+    "mesh_Uv1PucNorVc4FogAmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorVc4FogAmsDlo_spirv10_9308288629ca67a799d5.sdat",
+      "baseline_fnv64": "3edb47f4e86412c5"
+    },
+    "mesh_Uv1PucNorVc4FogDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorVc4FogDlo_glsl410_9d945f972f747d37e6bf.sdat",
+      "baseline_fnv64": "69a46b726f8a8c7f"
+    },
+    "mesh_Uv1PucNorVc4FogDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorVc4FogDlo_spirv10_9a2c1e040dd0a9179b64.sdat",
+      "baseline_fnv64": "095fa7fd6bca3c2a"
+    },
+    "mesh_Uv1PucNorVc4FogMta_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorVc4FogMta_glsl410_fccbb2fdc54547040d86.sdat",
+      "baseline_fnv64": "cf78ead6acba0833"
+    },
+    "mesh_Uv1PucNorVc4FogMta_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorVc4FogMta_spirv10_3a87369633cc1d3642de.sdat",
+      "baseline_fnv64": "1c948e52d56c3d55"
+    },
+    "mesh_Uv1PucNorVc4FogMtaDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorVc4FogMtaDlo_glsl410_16e69d47257bf7b25c26.sdat",
+      "baseline_fnv64": "ea0fbc9a00ffdaa2"
+    },
+    "mesh_Uv1PucNorVc4FogMtaDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorVc4FogMtaDlo_spirv10_1996319fe19c001e897d.sdat",
+      "baseline_fnv64": "41772982bf1deb36"
+    },
+    "mesh_Uv1PucNorVc4Mta_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorVc4Mta_glsl410_7530159e9f25073b58f7.sdat",
+      "baseline_fnv64": "c59b40a84f6051de"
+    },
+    "mesh_Uv1PucNorVc4Mta_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorVc4Mta_spirv10_8d6b95a477f5e5f7e4bd.sdat",
+      "baseline_fnv64": "85de5af9bbb991ec"
+    },
+    "mesh_Uv1PucNorVc4MtaDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorVc4MtaDlo_glsl410_1ef4c2f869c4f0f9919f.sdat",
+      "baseline_fnv64": "871822e60db606d8"
+    },
+    "mesh_Uv1PucNorVc4MtaDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucNorVc4MtaDlo_spirv10_59b7786cd68987dfe68f.sdat",
+      "baseline_fnv64": "4243101dd6e6262d"
+    },
+    "mesh_Uv1PucShwNorAms_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorAms_glsl410_a55f7f785b46e8da6638.sdat",
+      "baseline_fnv64": "6157ed6ec4857ca6"
+    },
+    "mesh_Uv1PucShwNorAms_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorAms_spirv10_43b8b68976f14b8b5ab0.sdat",
+      "baseline_fnv64": "452f735df289da83"
+    },
+    "mesh_Uv1PucShwNorAmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorAmsDlo_glsl410_666fa5cb7d3f71788c41.sdat",
+      "baseline_fnv64": "b2b7129b36d6069a"
+    },
+    "mesh_Uv1PucShwNorAmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorAmsDlo_spirv10_698b02517d5d13669352.sdat",
+      "baseline_fnv64": "0e3aa1af463dcc61"
+    },
+    "mesh_Uv1PucShwNorFogAms_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorFogAms_glsl410_f85929b712c6fb991fb0.sdat",
+      "baseline_fnv64": "f41cf9d0d2b0a5af"
+    },
+    "mesh_Uv1PucShwNorFogAms_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorFogAms_spirv10_6cf9a18e9ef35a62b6bf.sdat",
+      "baseline_fnv64": "5ed2c1afd2b64164"
+    },
+    "mesh_Uv1PucShwNorFogAmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorFogAmsDlo_glsl410_914aef04cbe73e9efec3.sdat",
+      "baseline_fnv64": "3cd29355e8c630bd"
+    },
+    "mesh_Uv1PucShwNorFogAmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorFogAmsDlo_spirv10_bb0c4b8ecca0b16e22ab.sdat",
+      "baseline_fnv64": "e00058d4dc75f0d4"
+    },
+    "mesh_Uv1PucShwNorNmp_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmp_glsl410_16e090aa2df7ebbaef56.sdat",
+      "baseline_fnv64": "a9ac43133112d8ee"
+    },
+    "mesh_Uv1PucShwNorNmp_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmp_spirv10_eaff42efbb158d5a9651.sdat",
+      "baseline_fnv64": "b055ac6e2edca0da"
+    },
+    "mesh_Uv1PucShwNorNmpAms_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpAms_glsl410_07c14257d29fdfcc1943.sdat",
+      "baseline_fnv64": "ced7bd0a70fd075d"
+    },
+    "mesh_Uv1PucShwNorNmpAms_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpAms_spirv10_f523c4383d9cef90893a.sdat",
+      "baseline_fnv64": "7b6796b63a0b3d6f"
+    },
+    "mesh_Uv1PucShwNorNmpAmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpAmsDlo_glsl410_d3dd501582d9bc61129a.sdat",
+      "baseline_fnv64": "e6dd33a3fbe0ac9b"
+    },
+    "mesh_Uv1PucShwNorNmpAmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpAmsDlo_spirv10_4cc86ab36f7fdef47e24.sdat",
+      "baseline_fnv64": "f9d8132842aa4115"
+    },
+    "mesh_Uv1PucShwNorNmpAop_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpAop_glsl410_faa6445c589d38a13dd9.sdat",
+      "baseline_fnv64": "1da7ec236227bea2"
+    },
+    "mesh_Uv1PucShwNorNmpAop_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpAop_spirv10_10b3a43298361c18c9b2.sdat",
+      "baseline_fnv64": "74de24815c36c1fd"
+    },
+    "mesh_Uv1PucShwNorNmpAopDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpAopDlo_glsl410_e6ca6e13b4e2539843eb.sdat",
+      "baseline_fnv64": "710b454292819fe5"
+    },
+    "mesh_Uv1PucShwNorNmpAopDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpAopDlo_spirv10_ad4347202c1fd7aff17e.sdat",
+      "baseline_fnv64": "5e10d103f988a794"
+    },
+    "mesh_Uv1PucShwNorNmpDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpDlo_glsl410_03eef91138d4f0ed2a4e.sdat",
+      "baseline_fnv64": "a5a773373223ec70"
+    },
+    "mesh_Uv1PucShwNorNmpDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpDlo_spirv10_912c405cb9359a2fed1c.sdat",
+      "baseline_fnv64": "15a6385bd8bc563f"
+    },
+    "mesh_Uv1PucShwNorNmpFog_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpFog_glsl410_f8199a946683a97a58b0.sdat",
+      "baseline_fnv64": "3497e6dd8d044763"
+    },
+    "mesh_Uv1PucShwNorNmpFog_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpFog_spirv10_d9009476f19fe76c3cb3.sdat",
+      "baseline_fnv64": "525cea2ad3b62d95"
+    },
+    "mesh_Uv1PucShwNorNmpFogAms_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpFogAms_glsl410_c156aefae655b1afa2f9.sdat",
+      "baseline_fnv64": "d27387eb8a01e6af"
+    },
+    "mesh_Uv1PucShwNorNmpFogAms_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpFogAms_spirv10_12beff52f0dfb216e61b.sdat",
+      "baseline_fnv64": "44e8465a306a74b8"
+    },
+    "mesh_Uv1PucShwNorNmpFogAmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpFogAmsDlo_glsl410_97c938d925272ee4d1ac.sdat",
+      "baseline_fnv64": "bef26e11130bbddd"
+    },
+    "mesh_Uv1PucShwNorNmpFogAmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpFogAmsDlo_spirv10_cb96fd991eb457eba6b9.sdat",
+      "baseline_fnv64": "f6584e9aba707c5f"
+    },
+    "mesh_Uv1PucShwNorNmpFogAop_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpFogAop_glsl410_e53a4b0897bb435f6c3d.sdat",
+      "baseline_fnv64": "bb6e56f4c011c987"
+    },
+    "mesh_Uv1PucShwNorNmpFogAop_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpFogAop_spirv10_3bcb19df8919997cf532.sdat",
+      "baseline_fnv64": "6569f1c1ce099ab2"
+    },
+    "mesh_Uv1PucShwNorNmpFogAopDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpFogAopDlo_glsl410_535edd1f5605223768cf.sdat",
+      "baseline_fnv64": "45b34b9aba26e39f"
+    },
+    "mesh_Uv1PucShwNorNmpFogAopDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpFogAopDlo_spirv10_34198716eebd27c1b74b.sdat",
+      "baseline_fnv64": "6a25f26257d00090"
+    },
+    "mesh_Uv1PucShwNorNmpFogDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpFogDlo_glsl410_089c11ba2a9a90db2ec2.sdat",
+      "baseline_fnv64": "0081482d87860484"
+    },
+    "mesh_Uv1PucShwNorNmpFogDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpFogDlo_spirv10_ad091fcabaf669c09a3a.sdat",
+      "baseline_fnv64": "c4651dd281982611"
+    },
+    "mesh_Uv1PucShwNorNmpTan_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTan_glsl410_e8fb7989c3905b8d1af9.sdat",
+      "baseline_fnv64": "dab7b89c25e7d34b"
+    },
+    "mesh_Uv1PucShwNorNmpTan_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTan_spirv10_65e8338811e062736d2b.sdat",
+      "baseline_fnv64": "2a9b12cbed2ec27c"
+    },
+    "mesh_Uv1PucShwNorNmpTanAms_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanAms_glsl410_c68663bac72fcabdac81.sdat",
+      "baseline_fnv64": "5c1e5735065ab14a"
+    },
+    "mesh_Uv1PucShwNorNmpTanAms_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanAms_spirv10_6596598db35daab374f0.sdat",
+      "baseline_fnv64": "a08b38782aa12c2a"
+    },
+    "mesh_Uv1PucShwNorNmpTanAmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanAmsDlo_glsl410_9bdd987de0c3ba976086.sdat",
+      "baseline_fnv64": "88db27fb7a772616"
+    },
+    "mesh_Uv1PucShwNorNmpTanAmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanAmsDlo_spirv10_835eb569a61a409f6032.sdat",
+      "baseline_fnv64": "37a36a74edb424da"
+    },
+    "mesh_Uv1PucShwNorNmpTanAop_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanAop_glsl410_cd7de41e5504930b6e28.sdat",
+      "baseline_fnv64": "4aad141ddfe2774b"
+    },
+    "mesh_Uv1PucShwNorNmpTanAop_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanAop_spirv10_959656c183ce0caea559.sdat",
+      "baseline_fnv64": "1282b495c7837352"
+    },
+    "mesh_Uv1PucShwNorNmpTanAopDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanAopDlo_glsl410_d7431891d7fcb198e2f8.sdat",
+      "baseline_fnv64": "9201c17bb29e4259"
+    },
+    "mesh_Uv1PucShwNorNmpTanAopDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanAopDlo_spirv10_27a3df703a195e5164bf.sdat",
+      "baseline_fnv64": "a3df82fd906a434e"
+    },
+    "mesh_Uv1PucShwNorNmpTanDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanDlo_glsl410_b095304a11384763e52f.sdat",
+      "baseline_fnv64": "11f50f719df8cc0b"
+    },
+    "mesh_Uv1PucShwNorNmpTanDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanDlo_spirv10_b06768a176e23b26de16.sdat",
+      "baseline_fnv64": "5030e9026f372ec2"
+    },
+    "mesh_Uv1PucShwNorNmpTanFog_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanFog_glsl410_f9dd97713fc422926293.sdat",
+      "baseline_fnv64": "69bfa7ce90128240"
+    },
+    "mesh_Uv1PucShwNorNmpTanFog_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanFog_spirv10_8357356245faba417975.sdat",
+      "baseline_fnv64": "8614492490a9534d"
+    },
+    "mesh_Uv1PucShwNorNmpTanFogAms_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanFogAms_glsl410_cb944adb4ae747d7a93d.sdat",
+      "baseline_fnv64": "91eaac4cc3a6b933"
+    },
+    "mesh_Uv1PucShwNorNmpTanFogAms_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanFogAms_spirv10_0d30f3053e18118226a8.sdat",
+      "baseline_fnv64": "027efd42d3ae2ac7"
+    },
+    "mesh_Uv1PucShwNorNmpTanFogAmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanFogAmsDlo_glsl410_e94ed02091022b255a07.sdat",
+      "baseline_fnv64": "14061be285a1cc9e"
+    },
+    "mesh_Uv1PucShwNorNmpTanFogAmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanFogAmsDlo_spirv10_d7f78b7600c563d1f1b7.sdat",
+      "baseline_fnv64": "0d14408f2bda99bf"
+    },
+    "mesh_Uv1PucShwNorNmpTanFogAop_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanFogAop_glsl410_1f3601ffc2e292a6fa77.sdat",
+      "baseline_fnv64": "31072639b1c9b412"
+    },
+    "mesh_Uv1PucShwNorNmpTanFogAop_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanFogAop_spirv10_4b31b02a3c2baa78ecd0.sdat",
+      "baseline_fnv64": "08563057b4e0859d"
+    },
+    "mesh_Uv1PucShwNorNmpTanFogAopDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanFogAopDlo_glsl410_9bb397b31c723690cb89.sdat",
+      "baseline_fnv64": "734cf2c7a525c3f7"
+    },
+    "mesh_Uv1PucShwNorNmpTanFogAopDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanFogAopDlo_spirv10_85fc972d0ff7543a99fd.sdat",
+      "baseline_fnv64": "40c223abfc489968"
+    },
+    "mesh_Uv1PucShwNorNmpTanFogDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanFogDlo_glsl410_e46d289dc5ea1fb6bb0e.sdat",
+      "baseline_fnv64": "9a9c4815e5f7f071"
+    },
+    "mesh_Uv1PucShwNorNmpTanFogDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanFogDlo_spirv10_6522687da77954d976af.sdat",
+      "baseline_fnv64": "4a9ef700ea4405f8"
+    },
+    "mesh_Uv1PucShwNorNmpTanVc4_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanVc4_glsl410_7f2bffdad22ce5cd48d9.sdat",
+      "baseline_fnv64": "bfeca7840feae892"
+    },
+    "mesh_Uv1PucShwNorNmpTanVc4_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanVc4_spirv10_21a6565f11fab56d7257.sdat",
+      "baseline_fnv64": "f1fcdf33c8eda40d"
+    },
+    "mesh_Uv1PucShwNorNmpTanVc4Ams_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanVc4Ams_glsl410_21c27d0d28a76159c81e.sdat",
+      "baseline_fnv64": "7423a5c9062c0613"
+    },
+    "mesh_Uv1PucShwNorNmpTanVc4Ams_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanVc4Ams_spirv10_3f73e8cfe6c60a6cb56a.sdat",
+      "baseline_fnv64": "6c6b921c1c402ec4"
+    },
+    "mesh_Uv1PucShwNorNmpTanVc4AmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanVc4AmsDlo_glsl410_43ddfffb4e5d0a3a4358.sdat",
+      "baseline_fnv64": "05f9af7ed6756a75"
+    },
+    "mesh_Uv1PucShwNorNmpTanVc4AmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanVc4AmsDlo_spirv10_d0d95eb0a1a2d4685121.sdat",
+      "baseline_fnv64": "609b84338d994768"
+    },
+    "mesh_Uv1PucShwNorNmpTanVc4Aop_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanVc4Aop_glsl410_4308e9ab934ee4ccdbdd.sdat",
+      "baseline_fnv64": "45e44d97e7ec4090"
+    },
+    "mesh_Uv1PucShwNorNmpTanVc4Aop_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanVc4Aop_spirv10_b271ebb35f82db2bafd3.sdat",
+      "baseline_fnv64": "5adcfc16347f14b5"
+    },
+    "mesh_Uv1PucShwNorNmpTanVc4AopDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanVc4AopDlo_glsl410_6627e4c667961b3e748e.sdat",
+      "baseline_fnv64": "e2c17a7477fc3e21"
+    },
+    "mesh_Uv1PucShwNorNmpTanVc4AopDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanVc4AopDlo_spirv10_d71c6e0db354b1594f42.sdat",
+      "baseline_fnv64": "622e2c6ad98a6e1c"
+    },
+    "mesh_Uv1PucShwNorNmpTanVc4Dlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanVc4Dlo_glsl410_d701c2e0f08c52d491f5.sdat",
+      "baseline_fnv64": "5612b24de5533181"
+    },
+    "mesh_Uv1PucShwNorNmpTanVc4Dlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanVc4Dlo_spirv10_2ba4b6739be6e9147720.sdat",
+      "baseline_fnv64": "7744fdae0f1cbd57"
+    },
+    "mesh_Uv1PucShwNorNmpTanVc4Fog_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanVc4Fog_glsl410_fe128dfae8cd0e709d07.sdat",
+      "baseline_fnv64": "e23a3fd073c46a3c"
+    },
+    "mesh_Uv1PucShwNorNmpTanVc4Fog_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanVc4Fog_spirv10_8123153b52e4fb53eae6.sdat",
+      "baseline_fnv64": "92a0f7c419e1e749"
+    },
+    "mesh_Uv1PucShwNorNmpTanVc4FogAms_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanVc4FogAms_glsl410_b1335fb86b1a90e12f06.sdat",
+      "baseline_fnv64": "57eeaea94ba0261b"
+    },
+    "mesh_Uv1PucShwNorNmpTanVc4FogAms_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanVc4FogAms_spirv10_8ce73ef73f627029d26f.sdat",
+      "baseline_fnv64": "fba832b2bdf30c4f"
+    },
+    "mesh_Uv1PucShwNorNmpTanVc4FogAmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanVc4FogAmsDlo_glsl410_78c83f38f1544cffec60.sdat",
+      "baseline_fnv64": "f39ff65775dcc764"
+    },
+    "mesh_Uv1PucShwNorNmpTanVc4FogAmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanVc4FogAmsDlo_spirv10_abf573920b76a25ae738.sdat",
+      "baseline_fnv64": "0fe09dae3b87c1a5"
+    },
+    "mesh_Uv1PucShwNorNmpTanVc4FogAop_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanVc4FogAop_glsl410_472703b2599d3f0468fa.sdat",
+      "baseline_fnv64": "8b03001aa698f63d"
+    },
+    "mesh_Uv1PucShwNorNmpTanVc4FogAop_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanVc4FogAop_spirv10_d5cd42bcc7f31c996954.sdat",
+      "baseline_fnv64": "4cbf987eb8c95b10"
+    },
+    "mesh_Uv1PucShwNorNmpTanVc4FogAopDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanVc4FogAopDlo_glsl410_7a5d5bc7d8b9310006b7.sdat",
+      "baseline_fnv64": "6c156a35e8d5f870"
+    },
+    "mesh_Uv1PucShwNorNmpTanVc4FogAopDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanVc4FogAopDlo_spirv10_c806ff720fefd0e25d75.sdat",
+      "baseline_fnv64": "10e4954e6379b237"
+    },
+    "mesh_Uv1PucShwNorNmpTanVc4FogDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanVc4FogDlo_glsl410_2a121356ff2690272cde.sdat",
+      "baseline_fnv64": "033a4d1ddcb7ff0c"
+    },
+    "mesh_Uv1PucShwNorNmpTanVc4FogDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpTanVc4FogDlo_spirv10_8d032526b82c9ce63ba0.sdat",
+      "baseline_fnv64": "eaaffae8c43db9d9"
+    },
+    "mesh_Uv1PucShwNorNmpVc4_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpVc4_glsl410_cafd170a52aaea382458.sdat",
+      "baseline_fnv64": "58bf7c3c9c907141"
+    },
+    "mesh_Uv1PucShwNorNmpVc4_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpVc4_spirv10_703bd28f2189a0c77dbf.sdat",
+      "baseline_fnv64": "7e6413e20c37c597"
+    },
+    "mesh_Uv1PucShwNorNmpVc4Ams_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpVc4Ams_glsl410_bf17175797cb7414ed8f.sdat",
+      "baseline_fnv64": "8d4f5b471d4486d9"
+    },
+    "mesh_Uv1PucShwNorNmpVc4Ams_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpVc4Ams_spirv10_285ead9755a6ef30f200.sdat",
+      "baseline_fnv64": "3186cd78e94fa64f"
+    },
+    "mesh_Uv1PucShwNorNmpVc4AmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpVc4AmsDlo_glsl410_6c0286274d4129e7b360.sdat",
+      "baseline_fnv64": "abdab92d095047ab"
+    },
+    "mesh_Uv1PucShwNorNmpVc4AmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpVc4AmsDlo_spirv10_16669f280c6cf813675b.sdat",
+      "baseline_fnv64": "938ffacdd1603812"
+    },
+    "mesh_Uv1PucShwNorNmpVc4Aop_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpVc4Aop_glsl410_5af23141d03462c13a86.sdat",
+      "baseline_fnv64": "721c5153a38e85a1"
+    },
+    "mesh_Uv1PucShwNorNmpVc4Aop_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpVc4Aop_spirv10_1a85c7a2aa9614939d17.sdat",
+      "baseline_fnv64": "1931b39697cc6db3"
+    },
+    "mesh_Uv1PucShwNorNmpVc4AopDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpVc4AopDlo_glsl410_e37e131c173fd5d84a1d.sdat",
+      "baseline_fnv64": "b38068c8887a813b"
+    },
+    "mesh_Uv1PucShwNorNmpVc4AopDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpVc4AopDlo_spirv10_1947effea3e060087869.sdat",
+      "baseline_fnv64": "75a2b9c11bc09ca0"
+    },
+    "mesh_Uv1PucShwNorNmpVc4Dlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpVc4Dlo_glsl410_f1142754719f1ef05e8b.sdat",
+      "baseline_fnv64": "b4fcc077fdf4a8f3"
+    },
+    "mesh_Uv1PucShwNorNmpVc4Dlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpVc4Dlo_spirv10_2c01ac2d99ef23eadd3c.sdat",
+      "baseline_fnv64": "be60e4166e961d50"
+    },
+    "mesh_Uv1PucShwNorNmpVc4Fog_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpVc4Fog_glsl410_32524e92ca4aad715606.sdat",
+      "baseline_fnv64": "07e5ad3eebc2b9fe"
+    },
+    "mesh_Uv1PucShwNorNmpVc4Fog_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpVc4Fog_spirv10_a7c6156cd8f1451b97cd.sdat",
+      "baseline_fnv64": "2228a414d7752a2a"
+    },
+    "mesh_Uv1PucShwNorNmpVc4FogAms_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpVc4FogAms_glsl410_7193ec708b4b4fb5ffd9.sdat",
+      "baseline_fnv64": "1458d863916b3cd0"
+    },
+    "mesh_Uv1PucShwNorNmpVc4FogAms_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpVc4FogAms_spirv10_bc4ef40b55b1ea135761.sdat",
+      "baseline_fnv64": "5d4db8ecd67352d2"
+    },
+    "mesh_Uv1PucShwNorNmpVc4FogAmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpVc4FogAmsDlo_glsl410_16d85c4e671868523e34.sdat",
+      "baseline_fnv64": "2cbef5964c8dca64"
+    },
+    "mesh_Uv1PucShwNorNmpVc4FogAmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpVc4FogAmsDlo_spirv10_761e8e1010d3a1493b89.sdat",
+      "baseline_fnv64": "176c8047a83f0045"
+    },
+    "mesh_Uv1PucShwNorNmpVc4FogAop_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpVc4FogAop_glsl410_8bc5740cf9937248ad59.sdat",
+      "baseline_fnv64": "2ddaedb01aed8940"
+    },
+    "mesh_Uv1PucShwNorNmpVc4FogAop_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpVc4FogAop_spirv10_f20d97be8df537892a53.sdat",
+      "baseline_fnv64": "5e53228248cc10bf"
+    },
+    "mesh_Uv1PucShwNorNmpVc4FogAopDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpVc4FogAopDlo_glsl410_704031870ee7e59fea82.sdat",
+      "baseline_fnv64": "c5a3c0c170844431"
+    },
+    "mesh_Uv1PucShwNorNmpVc4FogAopDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpVc4FogAopDlo_spirv10_a29fb285f24492c5c3a4.sdat",
+      "baseline_fnv64": "17617b7a7d9619a3"
+    },
+    "mesh_Uv1PucShwNorNmpVc4FogDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpVc4FogDlo_glsl410_ca63ded3b531830509c1.sdat",
+      "baseline_fnv64": "53e1df85f0273c5b"
+    },
+    "mesh_Uv1PucShwNorNmpVc4FogDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorNmpVc4FogDlo_spirv10_f95f2555efde93bd98e5.sdat",
+      "baseline_fnv64": "de44e67af32c6640"
+    },
+    "mesh_Uv1PucShwNorVc4_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4_glsl410_1bd6760616c42b384979.sdat",
+      "baseline_fnv64": "1bf9a3e8fa49bce6"
+    },
+    "mesh_Uv1PucShwNorVc4_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4_spirv10_9e4c9ccf36b3747f857e.sdat",
+      "baseline_fnv64": "7ce875c62d025a9b"
+    },
+    "mesh_Uv1PucShwNorVc4Ams_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4Ams_glsl410_cdf6fd4a2eaea2ffb610.sdat",
+      "baseline_fnv64": "1f22717df2a0a062"
+    },
+    "mesh_Uv1PucShwNorVc4Ams_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4Ams_spirv10_545ea0c09e1fef3b48d4.sdat",
+      "baseline_fnv64": "114f2286500f607e"
+    },
+    "mesh_Uv1PucShwNorVc4AmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4AmsDlo_glsl410_64dcd1dc56ae63b8c05d.sdat",
+      "baseline_fnv64": "f96321570176fb89"
+    },
+    "mesh_Uv1PucShwNorVc4AmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4AmsDlo_spirv10_3cf80bcabc28e18d374f.sdat",
+      "baseline_fnv64": "94346746e61dd44b"
+    },
+    "mesh_Uv1PucShwNorVc4Aop_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4Aop_glsl410_c349335f0544c0f59e0d.sdat",
+      "baseline_fnv64": "4a39efe8c15bf8be"
+    },
+    "mesh_Uv1PucShwNorVc4Aop_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4Aop_spirv10_b603d14260b4d9617bd4.sdat",
+      "baseline_fnv64": "0bea327aa83fbb73"
+    },
+    "mesh_Uv1PucShwNorVc4AopDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4AopDlo_glsl410_35bb99a6c356c2718f00.sdat",
+      "baseline_fnv64": "2d7ab85e72bba097"
+    },
+    "mesh_Uv1PucShwNorVc4AopDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4AopDlo_spirv10_87a056eb4251c4e36dd3.sdat",
+      "baseline_fnv64": "7bc85a88b409d7cf"
+    },
+    "mesh_Uv1PucShwNorVc4Dlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4Dlo_glsl410_5455a0fc9f5e881cbfd0.sdat",
+      "baseline_fnv64": "f921b80327743fc9"
+    },
+    "mesh_Uv1PucShwNorVc4Dlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4Dlo_spirv10_cdac053034fce161dc9f.sdat",
+      "baseline_fnv64": "b9b22880558f5022"
+    },
+    "mesh_Uv1PucShwNorVc4Fog_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4Fog_glsl410_b8b587867a6c69af8eb2.sdat",
+      "baseline_fnv64": "39da137c1c8be505"
+    },
+    "mesh_Uv1PucShwNorVc4Fog_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4Fog_spirv10_b7d9fe3659cb3bc4e333.sdat",
+      "baseline_fnv64": "6250be1abae04dbc"
+    },
+    "mesh_Uv1PucShwNorVc4FogAms_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4FogAms_glsl410_4a9f84cf30fd9083d6da.sdat",
+      "baseline_fnv64": "e1353459ff74d31b"
+    },
+    "mesh_Uv1PucShwNorVc4FogAms_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4FogAms_spirv10_4aad94a9ff8464c12150.sdat",
+      "baseline_fnv64": "db6208ad3d1fc86e"
+    },
+    "mesh_Uv1PucShwNorVc4FogAmsDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4FogAmsDlo_glsl410_5708ed223c156e6f656a.sdat",
+      "baseline_fnv64": "12488e6ff0150b21"
+    },
+    "mesh_Uv1PucShwNorVc4FogAmsDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4FogAmsDlo_spirv10_5be82568f4af18b3b713.sdat",
+      "baseline_fnv64": "ef4143be2c6713bb"
+    },
+    "mesh_Uv1PucShwNorVc4FogAop_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4FogAop_glsl410_afda688cc1ea5530cd86.sdat",
+      "baseline_fnv64": "3d126031d0d68f38"
+    },
+    "mesh_Uv1PucShwNorVc4FogAop_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4FogAop_spirv10_8c2af8434d6ae5ffc729.sdat",
+      "baseline_fnv64": "6fab09da3a6ed80c"
+    },
+    "mesh_Uv1PucShwNorVc4FogAopDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4FogAopDlo_glsl410_272bb661f361eeec3008.sdat",
+      "baseline_fnv64": "208b9474cb255cbe"
+    },
+    "mesh_Uv1PucShwNorVc4FogAopDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4FogAopDlo_spirv10_8c23a1e710ab76fb26a7.sdat",
+      "baseline_fnv64": "d9c01f07aaeb5714"
+    },
+    "mesh_Uv1PucShwNorVc4FogDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4FogDlo_glsl410_73be9a59804e1e56214d.sdat",
+      "baseline_fnv64": "ae4fa56bdaff3e64"
+    },
+    "mesh_Uv1PucShwNorVc4FogDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4FogDlo_spirv10_58555bdc967cd38e3fb0.sdat",
+      "baseline_fnv64": "4d09866c7cc8b311"
+    },
+    "mesh_Uv1PucShwNorVc4FogMtaAop_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4FogMtaAop_glsl410_f9e861854a5244485731.sdat",
+      "baseline_fnv64": "12973d99f39c35b9"
+    },
+    "mesh_Uv1PucShwNorVc4FogMtaAop_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4FogMtaAop_spirv10_fe2e51946432158bd1b1.sdat",
+      "baseline_fnv64": "c9aea0780632a536"
+    },
+    "mesh_Uv1PucShwNorVc4FogMtaAopDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4FogMtaAopDlo_glsl410_3eaf19c5ba2656cc399f.sdat",
+      "baseline_fnv64": "930b4ca10fad4e98"
+    },
+    "mesh_Uv1PucShwNorVc4FogMtaAopDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4FogMtaAopDlo_spirv10_20cc4ca428a52e66bcd2.sdat",
+      "baseline_fnv64": "660d8a1f7e021dcf"
+    },
+    "mesh_Uv1PucShwNorVc4MtaAop_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4MtaAop_glsl410_12712457a2717ee9e0bb.sdat",
+      "baseline_fnv64": "19814ea771bede46"
+    },
+    "mesh_Uv1PucShwNorVc4MtaAop_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4MtaAop_spirv10_fb39e963cbbb9402c600.sdat",
+      "baseline_fnv64": "e80dfa31502d4d7c"
+    },
+    "mesh_Uv1PucShwNorVc4MtaAopDlo_glsl410.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4MtaAopDlo_glsl410_09479237d9e7cad01fc5.sdat",
+      "baseline_fnv64": "6828a3e843d1953c"
+    },
+    "mesh_Uv1PucShwNorVc4MtaAopDlo_spirv10.sdat": {
+      "file": "shaders/generated/mesh_Uv1PucShwNorVc4MtaAopDlo_spirv10_eb641d4178dffc4604c8.sdat",
+      "baseline_fnv64": "ad1dc0aac214669d"
+    }
+  }
+}

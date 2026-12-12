@@ -1,0 +1,11 @@
+{
+  "id": "physics_sheet_lab",
+  "name": "Physics Lib — Cardboard Lab",
+  "version": "0.1.0",
+  "apiVersion": 1,
+  "clientEntry": "client/main.lua",
+  "dependencies": [],
+  "capabilities": ["physics_models", "materials", "world_query", "input_capture", "camera_control", "ui_overlay"],
+  "content": ["physics_sheet_lab.panel"],
+  "controls": "N — benchmark cut | Q then click — trace / commit | Q+E — grab a detached piece"
+}

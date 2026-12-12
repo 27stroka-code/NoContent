@@ -1,0 +1,23 @@
+{
+  "id": "no_floor",
+  "name": "В комнате нет пола",
+  "version": "0.1.0",
+  "apiVersion": 1,
+  "clientEntry": "client/main.lua",
+  "dependencies": [],
+  "content": [
+    "no_floor.slab",
+    "no_floor.counterweight",
+    "no_floor.pivot",
+    "no_floor.exit"
+  ],
+  "capabilities": [
+    "physics_models",
+    "world_geometry",
+    "player_movement",
+    "input_capture",
+    "ui_overlay"
+  ],
+  "description": "Перевесь плиту и доберись до выхода. В комнате одна плита и один противовес.",
+  "controls": "E: взять или отпустить противовес | R: начать заново"
+}

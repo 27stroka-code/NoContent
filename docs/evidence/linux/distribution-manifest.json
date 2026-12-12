@@ -1,0 +1,26 @@
+{
+  "format": "nocontent-linux-port-v1",
+  "build_type": "Release / Legacy",
+  "architecture": "x86-64-v1 / SSE2",
+  "opengl_core_minimum": "4.1",
+  "requires_vulkan": false,
+  "requires_compute": false,
+  "glibc_baseline": "2.35",
+  "compiler": "Zig/Clang Linux target; GNU final link in Ubuntu 22.04",
+  "elf_sha256": "505d52f041325170466805d57593bbd5fe2267dec47f8fa083a9faf0b8a5eb6a",
+  "source_sha256": "52a27c7fb373fa97d948423bda8d80aba0bf89a6ba388a5fa0f4acb28c458f11",
+  "original_engine_files_verified_unchanged": 1709,
+  "validation": {
+    "linux_ctest": "10/10",
+    "windows_opengl_ctest": "10/10",
+    "windows_vulkan_ctest": "10/10",
+    "linux_frame_1280x720": "pass",
+    "relocated_without_sources": "pass",
+    "pentium_gtx550ti_physical": "pending CPU/RAM/distro/driver"
+  },
+  "archive": "C:\\Users\\user\\Downloads\\NoContent-Linux-x86_64.tar.gz",
+  "archive_sha256": "ab65829133fe4bfbab4ac911ceb898b201c2a00851bfce52f2b219a4ca10dd1c",
+  "archive_bytes": 13734802,
+  "directory_bytes": 27100339,
+  "files": 208
+}

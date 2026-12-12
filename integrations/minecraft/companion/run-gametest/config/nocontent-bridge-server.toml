@@ -1,0 +1,11 @@
+#Master switch. Runtime revocation is also available through /ncbridge revoke.
+enabled = true
+#False: operator /ncbridge allow <player> is required for each server run.
+allowEveryone = false
+allowUltrakillPvp = false
+#dash=1 slide=2 walljump=4 slam=8 weapons=16 parry=32; movement profile=64 is required to enter this controller
+# Default: 127
+# Range: 0 ~ 127
+capabilities = 127
+#Allow the owner of an integrated singleplayer server without cheats or commands. Never grants access to dedicated-server players or LAN guests.
+singleplayerOwner = true

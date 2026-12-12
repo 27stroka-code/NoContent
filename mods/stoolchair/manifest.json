@@ -1,0 +1,49 @@
+{
+  "id": "stoolchair",
+  "name": "StoolChair.cpp",
+  "version": "2.0.3",
+  "apiVersion": 1,
+  "dependencies": [],
+  "clientEntry": "client/main.lua",
+  "content": [
+    "stoolchair.chair",
+    "stoolchair.stool",
+    "stoolchair.wall_chair",
+    "stoolchair.wall_stool",
+    "stoolchair.floor_stool",
+    "stoolchair.backing"
+  ],
+  "description": "Мебельный мир площадью до 30 млн км²: 269 случайных этажей, плотные массивы стульев, коридоры, лестничные пролёты и живая мебель.",
+  "controls": "T: войти / выйти; E: сесть / встать; Q, затем E: захватить мебель; F: удар",
+  "capabilities": [
+    "world_geometry",
+    "world_physics",
+    "player_movement",
+    "ui_overlay",
+    "session_files"
+  ],
+  "settings": [
+    {
+      "id": "seed",
+      "label": "Зерно мира (0 — случайное для новой сессии)",
+      "type": "number",
+      "min": 0,
+      "max": 999999,
+      "default": 0
+    },
+    {
+      "id": "legacy",
+      "label": "Слабый ПК: меньше дальность и число существ",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "id": "start_floor",
+      "label": "Начальный этаж (1–269)",
+      "type": "number",
+      "min": 1,
+      "max": 269,
+      "default": 1
+    }
+  ]
+}

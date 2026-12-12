@@ -1,0 +1,20 @@
+{
+  "time_utc": "2026-10-21T17:02:25.082672+00:00",
+  "movement_protocol": 2,
+  "files": [
+    {
+      "kind": "client",
+      "bytes": 59376,
+      "sha256": "3307d571805025d6158dd3da3f571e6b855f41e6fe9d8a755898d4ce48a62168",
+      "installed": "C:\\Users\\user\\AppData\\Roaming\\.minecraft\\versions\\winterF\\mods\\nocontent-bridge-client-0.1.0.jar"
+    },
+    {
+      "kind": "companion",
+      "bytes": 62300,
+      "sha256": "b258b982ae0bfa4f65badcd131b45722fbfaeeb5f42003d2a3d71453e116e280",
+      "installed": "C:\\Users\\user\\AppData\\Roaming\\.minecraft\\versions\\winterF\\mods\\nocontent-bridge-companion-0.1.0.jar"
+    }
+  ],
+  "cpp_unchanged": true,
+  "requires_full_minecraft_restart": true
+}

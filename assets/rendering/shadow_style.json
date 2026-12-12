@@ -1,0 +1,6 @@
+{
+  "small_object_neutrality": 1.0,
+  "fully_neutral_size_m": 0.5,
+  "normal_shadow_size_m": 3.0,
+  "mask_resolution": 2048
+}

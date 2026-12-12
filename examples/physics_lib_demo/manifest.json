@@ -1,0 +1,8 @@
+{
+  "id":"physics_lib_demo", "name":"Physics Lib Demo", "version":"0.1.0", "apiVersion":1,
+  "clientEntry":"client/main.lua", "dependencies":[],
+  "capabilities":["physics_models","materials","ui_overlay","session_files","world_geometry"],
+  "content":["physics_lib_demo.ball","physics_lib_demo.block","physics_lib_demo.anchor","physics_lib_demo.beam","physics_lib_demo.steel_cube","physics_lib_demo.wall","physics_lib_demo.static_cell","physics_lib_demo.dynamic_cell","physics_lib_demo.water_visual"],
+  "controls":"R: reset demonstrations | B: load the breakable connection",
+  "description":"Public Lua API physics laboratory: rigid bodies, materials, joints, panel damage, buoyancy and drag."
+}

@@ -1,0 +1,7 @@
+{
+  "id": "lighting_tools", "name": "Lighting Tools", "version": "0.1.0", "apiVersion": 1,
+  "dependencies": [], "clientEntry": "client/main.lua", "content": [],
+  "capabilities": ["ui_overlay", "world_lighting", "world_query", "session_files"],
+  "description": "Experimental light editor in Q Workspace: persistent lamps, position/colour/power, budget diagnostics, undo and Lua export. Map profiles remain owned by the map.",
+  "controls": "Q > Lighting Tools. Edit fields, then Apply. Lights are saved with the session."
+}

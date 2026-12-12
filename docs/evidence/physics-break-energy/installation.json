@@ -1,0 +1,177 @@
+{
+  "date": "2026-10-29T22:30:53.618096+03:00",
+  "stage": "Physics Lib: threshold-break energy retirement; experimental v0",
+  "inspector": "0.7.0",
+  "contact_lab": "0.3.0",
+  "root": "C:\\NoContent-Portable\\NoContent",
+  "backup": "C:\\NoContent-backups\\physics-break-energy-install-20261029-223050",
+  "files_verified": 32,
+  "color_shader_hashes_preserved": 218,
+  "tests": {
+    "OpenGL": "39/39 PASS",
+    "Vulkan": "39/39 PASS",
+    "native": "all five lab cases PASS in GL/VK"
+  },
+  "files": [
+    {
+      "file": "NoContent.exe",
+      "sha256": "f7e14f0b08572e4f78c0075b3cbb74d4881904645ccbc9b1bcb5fa32aacb63b8",
+      "bytes": 7829504
+    },
+    {
+      "file": "renderers/vulkan/NoContent.exe",
+      "sha256": "28f4f09f2053b8efb70bd14316d6dc9e0e93c4894d4d20b0869f519fabc69012",
+      "bytes": 7846400
+    },
+    {
+      "file": "mods/physics_inspector/client/main.lua",
+      "sha256": "0e7ba0a108ce5daf6277c15b93568ac172e5aac2c8d10899e8008c7d725ff8bb",
+      "bytes": 15959
+    },
+    {
+      "file": "mods/physics_inspector/manifest.json",
+      "sha256": "da7628a7b6fe5023af145a9e28fc6bcc2fbd8f710333f10803a2a0eacd11ced1",
+      "bytes": 497
+    },
+    {
+      "file": "mods/physics_inspector/README.md",
+      "sha256": "e04243536190323cfd39283dea642ce0ff3ca5c5f44673978771c859874e11b5",
+      "bytes": 6417
+    },
+    {
+      "file": "mods/physics_inspector/textures/inspector.png",
+      "sha256": "79382a347fce2f3eaf1ed62e35e8b8dc4715d30c9da3ace195a522dbd3330627",
+      "bytes": 364
+    },
+    {
+      "file": "mods/physics_contact_lab/client/main.lua",
+      "sha256": "ca511191c7bb266feea00b32c1f192245c615a281a9d849025ee820d11f9f6bc",
+      "bytes": 6425
+    },
+    {
+      "file": "mods/physics_contact_lab/manifest.json",
+      "sha256": "054220a219fd362e7bdfe74e6a98c23e842213e68b8ad52fb476c856012cc73b",
+      "bytes": 686
+    },
+    {
+      "file": "mods/physics_contact_lab/README.md",
+      "sha256": "f71fce35d2471ca8daa4481a4ca5e9ce445516512d715061f774faf3416455fc",
+      "bytes": 2513
+    },
+    {
+      "file": "mods/physics_contact_lab/server/prefabs.json",
+      "sha256": "530b03d88ccd784473712ee0e778cea3b7857351b26b0934f6570a154bf89381",
+      "bytes": 1172
+    },
+    {
+      "file": "mods/physics_contact_lab/server/worlds.json",
+      "sha256": "de5612b8dc5a39a67a53d5fab8b56dc456130adf1065e6293f9a0b428e998f88",
+      "bytes": 179
+    },
+    {
+      "file": "mods/physics_contact_lab/ui/hud.json",
+      "sha256": "df73c74e1cee50886e40f2e8277990fc195fc7a064368b0d7de3004524d62096",
+      "bytes": 2284
+    },
+    {
+      "file": "docs/evidence/physics-break-energy/break-energy-gl.png",
+      "sha256": "2fe75c4b6acb01c605d6e96b82169385f769c2606a12e889a08a151ed884a853",
+      "bytes": 1261767
+    },
+    {
+      "file": "docs/evidence/physics-break-energy/logs/break-energy-build-first.log",
+      "sha256": "859c80a4be6472e73731cc6ac3d946b59afcb0869100d429ea21a402e042c1e4",
+      "bytes": 2340
+    },
+    {
+      "file": "docs/evidence/physics-break-energy/logs/break-energy-build-gl.log",
+      "sha256": "880858e7de80d8929db0ea86665ec96e057493e48a36aac30c27e1ee73fa2adc",
+      "bytes": 5857
+    },
+    {
+      "file": "docs/evidence/physics-break-energy/logs/break-energy-build-vk.log",
+      "sha256": "bfa8912e1fe641ddbe30827b016fabf6fcfaea60bbbcbfd70912c79553b80e0c",
+      "bytes": 7612
+    },
+    {
+      "file": "docs/evidence/physics-break-energy/logs/break-energy-ctest-gl.log",
+      "sha256": "6426da32c34d18edfd640a8f5742f9880bf734a5480c362ab1e738fc18b9b881",
+      "bytes": 4823
+    },
+    {
+      "file": "docs/evidence/physics-break-energy/logs/break-energy-ctest-vk.log",
+      "sha256": "87d983fbd6645f6ec10dc7c34756df6ff3269953661d4c809e6fd299a8c60d2b",
+      "bytes": 4823
+    },
+    {
+      "file": "docs/evidence/physics-break-energy/logs/break-energy-final-build-gl.log",
+      "sha256": "905bcdd2fc64208c2ee6f3bec4beecc83b1c0abbe8210a250f9e86619edbd2be",
+      "bytes": 4012
+    },
+    {
+      "file": "docs/evidence/physics-break-energy/logs/break-energy-final-build-vk.log",
+      "sha256": "5b23a6ef68db890508cf34693bacc87dd3f2b9ca838fac900d3d21bb0c3c5396",
+      "bytes": 4012
+    },
+    {
+      "file": "docs/evidence/physics-break-energy/logs/break-energy-native-gl.log",
+      "sha256": "6744d3a95ac8b480f2838c7366d83be808576523f3c57fd48604750ba27a6cc3",
+      "bytes": 219
+    },
+    {
+      "file": "docs/evidence/physics-break-energy/logs/break-energy-native-vk.log",
+      "sha256": "b058ca83bbb2a8ca6d1af78d4b9455bd86418183ff56d37ff9950cce8f375049",
+      "bytes": 219
+    },
+    {
+      "file": "docs/evidence/physics-break-energy/logs/break-energy-numerical.log",
+      "sha256": "3d82794dd08b108bd1187adf4e2d2eea67d26622942c4c922d0ac0750ceda469",
+      "bytes": 2517
+    },
+    {
+      "file": "docs/evidence/physics-break-energy/logs/native-gl-nocontent-errors.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "file": "docs/evidence/physics-break-energy/logs/native-gl-nocontent.log",
+      "sha256": "5d7c625c496603997b22b9f4416f74755ba3a0fa794e0d94c46d19e0f9701111",
+      "bytes": 4779
+    },
+    {
+      "file": "docs/evidence/physics-break-energy/logs/native-vk-nocontent-errors.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "file": "docs/evidence/physics-break-energy/logs/native-vk-nocontent.log",
+      "sha256": "9219d51b3445046a3a1b8e019c286704dc4c2ddd10876f71e1dfc12ab95b85da",
+      "bytes": 4625
+    },
+    {
+      "file": "docs/evidence/physics-break-energy/numerical.csv",
+      "sha256": "b9ff4c37d4fbf8e26da310905195c83ca6fbbf2ed15ff5169576e17d43cf659a",
+      "bytes": 297
+    },
+    {
+      "file": "docs/evidence/physics-break-energy/VALIDATION.md",
+      "sha256": "549d20ba787017c8e0f0f344f2cb90bd46d8209c9d576fa109a32b90409bab82",
+      "bytes": 4620
+    },
+    {
+      "file": "docs/PHYSICS_BREAK_ENERGY.md",
+      "sha256": "d41f0ef0c715e72a6d7f854a5c518fb7fe19a9a6b22bf0ee10fa8d79844ab39a",
+      "bytes": 6613
+    },
+    {
+      "file": "docs/PHYSICS_DEBUG_API.md",
+      "sha256": "d3e2b58c5ca5c16cb70918f421d98a873b0b9bc9cc1e106bc57e377133614b65",
+      "bytes": 22071
+    },
+    {
+      "file": "docs/PHYSICS_LIB_V1_ROADMAP.md",
+      "sha256": "73b75acb5f85fdef1100011a39a9092f4aaab3c3c9962fa6f10e6f99556964cb",
+      "bytes": 12411
+    }
+  ]
+}

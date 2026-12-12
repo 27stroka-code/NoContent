@@ -1,0 +1,60 @@
+if(NOT CMAKE_SYSTEM_NAME STREQUAL "Linux")
+    message(FATAL_ERROR "NC_BUILD_GAME uses the Linux backend; Windows keeps the existing Doriax build workflow")
+endif()
+find_package(Threads REQUIRED)
+find_package(X11 REQUIRED)
+find_package(OpenGL REQUIRED)
+find_package(PkgConfig REQUIRED)
+pkg_check_modules(GTK3 REQUIRED IMPORTED_TARGET gtk+-3.0)
+pkg_check_modules(HB REQUIRED IMPORTED_TARGET harfbuzz)
+set(PROJECT_ROOT "${NC_ROOT}")
+set(CPP_EXCEPTIONS_ENABLED ON)
+set(DORIAX_SHARED OFF)
+set(APP_BACKEND linux)
+set(GRAPHIC_BACKEND glcore)
+add_compile_definitions(DORIAX_LINUX SOKOL_GLCORE WITH_MINIAUDIO)
+add_subdirectory("${DORIAX_ROOT}" engine)
+# GTK/Pango and the game must use one HarfBuzz ABI in the process. The engine's
+# public text API works with distro HarfBuzz; keep Windows' bundled build intact.
+get_target_property(nc_engine_libraries doriax LINK_LIBRARIES)
+list(TRANSFORM nc_engine_libraries REPLACE "^harfbuzz$" "PkgConfig::HB")
+set_property(TARGET doriax PROPERTY LINK_LIBRARIES "${nc_engine_libraries}")
+get_target_property(nc_engine_interface doriax INTERFACE_LINK_LIBRARIES)
+list(TRANSFORM nc_engine_interface REPLACE "^harfbuzz$" "PkgConfig::HB")
+set_property(TARGET doriax PROPERTY INTERFACE_LINK_LIBRARIES "${nc_engine_interface}")
+set_property(TARGET harfbuzz PROPERTY EXCLUDE_FROM_ALL TRUE)
+get_target_property(nc_engine_private_includes doriax INCLUDE_DIRECTORIES)
+list(FILTER nc_engine_private_includes EXCLUDE REGEX "/libs/harfbuzz/?$")
+set_property(TARGET doriax PROPERTY INCLUDE_DIRECTORIES "${nc_engine_private_includes}")
+target_include_directories(doriax BEFORE PRIVATE ${HB_INCLUDE_DIRS})
+# Doriax's library build deliberately does not propagate its private includes.
+get_directory_property(nc_engine_include_dirs DIRECTORY "${DORIAX_ROOT}" INCLUDE_DIRECTORIES)
+list(FILTER nc_engine_include_dirs EXCLUDE REGEX "/libs/harfbuzz/?$")
+target_include_directories(doriax PUBLIC
+    "${DORIAX_ROOT}/core" ${nc_engine_include_dirs}
+    "${DORIAX_ROOT}/renders" "${DORIAX_ROOT}/shaders"
+    "${DORIAX_ROOT}/libs" "${DORIAX_ROOT}/libs/sokol"
+    "${DORIAX_ROOT}/libs/lua" "${DORIAX_ROOT}/libs/stb"
+    "${DORIAX_ROOT}/libs/joltphysics" "${DORIAX_ROOT}/libs/soloud/include"
+    "${DORIAX_ROOT}/platform/linux" "${DORIAX_ROOT}/platform/common")
+set(PLATFORM_SOURCE)
+foreach(unit DoriaxLinux WindowLinux SystemLinux LinuxInputRouter GamepadLinux GamepadDB)
+    list(APPEND PLATFORM_SOURCE "${DORIAX_ROOT}/platform/linux/${unit}.cpp")
+endforeach()
+list(APPEND PLATFORM_SOURCE "${NC_ROOT}/src/platform/MainLinux.cpp")
+add_executable(NoContent)
+set(DORIAX_TARGET NoContent)
+include("${NC_ROOT}/ProjectBuild.cmake")
+target_link_libraries(NoContent PRIVATE doriax X11::X11 OpenGL::GL Threads::Threads ${CMAKE_DL_LIBS} PkgConfig::GTK3)
+# Keep bundled Lua/C++ implementation symbols private to the game.
+target_link_options(NoContent PRIVATE "-Wl,--exclude-libs,ALL")
+target_compile_definitions(NoContent PRIVATE DEFAULT_WINDOW_WIDTH=1280 DEFAULT_WINDOW_HEIGHT=720 DORIAX_VSYNC_ENABLED=1 DORIAX_WINDOW_TITLE="NoContent" NC_LEGACY_DEFAULT=$<BOOL:${NC_LEGACY}>)
+set_target_properties(NoContent PROPERTIES RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}")
+install(TARGETS NoContent RUNTIME DESTINATION . COMPONENT Runtime)
+install(DIRECTORY "${NC_ROOT}/assets" "${NC_ROOT}/mods" "${NC_ROOT}/lua" DESTINATION . COMPONENT Runtime)
+install(FILES "${NC_ROOT}/packaging/linux/nocontent.portable" "${NC_ROOT}/packaging/linux/README.txt" DESTINATION . COMPONENT Runtime)
+install(PROGRAMS "${NC_ROOT}/packaging/linux/NoContent.sh" "${NC_ROOT}/tools/linux/diagnose.sh" DESTINATION . COMPONENT Runtime)
+install(DIRECTORY "${NC_ROOT}/packaging/linux/licenses" DESTINATION . COMPONENT Runtime)
+
+install(FILES "${NC_ROOT}/docs/TAA.md" "${NC_ROOT}/docs/GI_RT.md" "${NC_ROOT}/docs/WORKSPACE_API.md" "${NC_ROOT}/docs/WORKSPACE_STATUS.md" "${NC_ROOT}/docs/TERMINAL.md" "${NC_ROOT}/docs/TERMINAL_STATUS.md" "${NC_ROOT}/docs/WORLD_EXTENSION_API.md" "${NC_ROOT}/docs/STOOLCHAIR.md" "${NC_ROOT}/docs/STOOLCHAIR_STATUS.md" DESTINATION docs COMPONENT Runtime)
+install(FILES "${NC_ROOT}/docs/stoolchair-preview.png" DESTINATION docs COMPONENT Runtime)

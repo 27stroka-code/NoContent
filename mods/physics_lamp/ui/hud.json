@@ -1,0 +1,5 @@
+[
+  {"id":"reading","type":"text","anchor":"stretch","x":24,"y":25,"width":630,"height":24,"font_size":17,"text":" ","color":[0.97,0.95,0.87,1]},
+  {"id":"status","type":"text","anchor":"stretch","x":24,"y":57,"width":630,"height":20,"font_size":13,"text":" ","color":[0.9,0.94,0.97,1]},
+  {"id":"controls","type":"text","anchor":"stretch","x":24,"y":80,"width":630,"height":20,"font_size":13,"text":"N  Impact     R  Reset","color":[0.8,0.9,0.94,1]}
+]

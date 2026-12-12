@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "id": "contact",
+  "name": "Spring Contact Lab",
+  "world_type": "mod",
+  "world_preset": "physics_contact_lab.lab",
+  "room": {
+    "x": 16,
+    "y": 5,
+    "z": 16,
+    "ceiling": true
+  },
+  "mods": [
+    "physics_contact_lab",
+    "physics_inspector"
+  ],
+  "mod_options": {},
+  "autosave_minutes": 5,
+  "updated": "2026-10-29",
+  "has_snapshot": true,
+  "player": {
+    "position": [
+      -6,
+      0.95,
+      6
+    ],
+    "yaw": 3.3865713,
+    "pitch": 0.04,
+    "crouched": false
+  },
+  "entities": []
+}

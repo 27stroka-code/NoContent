@@ -1,0 +1,45 @@
+plugins { id 'net.neoforged.moddev.legacyforge' version '2.0.148' apply false }
+subprojects {
+ apply plugin: 'java-library'
+ apply plugin: 'net.neoforged.moddev.legacyforge'
+ group='dev.nocontent'; version='0.1.0'
+ java.toolchain.languageVersion=JavaLanguageVersion.of(17)
+ repositories { mavenCentral() }
+ legacyForge {
+  enable { forgeVersion='1.20.1-47.4.28'; disableRecompilation=true }
+  runs {
+   client { client(); gameDirectory=project.file('run-client') }
+   server { server(); programArgument '--nogui'; gameDirectory=project.file('run-server') }
+  }
+  if(project.name!='common') mods { "nc_bridge_${project.name}" { sourceSet sourceSets.main } }
+ }
+ tasks.withType(JavaCompile).configureEach { options.encoding='UTF-8' }
+ jar { archiveBaseName="nocontent-bridge-forge1201-${project.name}" }
+ if(project.name in ['client','companion','packcompat']) {
+  dependencies { annotationProcessor 'org.spongepowered:mixin:0.8.5:processor' }
+  def cfg="nocontent-${project.name=='companion'?'server':project.name}.mixins.json"
+  mixin { add sourceSets.main,"${project.name}.refmap.json"; config cfg }
+  jar.manifest.attributes('MixinConfigs':cfg)
+ }
+}
+configure([project(':client'),project(':companion')]) {
+ dependencies { implementation project(':common'); jarJar project(':common') }
+}
+project(':common') { jar.manifest.attributes('FMLModType':'GAMELIBRARY','Automatic-Module-Name':'dev.nocontent.bridge.protocol') }
+project(':packcompat') { dependencies { compileOnly project(':common'); compileOnly project(':companion'); compileOnly project(':client') } }
+// Both loader adapters must retain the same movement mathematics and wire queue.
+project(':common') {
+ tasks.register('verifySharedMovement') {
+  doLast {
+   for(def name in ['MovementModel.java','MovementFrames.java']) {
+    def original=rootProject.file("../minecraft/common/src/main/java/dev/nocontent/bridge/$name")
+    if(original.exists()) {
+     def expected=original.getText('UTF-8').replace('Math.clamp(','dev.nocontent.bridge.NcMath.clamp(').replace('\r\n','\n')
+     def actual=file("src/main/java/dev/nocontent/bridge/$name").getText('UTF-8').replace('\r\n','\n')
+     if(expected!=actual)throw new GradleException("Shared movement changed: port $name and rerun both loader tests")
+    }
+   }
+  }
+ }
+ tasks.named('compileJava') { dependsOn 'verifySharedMovement' }
+}

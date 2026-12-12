@@ -1,0 +1,68 @@
+[
+  {
+    "backend": "gl",
+    "mode": "center",
+    "log": "gl-center.log",
+    "passed": true
+  },
+  {
+    "backend": "gl",
+    "mode": "edge",
+    "log": "gl-edge.log",
+    "passed": true
+  },
+  {
+    "backend": "gl",
+    "mode": "baseline",
+    "log": "gl-baseline.log",
+    "passed": true
+  },
+  {
+    "backend": "gl",
+    "mode": "save",
+    "log": "gl-save.log",
+    "passed": true
+  },
+  {
+    "backend": "gl",
+    "mode": "restore",
+    "log": "gl-restore.log",
+    "passed": true
+  },
+  {
+    "backend": "gl",
+    "mode": "water",
+    "log": "gl-water.log",
+    "passed": true
+  },
+  {
+    "backend": "gl",
+    "mode": "structure",
+    "log": "gl-structure.log",
+    "passed": true
+  },
+  {
+    "backend": "vk",
+    "mode": "center",
+    "log": "vk-center.log",
+    "passed": true
+  },
+  {
+    "backend": "vk",
+    "mode": "edge",
+    "log": "vk-edge.log",
+    "passed": true
+  },
+  {
+    "backend": "vk",
+    "mode": "save",
+    "log": "vk-save.log",
+    "passed": true
+  },
+  {
+    "backend": "vk",
+    "mode": "restore",
+    "log": "vk-restore.log",
+    "passed": true
+  }
+]

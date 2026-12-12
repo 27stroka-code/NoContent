@@ -1,0 +1,13 @@
+[
+  {
+    "id": "exam",
+    "name": "Physics Lib — испытательный полигон",
+    "room": {
+      "x": 26,
+      "y": 9,
+      "z": 24,
+      "ceiling": true
+    },
+    "objects": []
+  }
+]

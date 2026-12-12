@@ -1,0 +1,14 @@
+[
+  {
+    "id": "rig",
+    "name": "Physics Lib — Structural Lab",
+    "room": {
+      "x": 21,
+      "y": 9,
+      "z": 17,
+      "ceiling": false,
+      "sun_preset": 1
+    },
+    "objects": []
+  }
+]

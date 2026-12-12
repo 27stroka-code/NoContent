@@ -1,0 +1,6 @@
+{
+  "id": "materials_lib_v0", "name": "Materials Lib examples", "version": "0.1.0", "apiVersion": 1,
+  "dependencies": [], "clientEntry": "client/main.lua", "content": ["materials_lib_v0.cube"],
+  "capabilities": ["materials"],
+  "description": "Six material samples with real mass, contact properties and common PBR/GI surfaces. Enable in a test session."
+}

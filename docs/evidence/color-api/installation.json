@@ -1,0 +1,1266 @@
+{
+  "date": "2026-10-29T16:24:19.442541+03:00",
+  "root": "C:\\NoContent-Portable\\NoContent",
+  "backup": "C:\\NoContent-backups\\color-api-install-20261029-162416",
+  "api": "Color API experimental v0",
+  "files_verified": 250,
+  "files": [
+    {
+      "file": "NoContent.exe",
+      "sha256": "06544be818194f29be5c834dc830fb03217d77c3f510505ed6f062fd04b303fb",
+      "bytes": 7799808
+    },
+    {
+      "file": "renderers/vulkan/NoContent.exe",
+      "sha256": "d8cf743edfbea9198b5dc93cdfbe74893fcd2bea24ffdde82e215718fd9f39fb",
+      "bytes": 7817216
+    },
+    {
+      "file": "mods/color_api_demo/manifest.json",
+      "sha256": "2aee998295ac75797ea4e9e42c254c15fc010a385c32f33174dfbddbe4ebbb3e",
+      "bytes": 806
+    },
+    {
+      "file": "mods/color_api_demo/README.md",
+      "sha256": "fc8d789e1aae6e211e810e0687ad830be4f77193bb22ce21ca81360a6173535e",
+      "bytes": 1945
+    },
+    {
+      "file": "mods/color_api_demo/client/main.lua",
+      "sha256": "82a0c0f3452c40aa933d2442f215a8a88a2d01baa16662ff63adffe7f14fd92c",
+      "bytes": 4497
+    },
+    {
+      "file": "mods/color_api_demo/server/prefabs.json",
+      "sha256": "4674e65e52b7fc7a642fb8d6cf9e3fe3b15ddf6d2f5bc10667dc7b2a3dd7c774",
+      "bytes": 2048
+    },
+    {
+      "file": "mods/color_api_demo/server/worlds.json",
+      "sha256": "3ad51e1763650017876491c2f128c9f291db3be0db6bbe1b124842e2be1e5547",
+      "bytes": 193
+    },
+    {
+      "file": "mods/color_api_demo/ui/hud.json",
+      "sha256": "fe671f653b868dceeac817e2ac1292ece2fbab1b7487e0d418921e033a063761",
+      "bytes": 1263
+    },
+    {
+      "file": "assets/shaders/color/transfer.glsl",
+      "sha256": "6e29a1541b4caa6c80b390753724971b0a411afe6bb8be09a434a54a4b3ef2af",
+      "bytes": 391
+    },
+    {
+      "file": "docs/evidence/color-api/CHANGES.md",
+      "sha256": "32e3208b2524a1119c61461dfdd09a73477cc945546efac737de3ca70cd17fc4",
+      "bytes": 5559
+    },
+    {
+      "file": "docs/evidence/color-api/gallery-gl.png",
+      "sha256": "66715e10493c94edd80f529122722b3eba9ea635615a78df022ab2292f3f23fd",
+      "bytes": 288355
+    },
+    {
+      "file": "docs/evidence/color-api/shader-receipt.json",
+      "sha256": "777cb4963722058677f4c8039b5ec21dd7e720766be701374cb4bcd36fd2bfa1",
+      "bytes": 36060
+    },
+    {
+      "file": "docs/evidence/color-api/VALIDATION.md",
+      "sha256": "4ebbd9570e6e1412c41182bc9b1826de1a72369abba5d27c89902ac65ce5f415",
+      "bytes": 4734
+    },
+    {
+      "file": "docs/evidence/color-api/logs/color-build-gl-verified.log",
+      "sha256": "dd7b65abbb6676caac3c22dbaf92e98106494df0ac1710622801d95ac2aeb30a",
+      "bytes": 4064
+    },
+    {
+      "file": "docs/evidence/color-api/logs/color-build-vk-verified.log",
+      "sha256": "ac04d9fc3c2a16c064261bf1289c555506a5d399c596bef5b32835d0e88438e7",
+      "bytes": 4064
+    },
+    {
+      "file": "docs/evidence/color-api/logs/color-ctest-gl-final.log",
+      "sha256": "4eb61c5ac306b4fa6e38e44f1a78d7999434e2532f46e0b4a485801d03391d31",
+      "bytes": 4218
+    },
+    {
+      "file": "docs/evidence/color-api/logs/color-ctest-vk-final.log",
+      "sha256": "94dad3f945bfca7c8395792f76dd4b484be25d84992d2cf0344f55d6e534be6d",
+      "bytes": 4218
+    },
+    {
+      "file": "docs/evidence/color-api/logs/color-gpu-final.log",
+      "sha256": "dfe6a3153fa2e0a13abfb9a74c587938f7e47ac55698ae8dbd1aa0ba0f1ffc57",
+      "bytes": 193
+    },
+    {
+      "file": "docs/evidence/color-api/logs/color-hdr-final.log",
+      "sha256": "68bbd537218dab35e12c2e19db152fa109a913348de31548fdacf66cabce711f",
+      "bytes": 200
+    },
+    {
+      "file": "docs/evidence/color-api/logs/color-native-gl-final.log",
+      "sha256": "55203d9e1b131d4c66327862b7e7d4c098acab7c2b01b394e35053f2143177b4",
+      "bytes": 134
+    },
+    {
+      "file": "docs/evidence/color-api/logs/color-native-gl-restore.log",
+      "sha256": "55203d9e1b131d4c66327862b7e7d4c098acab7c2b01b394e35053f2143177b4",
+      "bytes": 134
+    },
+    {
+      "file": "docs/evidence/color-api/logs/color-native-vk-restore.log",
+      "sha256": "6dc5e028822df53c3dbc745b875829d83dfa28452f5f8b5de68e78d6ed61a459",
+      "bytes": 134
+    },
+    {
+      "file": "docs/evidence/color-api/logs/color-native-vk.log",
+      "sha256": "6dc5e028822df53c3dbc745b875829d83dfa28452f5f8b5de68e78d6ed61a459",
+      "bytes": 134
+    },
+    {
+      "file": "docs/evidence/color-api/logs/color-shaders-final.log",
+      "sha256": "3b7aa2629788cc4068784b1c231c12f73e22860dafbc8e16c11d8eda2307a46a",
+      "bytes": 88
+    },
+    {
+      "file": "mods/lighting_tools/client/main.lua",
+      "sha256": "34f4fb8d55d06899c7058b2221d71ff2de98a52c847939d69828fccfe7cd3f40",
+      "bytes": 11908
+    },
+    {
+      "file": "docs/COLOR_API.md",
+      "sha256": "427fbb0d29cef9d1df477b42ee3f9da4ef4a204cf16abb9afeb9ddc7f75cee5d",
+      "bytes": 16082
+    },
+    {
+      "file": "tools/build_color_pipeline.py",
+      "sha256": "de272d64facafd58c86997fd1b42e3de0fa02111c3193800656e761288c3ec09",
+      "bytes": 4340
+    },
+    {
+      "file": "tools/test_color_gpu.py",
+      "sha256": "4d1509bef129b3ab90c61d110eb29f155ee3852058b1d48ae981dbd518fd1f7b",
+      "bytes": 2394
+    },
+    {
+      "file": "tools/test_color_native.py",
+      "sha256": "c63ea565da38de909a712c4f5819adcd906f14ed42c402d9c9f0457becc67792",
+      "bytes": 5454
+    },
+    {
+      "file": "tools/Start-ColorStudio.ps1",
+      "sha256": "646cb3cc37393cbea3fa426b9b4a1c0b46a05031fe0aa5947364196e219d19d3",
+      "bytes": 1165
+    },
+    {
+      "file": "tools/color-studio-session.json",
+      "sha256": "85bc719130f07a74ca591dd8576a35ce9f439faa46e71a191437683dcd7ed22c",
+      "bytes": 561
+    },
+    {
+      "file": "Запустить Color Studio.cmd",
+      "sha256": "aa6ac425969047b9f12274b1566e81a512f83a12b593fa977a14351a85f929ec",
+      "bytes": 101
+    },
+    {
+      "file": "assets/shaders/mesh_PucNorAms_glsl410.sdat",
+      "sha256": "3f77cd6db77f126a90cd84b3b7040385613786427c84cf907a9f3ed79f93327a",
+      "bytes": 22940
+    },
+    {
+      "file": "assets/shaders/mesh_PucNorAms_spirv10.sdat",
+      "sha256": "f889d3d3dda5224c4981378d6ddb6c92f61375beb2dc8a4726faf6557dacf13e",
+      "bytes": 67229
+    },
+    {
+      "file": "assets/shaders/mesh_PucNorFog_glsl410.sdat",
+      "sha256": "23fabc4ec192eb71b5f336d51c8c3c90245d90295656ad9d72c17c578da2a018",
+      "bytes": 23879
+    },
+    {
+      "file": "assets/shaders/mesh_PucNorFog_spirv10.sdat",
+      "sha256": "758208ad1feb1a540d0d5ef5249b95fb0db51b981f4186ac741929da2709d816",
+      "bytes": 80199
+    },
+    {
+      "file": "assets/shaders/mesh_PucNorFogAms_glsl410.sdat",
+      "sha256": "f4d34d899a93199075ea553950f54dd7982c6c08fa01a2bfc171b626326ab031",
+      "bytes": 24017
+    },
+    {
+      "file": "assets/shaders/mesh_PucNorFogAms_spirv10.sdat",
+      "sha256": "411f6889b729aebf525ed6c7d5587537f7e0f638ffba9fbe62c3eb904c3d39d0",
+      "bytes": 69566
+    },
+    {
+      "file": "assets/shaders/mesh_PucNorFogAop_glsl410.sdat",
+      "sha256": "e42c9d9ae414fdf3d1aac1cb2cd7d8faa8e28a92114e2a56007f847a9276b79e",
+      "bytes": 23908
+    },
+    {
+      "file": "assets/shaders/mesh_PucNorFogAop_spirv10.sdat",
+      "sha256": "de1d20e1e06e38a0ee26ba32f62df1d033255e21167e7dbe3fed24fecf1e3227",
+      "bytes": 80237
+    },
+    {
+      "file": "assets/shaders/mesh_PucNorFogIst_glsl410.sdat",
+      "sha256": "b355dcd34e66151a06e0d80504b66a347a8ba2e1fe35819bb0f339c3b7a87b4d",
+      "bytes": 24587
+    },
+    {
+      "file": "assets/shaders/mesh_PucNorFogIst_spirv10.sdat",
+      "sha256": "0cc20474432eec172b56b343366ecfce9442546b36eb4fa5476ee7681a16f23b",
+      "bytes": 81519
+    },
+    {
+      "file": "assets/shaders/mesh_PucNorVc4_glsl410.sdat",
+      "sha256": "fb1d5db47150bd975dbd3225d8bc53bb45d9419353910fb6fd0aebc23f5eeba4",
+      "bytes": 23038
+    },
+    {
+      "file": "assets/shaders/mesh_PucNorVc4_spirv10.sdat",
+      "sha256": "c02389199dff95dae731c14d4d655f72750c3225c5944f78656e72b15b0e7ae2",
+      "bytes": 78030
+    },
+    {
+      "file": "assets/shaders/mesh_PucNorVc4Ams_glsl410.sdat",
+      "sha256": "90dbaaac09689e4fbd76b5e6017e11201cca3397c61058210b343f8fdc573936",
+      "bytes": 23175
+    },
+    {
+      "file": "assets/shaders/mesh_PucNorVc4Ams_spirv10.sdat",
+      "sha256": "45d9ac3cf33066531edddbb229d907934b4b7c8ca7a89215c47b0adca1ec217a",
+      "bytes": 67533
+    },
+    {
+      "file": "assets/shaders/mesh_PucNorVc4Fog_glsl410.sdat",
+      "sha256": "d5382539dfa88afae191167d5fd19aab7c2cc41a3ef63c6b1f46b1b9296ac966",
+      "bytes": 24114
+    },
+    {
+      "file": "assets/shaders/mesh_PucNorVc4Fog_spirv10.sdat",
+      "sha256": "5543ad8b00491fe5673e191a6847b4fd5556dfeed67f311a1e2a5ee492c057be",
+      "bytes": 74751
+    },
+    {
+      "file": "assets/shaders/mesh_PucNorVc4FogAms_glsl410.sdat",
+      "sha256": "79758dac7c63e56c67a10aba4177fc1e1053f1147aeab1dbc4dcd387e60533df",
+      "bytes": 24252
+    },
+    {
+      "file": "assets/shaders/mesh_PucNorVc4FogAms_spirv10.sdat",
+      "sha256": "233f137b9bc284d7406b35f0810ff8488d4247ff36cf713bf799b087d8386a4f",
+      "bytes": 69870
+    },
+    {
+      "file": "assets/shaders/mesh_PucNorVc4FogIst_glsl410.sdat",
+      "sha256": "4735ef6aac57834862d0755ddd60a0c1e4a15d84c903e50b8bee076a7ced100d",
+      "bytes": 24676
+    },
+    {
+      "file": "assets/shaders/mesh_PucNorVc4FogIst_spirv10.sdat",
+      "sha256": "cadfad80627e3a94d8e3aac70128f7c95377f1fcdd9c215e5feb9b28a54dc1e1",
+      "bytes": 75896
+    },
+    {
+      "file": "assets/shaders/mesh_PucNorVc4Ist_glsl410.sdat",
+      "sha256": "10c9396562e6c236bb51f0441713a37fd1d45ea9eebc531f17a2e82abfe2b4c9",
+      "bytes": 23599
+    },
+    {
+      "file": "assets/shaders/mesh_PucNorVc4Ist_spirv10.sdat",
+      "sha256": "2410d3215a06692ce74c12edff2fb8c0e59ad5ade164827cc9162cec8786d94a",
+      "bytes": 68415
+    },
+    {
+      "file": "assets/shaders/mesh_PucShwNorAms_glsl410.sdat",
+      "sha256": "004250bd0337b47c9a58b00c1d3b875a1563c9b2a22defef4249c18ad489263d",
+      "bytes": 33808
+    },
+    {
+      "file": "assets/shaders/mesh_PucShwNorAms_spirv10.sdat",
+      "sha256": "024350a49f50a5690cd34eb0a4aaecea04f14d43ef63b8a987ea3ee4cc3381ae",
+      "bytes": 108222
+    },
+    {
+      "file": "assets/shaders/mesh_PucShwNorFogAms_glsl410.sdat",
+      "sha256": "38cefb1100c4b97e6f4b8c3361fe2b15a51470e511bd8f977a6e3cb3698c039a",
+      "bytes": 34885
+    },
+    {
+      "file": "assets/shaders/mesh_PucShwNorFogAms_spirv10.sdat",
+      "sha256": "3bcebf5da9bc190749819406eaa14745bc7d7660ad0182da562734a64a887285",
+      "bytes": 110623
+    },
+    {
+      "file": "assets/shaders/mesh_PucShwNorVc4_glsl410.sdat",
+      "sha256": "5d2f8a3a757b1339239fb9f485e518ded20619cbc81c0454f680cd0e4a80138c",
+      "bytes": 34069
+    },
+    {
+      "file": "assets/shaders/mesh_PucShwNorVc4_spirv10.sdat",
+      "sha256": "94ad994f1282ed474381211ee9bf3b6bdaed52bea2f64ea276e561e33432317c",
+      "bytes": 133851
+    },
+    {
+      "file": "assets/shaders/mesh_PucShwNorVc4Ams_glsl410.sdat",
+      "sha256": "27d6770c27835dbc87733ef7e662855602a9686ce478dce275fb9e3536f69738",
+      "bytes": 34043
+    },
+    {
+      "file": "assets/shaders/mesh_PucShwNorVc4Ams_spirv10.sdat",
+      "sha256": "038d15db9e6e0d50680e065e1af1c4f02cef0535de43c854d081c9aa81a58305",
+      "bytes": 108526
+    },
+    {
+      "file": "assets/shaders/mesh_PucShwNorVc4Fog_glsl410.sdat",
+      "sha256": "5ba9692b1a2357ddd42a207c7646c347e01370553a9157ad8155aa89eedb38b0",
+      "bytes": 35146
+    },
+    {
+      "file": "assets/shaders/mesh_PucShwNorVc4Fog_spirv10.sdat",
+      "sha256": "fc403fbad8587a84da9fb4923442b986a78b6a33a2f36beb4519d36c4ca7ca71",
+      "bytes": 124652
+    },
+    {
+      "file": "assets/shaders/mesh_PucShwNorVc4FogAms_glsl410.sdat",
+      "sha256": "0161670d0e45e39643dd2eaa3dac9ba4303ce467ff7138a9884181dc20519656",
+      "bytes": 35120
+    },
+    {
+      "file": "assets/shaders/mesh_PucShwNorVc4FogAms_spirv10.sdat",
+      "sha256": "c44d4498ee9c14f8647cf911c44dbe1def36f57ea9ad744fc27a8f26976906a1",
+      "bytes": 110927
+    },
+    {
+      "file": "assets/shaders/mesh_UltAop_glsl410.sdat",
+      "sha256": "8c24e98eefd46b8b3d15bafe534439c9e1d930f1442b8335be4f1cbcf8453153",
+      "bytes": 2528
+    },
+    {
+      "file": "assets/shaders/mesh_UltAop_spirv10.sdat",
+      "sha256": "00d56f3b270fee1c3d8c030111733d0354105f68732e818b7c6db01e80d70995",
+      "bytes": 6252
+    },
+    {
+      "file": "assets/shaders/mesh_UltFogAop_glsl410.sdat",
+      "sha256": "e42627b35f57c20a99bf75ac85060865f93437ca4e0c0af1019c8d3ea15505c2",
+      "bytes": 3693
+    },
+    {
+      "file": "assets/shaders/mesh_UltFogAop_spirv10.sdat",
+      "sha256": "f138e7f0ae6108e9c2ef9d89873f8c5d141475eb9538487c50dc4690caeccf74",
+      "bytes": 8965
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1_glsl410.sdat",
+      "sha256": "5c90fc0b8b5d018bd241482a7804811adafab3611d0b33508d92efd315fc677c",
+      "bytes": 3297
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1_spirv10.sdat",
+      "sha256": "1c24f94fbb4f21fd314b10f18bf788c889277a104922b4fdb7f80e6f7885974b",
+      "bytes": 8610
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1Aop_glsl410.sdat",
+      "sha256": "47439cd21d4621f6b622d5fc4a3f8f9164ed14566950d7090ab9a4758edf5da2",
+      "bytes": 3326
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1Aop_spirv10.sdat",
+      "sha256": "a9504d91a14badb52548be032c8579ea3777bb48de85df1b0e11d814f21d05b8",
+      "bytes": 8648
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1Fog_glsl410.sdat",
+      "sha256": "f1cbd7c4e39ae44b61bf5ed009da7033396a9992338d4e6f087317d8165c7c57",
+      "bytes": 4462
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1Fog_spirv10.sdat",
+      "sha256": "86decf38adadaac01a10f49ef6b703f8f80e1df511a4befb93f6883dcaf3e75c",
+      "bytes": 11323
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1FogAop_glsl410.sdat",
+      "sha256": "de4df22a585abd3b3c471211289c983171d681944ca07dfad0438a346bcb567f",
+      "bytes": 4491
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1FogAop_spirv10.sdat",
+      "sha256": "c5040f97d3e7f9be12dd84514327d80f3bcd827e19203e98bdb1bb17a8f05997",
+      "bytes": 11361
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1FogIst_glsl410.sdat",
+      "sha256": "511bb60ee776c74789e3e19bfcbddc7afe9ae9885fe757dfea52a975d824e30c",
+      "bytes": 5312
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1FogIst_spirv10.sdat",
+      "sha256": "78f9f78844d84c2c7a131e5849f3736e240b50db316a64cc09df4b12970794ac",
+      "bytes": 12898
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1FogIstAop_glsl410.sdat",
+      "sha256": "10132cde8dabfa2c2f7e7142ae55d16641a176720ec75a4c52c6290321573891",
+      "bytes": 5341
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1FogIstAop_spirv10.sdat",
+      "sha256": "1c53e107129120502782f9eff91134423e599b21689e9664a36cdd8e8887dd52",
+      "bytes": 12936
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1FogSki_glsl410.sdat",
+      "sha256": "5234adf14a94986cb3ca81fbfe7ef12183e53cf2dc9bd16d793ecd0ed46af76b",
+      "bytes": 6501
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1FogSki_spirv10.sdat",
+      "sha256": "e006a7fe3f6595e691f3384497a3fc69c1d6e122ca7d30b669df448db3d3a79b",
+      "bytes": 15094
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1FogSkiAop_glsl410.sdat",
+      "sha256": "b0920650e811637509c251895a554a5137bf3726b03f23ff4930972516bed60a",
+      "bytes": 6530
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1FogSkiAop_spirv10.sdat",
+      "sha256": "3b7c44ff0220bd9db8708de56503866ba8643c2110d738bf88db8b2a4aa2e4b2",
+      "bytes": 15132
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1Ist_glsl410.sdat",
+      "sha256": "7bcb834d18305159ee11dc162f0286599ea21016bd43c344aa9e652f041b9a32",
+      "bytes": 4147
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1Ist_spirv10.sdat",
+      "sha256": "91f66ee6729b9d16885ed37c4cdd664c22634cc18836ac4086bca1d8c0287299",
+      "bytes": 10201
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1IstAop_glsl410.sdat",
+      "sha256": "5e73d742a8663644b3b2140bce9a29b2da1254344a309c30facbcc2c6be3e1b6",
+      "bytes": 4176
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1IstAop_spirv10.sdat",
+      "sha256": "92cf91ccc9268661db5f32bc461f8e4cb21e47bd6fecda4d97127cf479562615",
+      "bytes": 10239
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1Ski_glsl410.sdat",
+      "sha256": "103bff8f9a4192ff73aa666c05359714bfbb41b915f4ff05ce8235406c28caeb",
+      "bytes": 5336
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1Ski_spirv10.sdat",
+      "sha256": "1471e987b6391467407e4e5eb68c4f68a11e89d2e851baf65a28ee356bfe5386",
+      "bytes": 12381
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1SkiAop_glsl410.sdat",
+      "sha256": "6d51bb739197440bc87901657080bab943c68b12e6e4e1d6d1026fdb6f87de8d",
+      "bytes": 5365
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1SkiAop_spirv10.sdat",
+      "sha256": "dd3f03b1fa7385fab88dd6167b45461dab8c1937b87e9ffb460d8d72339ead02",
+      "bytes": 12419
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1Vc4_glsl410.sdat",
+      "sha256": "af0b0eabb53a0ce62d8217d648db9d4242d0b9b5ef39c9656b09b955dcce139c",
+      "bytes": 3530
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1Vc4_spirv10.sdat",
+      "sha256": "78b0776bab8f4ebbed3a56afaaa0b3064c6cf9cecfe1911714a49cb9dc3d44b3",
+      "bytes": 8928
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1Vc4Fog_glsl410.sdat",
+      "sha256": "2aedbb585becd2cf3344d21a9402d22e34e194b159a5d5ac32fc846f9571c569",
+      "bytes": 4695
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1Vc4Fog_spirv10.sdat",
+      "sha256": "366bc4dd3273a3f0076e3ba45a20f3cd2c23a31895d2f23dffd58fa552ebe5a0",
+      "bytes": 11625
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1Vc4FogIst_glsl410.sdat",
+      "sha256": "1989b858edbfb182a56f7c5526a93b738138b0edf3e7878fe4d57f8ad5f610e1",
+      "bytes": 5401
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1Vc4FogIst_spirv10.sdat",
+      "sha256": "e10a459b503e061ca07ae05c6d282147291a087701b1a90109b2c2fdbac90dc3",
+      "bytes": 13027
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1Vc4FogIstAop_glsl410.sdat",
+      "sha256": "c14340d8ddbdaa24317a9822a63f73714a52e23322224b1a30840b2fe73897bd",
+      "bytes": 5430
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1Vc4FogIstAop_spirv10.sdat",
+      "sha256": "195f49f4fa4a15358f45436737369962f918801eb4825658421f0db2f160f41f",
+      "bytes": 13065
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1Vc4FogSki_glsl410.sdat",
+      "sha256": "30ce9c81a1e77fc2cff9095df0ee3290e409bafe76fa55fb3a506b4d3d986ff7",
+      "bytes": 6734
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1Vc4FogSki_spirv10.sdat",
+      "sha256": "e8660f22c49e53759a13b775f3507879ae33846474ed1c379075c7f6c2de221b",
+      "bytes": 15380
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1Vc4Ist_glsl410.sdat",
+      "sha256": "844aeaf1093e508f456e5c7cde86e540d8d3945bec6f2121ff8006c8c835208a",
+      "bytes": 4236
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1Vc4Ist_spirv10.sdat",
+      "sha256": "f686fd94aea5b0b79eb97a1a89d040bb0b4174db61ee74b80aede763f521bc6d",
+      "bytes": 10330
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1Vc4IstAop_glsl410.sdat",
+      "sha256": "51a621243ddf2e9ecb5fa50d6b0681a6a743008a2a9b0749018d3813bc16bff7",
+      "bytes": 4265
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1Vc4IstAop_spirv10.sdat",
+      "sha256": "28683bdafc11a07c57512a435026dbcf4b8b70cce4773ff95387a1925442ab20",
+      "bytes": 10368
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1Vc4Ski_glsl410.sdat",
+      "sha256": "25781d81643b93dc9a58ea91ce5224fc3dacf4f59d8e95167a41f5cacdc734f0",
+      "bytes": 5569
+    },
+    {
+      "file": "assets/shaders/mesh_UltUv1Vc4Ski_spirv10.sdat",
+      "sha256": "858511432232877e94faefaf70885a36c062eaaf8df25844e253aae3352ede67",
+      "bytes": 12683
+    },
+    {
+      "file": "assets/shaders/mesh_UltVc4_glsl410.sdat",
+      "sha256": "45c6f92bc96345ae416046f27c4f4ce28b297eb820d4a044a5c1cbd80bbb87e8",
+      "bytes": 2732
+    },
+    {
+      "file": "assets/shaders/mesh_UltVc4_spirv10.sdat",
+      "sha256": "d73ab7faf5315caee36814f66edc47bc4a46bbfbd8138a397c7f62c07aac026d",
+      "bytes": 6532
+    },
+    {
+      "file": "assets/shaders/mesh_UltVc4Aop_glsl410.sdat",
+      "sha256": "d56bb08397425243d7626150eef35bdbb42f4ed0ca209f4b380fa478f8eae57b",
+      "bytes": 2761
+    },
+    {
+      "file": "assets/shaders/mesh_UltVc4Aop_spirv10.sdat",
+      "sha256": "ac9940c17b37ecd2e2219fab285ce02f5ac27011e2b760df08b63365eaf7a9e7",
+      "bytes": 6570
+    },
+    {
+      "file": "assets/shaders/mesh_UltVc4Fog_glsl410.sdat",
+      "sha256": "55237c3790588f83ccffb0a91670311ef5f9611cb5cd7d840139dae64064f870",
+      "bytes": 3897
+    },
+    {
+      "file": "assets/shaders/mesh_UltVc4Fog_spirv10.sdat",
+      "sha256": "309e85519219178d8122f4a1a0bc7a789dd274f3fdd797be67dfa099f1100045",
+      "bytes": 9229
+    },
+    {
+      "file": "assets/shaders/mesh_UltVc4FogAop_glsl410.sdat",
+      "sha256": "915980c02c61b4244ea83a8cb89c9b28dc4e2b717c89a9e159e0cdd1462f02d4",
+      "bytes": 3926
+    },
+    {
+      "file": "assets/shaders/mesh_UltVc4FogAop_spirv10.sdat",
+      "sha256": "8d62834310e37d8bfda15db6f9dee91eab4f768cbbeaf2c9c773578ddf318d1b",
+      "bytes": 9267
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorAms_glsl410.sdat",
+      "sha256": "e6003d65c152291531be3d3f230969b7dc942d04d4c35be4a9fc1f2b71fbc661",
+      "bytes": 25578
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorAms_spirv10.sdat",
+      "sha256": "aaa000c1672b41c2099fa0fbbdb6468c0bf8263e7a433e474b24022823e4c55e",
+      "bytes": 73433
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorFogAms_glsl410.sdat",
+      "sha256": "c16dd8fecaf2b213e8f78353f04b310b00f25f085bd7e0000925bffaec757578",
+      "bytes": 26657
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorFogAms_spirv10.sdat",
+      "sha256": "9b878e3b1092a8b3810e13d90ffa5bd6f46008e642bbc74a4061f7199481fad1",
+      "bytes": 75770
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmp_glsl410.sdat",
+      "sha256": "49a3a57f06df03ce2553f52e2e53cefcd1845f2da8d4d3d0af97eec08249ac61",
+      "bytes": 25787
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmp_spirv10.sdat",
+      "sha256": "1456206fb1d08f278d141114cde1c3100ec8c3963d6a475288c2580ed7170aa5",
+      "bytes": 74066
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpAms_glsl410.sdat",
+      "sha256": "25c1078c90ec12ef39679bf4ccbd2f89a9c843ec647f7d3bf4be91df20f103d0",
+      "bytes": 25925
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpAms_spirv10.sdat",
+      "sha256": "b636d5cfc8d1eebee81139b4adee9446756bc184e6761683581dc1fe43606414",
+      "bytes": 74329
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpAop_glsl410.sdat",
+      "sha256": "992e724243094c50d8ac36a116d06c363b4188aa808b41a6cf9f083370fb021a",
+      "bytes": 25816
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpAop_spirv10.sdat",
+      "sha256": "2d21d4d55fb26f67c4652c177a04b2a61c2ab126b251c97463cd3923d33e8672",
+      "bytes": 74104
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpFog_glsl410.sdat",
+      "sha256": "f58c6fc824f2b361cb539609532a42229ee7b218f08f752f2e0900b18537a5e3",
+      "bytes": 26866
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpFog_spirv10.sdat",
+      "sha256": "2e99d9e469eb2f728852f29ae63c9d2e3b0f341ff49624f8940bda85910a4627",
+      "bytes": 76403
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpFogAms_glsl410.sdat",
+      "sha256": "9821ff18710bbf73b36bcc6a9f5fcb3bfa97e6ffd93447600523be6997b5f043",
+      "bytes": 27004
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpFogAms_spirv10.sdat",
+      "sha256": "a2ea0170535787e83ea81c1cd5ce0bad810b12bcfec37154417d12b98075281d",
+      "bytes": 76666
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpFogAop_glsl410.sdat",
+      "sha256": "34b4ec3b3482e3711300f29bb252632d3bffa8d10a8cf26591d28d6de24f03e2",
+      "bytes": 26895
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpFogAop_spirv10.sdat",
+      "sha256": "d5cd80ed3018220d55079f5bd228296a30bb150b2c258a43da371d843922740e",
+      "bytes": 76441
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpTan_glsl410.sdat",
+      "sha256": "5f5a5bcb0e6041d634a8f3d40f34715bb88f789f86149a0c47654b9b831879bc",
+      "bytes": 26351
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpTan_spirv10.sdat",
+      "sha256": "a8084423ea34ca2d5d7885ce54a10bcadc4e101d3d53e7d580e3c65b29218871",
+      "bytes": 75022
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpTanAms_glsl410.sdat",
+      "sha256": "b2805a545995d82322ce018c8a43542910fa9cd697c42ad0120818fbb1df9ba3",
+      "bytes": 26489
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpTanAms_spirv10.sdat",
+      "sha256": "9ea5615151cfdb76f6eb50754b86ab4e42e0a911092b7822886d223eb3d31f39",
+      "bytes": 75285
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpTanAop_glsl410.sdat",
+      "sha256": "17550a32f55b0370834cfea3b6bc518a1596b4eca4c25f48c536e36b682312e5",
+      "bytes": 26380
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpTanAop_spirv10.sdat",
+      "sha256": "fb1d628da8fa02b1cb790755a108bc82b4d927a862817961582888242f145a8f",
+      "bytes": 75060
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpTanFog_glsl410.sdat",
+      "sha256": "e35c1a309d2d982a68f05eb90d0e89caa8ae1ce8818d0b358d7a3621544367b1",
+      "bytes": 27428
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpTanFog_spirv10.sdat",
+      "sha256": "5702d9876c50db38cf6ad3e0c07aa6819e20c6bb74e29f236950afcee2d8af97",
+      "bytes": 77359
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpTanFogAms_glsl410.sdat",
+      "sha256": "62c16b395d36264c47393ef11196b2674a754862e121f8b544f0f4c1a619a510",
+      "bytes": 27568
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpTanFogAms_spirv10.sdat",
+      "sha256": "d9f2cf61f9c9aa16e125691b26191be91ed45bdf484edefeec4be625ea2c4bf7",
+      "bytes": 77622
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpTanFogAop_glsl410.sdat",
+      "sha256": "6e5dd50682bfa7669eaf76f8b0c019e29ac0fd6be588801c3779a6fe0de90da4",
+      "bytes": 27457
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpTanFogAop_spirv10.sdat",
+      "sha256": "66a5f4d785ec2d9bf31143711813070342fcb377253e2b19f81b048bbf0780d4",
+      "bytes": 77397
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpTanVc4_glsl410.sdat",
+      "sha256": "70ab8d4b303c0324c9f3a8957394e2a57954161210e75aa8f3d5940a1b9590a7",
+      "bytes": 26586
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpTanVc4_spirv10.sdat",
+      "sha256": "12df1838295ec1b47f93e412324667e959aeec13427ebe90636ec5dadae0a433",
+      "bytes": 75310
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpTanVc4Ams_glsl410.sdat",
+      "sha256": "27b6cbda4d238774b20854b3fa88934e197505dc1ca8211761adc0264f3f6f36",
+      "bytes": 26724
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpTanVc4Ams_spirv10.sdat",
+      "sha256": "2dbbe2360ad25c6babea2d023ea790116522c01450628f8828fdd63b21207573",
+      "bytes": 75573
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpTanVc4Aop_glsl410.sdat",
+      "sha256": "1e0afeb6304ee802990c0bf9d17283c54e1010571f08e956e7573a3c0bf91998",
+      "bytes": 26615
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpTanVc4Aop_spirv10.sdat",
+      "sha256": "d958a3930f0b1aa6da87945ae269797d5f765841ade901678530076616d100b7",
+      "bytes": 75348
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpTanVc4Fog_glsl410.sdat",
+      "sha256": "2e303bc4ce36e45e770717365d570ef1203ae19d4e2339217bd1dcf18e7f8ecf",
+      "bytes": 27663
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpTanVc4Fog_spirv10.sdat",
+      "sha256": "62157094ebb66e886af2bfcb24f1b87f73c7a4f017a4144c1c0c0f5c3a5c1cbe",
+      "bytes": 77647
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpTanVc4FogAms_glsl410.sdat",
+      "sha256": "890874938867b59542697ba19e3f279d9e114b6c420acf1c62b1a2be986b3e32",
+      "bytes": 27803
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpTanVc4FogAms_spirv10.sdat",
+      "sha256": "196e8d75ab32c077068240dc213f1704b1f8f5e5aa08cc0bcd45ef42030fd8ac",
+      "bytes": 77910
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpTanVc4FogAop_glsl410.sdat",
+      "sha256": "3f9ac070c9398ea42306360b8c8bed0b994ebc6c6ff63b322568e06dbae5a736",
+      "bytes": 27692
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpTanVc4FogAop_spirv10.sdat",
+      "sha256": "0e411b5173120b8eaa0e789de22c13e33ce92324cf254a78e7e45f24cfa64858",
+      "bytes": 77685
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpVc4_glsl410.sdat",
+      "sha256": "50a7e4bfefec1dc56aa5ec301243709e1b66b95b43efb4f0aa87cbd5ff39ec0c",
+      "bytes": 26022
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpVc4_spirv10.sdat",
+      "sha256": "815dcbcd8fa176e20ee0d7ae0966c4b91573b16cd29e8359214ebbbd1674c601",
+      "bytes": 74370
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpVc4Ams_glsl410.sdat",
+      "sha256": "3bf12f0c536c022801b76c16aaaa19e7dd97e6860db273f1a6442bf17faaa5ea",
+      "bytes": 26160
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpVc4Ams_spirv10.sdat",
+      "sha256": "a1f72d21c5ecb819f040d6ecea29b161958979807411026546ac5f14e3bff8b6",
+      "bytes": 74633
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpVc4Aop_glsl410.sdat",
+      "sha256": "608d39de6c8b9cdb78c94db777dc01b83953497e26ccfd9d5907055dee031d5f",
+      "bytes": 26051
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpVc4Aop_spirv10.sdat",
+      "sha256": "46654e8f8533c029133e5855bb4d2f93e4910c9c1ffd17a29f5e5db7096aa65b",
+      "bytes": 74408
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpVc4Fog_glsl410.sdat",
+      "sha256": "4e0b7019e99576b54264044cf8e5d0cb6bf008674ab8742bf2dda2f40a79b931",
+      "bytes": 27101
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpVc4Fog_spirv10.sdat",
+      "sha256": "47814e5ac2cf3a43ebfb083d9a1bd9270d636a5053beeb2c8f42206338c0bd3d",
+      "bytes": 76707
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpVc4FogAms_glsl410.sdat",
+      "sha256": "97301970de89d28ae6b4a4fbaf6340430acab23ddbe8ce736ee137a4a62e16c3",
+      "bytes": 27239
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpVc4FogAms_spirv10.sdat",
+      "sha256": "09ec17917708a713522e0eb8c52c3016369f92c8c2afddac89d82b5aabcb27d4",
+      "bytes": 76970
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpVc4FogAop_glsl410.sdat",
+      "sha256": "7360d80d59a9f2daede644b6f230b2d9331a8d023352643581f73a5c03a2a50c",
+      "bytes": 27130
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorNmpVc4FogAop_spirv10.sdat",
+      "sha256": "166c8d5d37d0274fd3b670ee40c688f84240984a411cc45a024f1ab0bc4e1748",
+      "bytes": 76745
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorVc4_glsl410.sdat",
+      "sha256": "c47b8709b80bf6d7c321cf3643ef350a45a94e2b81b476352a4591d725fe8682",
+      "bytes": 28034
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorVc4_spirv10.sdat",
+      "sha256": "f89000ba4ba37f7a4f6ab5a2c4855956af3e1a006b47cb44219334be2c0b0f0e",
+      "bytes": 102919
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorVc4Ams_glsl410.sdat",
+      "sha256": "90cf496a0f9c867673f64692c5e56e622567d1f9838a184a23873fbf9046648d",
+      "bytes": 25813
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorVc4Ams_spirv10.sdat",
+      "sha256": "aedde5800f1c715e1390d7ba4475bb9a126da750bcce29634c97e1cd1c375f73",
+      "bytes": 73737
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorVc4Fog_glsl410.sdat",
+      "sha256": "530e3e60391414aa69498e2e43fea6f626bce99c42440f32c5534578b4024992",
+      "bytes": 29113
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorVc4Fog_spirv10.sdat",
+      "sha256": "1b103de5b878917bd7f861e4b6b7d625840251e0e1e914d9db888355274ce3be",
+      "bytes": 98000
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorVc4FogAms_glsl410.sdat",
+      "sha256": "791b21099e0a316edcdbd4bc8c01f4202c992b6a8486f9b43f2d4f0053c45854",
+      "bytes": 26892
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorVc4FogAms_spirv10.sdat",
+      "sha256": "15bf3f56b9283908d4afa4ff3fa320d6f59a38b22032b3d5272b9958c22c6add",
+      "bytes": 76074
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorVc4FogMta_glsl410.sdat",
+      "sha256": "cf1d07bdb95775a6a8923ff650c3f8ed36a9c2c2dca89ffa29f5c3be165d3abd",
+      "bytes": 30101
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorVc4FogMta_spirv10.sdat",
+      "sha256": "c087307cb5eb0e28f4ea788bf89cd5e57958ed7f6cd0d11e96e2071dfa6f30e1",
+      "bytes": 99706
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorVc4Mta_glsl410.sdat",
+      "sha256": "f680f3b83efd6a62a7e6291f6784a43c37fc01eb55671332f1d8897450158b81",
+      "bytes": 29022
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucNorVc4Mta_spirv10.sdat",
+      "sha256": "b932733092b216c0bd508a61408650da4eba4656194dca94a64f37c27dc4be0e",
+      "bytes": 97229
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorAms_glsl410.sdat",
+      "sha256": "db9d0892eff09fdc08db6eebe0558923cbb317eaf7af56f2788d35e64270dcaf",
+      "bytes": 36453
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorAms_spirv10.sdat",
+      "sha256": "29882c36be5969c6d4a6ff06e611c12c32817e327f8c5b1311a69e653ca82d1a",
+      "bytes": 114610
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorFogAms_glsl410.sdat",
+      "sha256": "2fb5404a3f2c9b8e1a5e41da13da7b5b6bf3ee04d2659eedb6a62df4384ac2e3",
+      "bytes": 37530
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorFogAms_spirv10.sdat",
+      "sha256": "3714aab021199476fe76f8dcb0b37912b2fd00801fd89b27e8b94886513b1fa3",
+      "bytes": 117011
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmp_glsl410.sdat",
+      "sha256": "440fdd263ed1b7d71255343932d87ef1af484913cccc9a2ad44b9f35884f233c",
+      "bytes": 36662
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmp_spirv10.sdat",
+      "sha256": "9684bd398d246d0b082454e6533e7de7ee0dfc5a367a33b22971f65b0e925e8d",
+      "bytes": 115243
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpAms_glsl410.sdat",
+      "sha256": "2786df630bd82c158d2f81bdb05a85f13a8dd06accb8e0ec425cd1b4d1eea650",
+      "bytes": 36800
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpAms_spirv10.sdat",
+      "sha256": "2cc640cf44aff75c448a2d8bf8a255f868099ee5efe152c6835bb87e87dc13fd",
+      "bytes": 115506
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpAop_glsl410.sdat",
+      "sha256": "36d360baede4ee37d022dfb5a3ae7252260e281ee0c48ac33f48ae00345a9c90",
+      "bytes": 36691
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpAop_spirv10.sdat",
+      "sha256": "14ef77b1a5b66e2414c291c77d4e96d5921d1f9eef1d5da9d032c89ec1e7f33f",
+      "bytes": 115281
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpFog_glsl410.sdat",
+      "sha256": "f0d0c6210ef2925d6def79caa392a8e46cf4875795c5147da6ff86ae8613e9e5",
+      "bytes": 37739
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpFog_spirv10.sdat",
+      "sha256": "0e6ceaa2bdf294c1542849821258dc12cf89d5f2432c5a430f6170608493da19",
+      "bytes": 117644
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpFogAms_glsl410.sdat",
+      "sha256": "181b4a43eb3f6bb15cbd6c8ea0d11013e8448dc2dacd1d6c5c884bcf2e32a20d",
+      "bytes": 37877
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpFogAms_spirv10.sdat",
+      "sha256": "2aab32ffb17ab798dd7d09befbfadc2f553292e945b264b219efe65b2366c52d",
+      "bytes": 117907
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpFogAop_glsl410.sdat",
+      "sha256": "d59b048c73da1e0d90c041ec2e5f9abc85b59ba683f98689def1ba885f73fe18",
+      "bytes": 37768
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpFogAop_spirv10.sdat",
+      "sha256": "6b2b11091a7ef45b6dd1a04a055dad15fd426777bc3889bc6d0e2db3d0e0f684",
+      "bytes": 117682
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpTan_glsl410.sdat",
+      "sha256": "345e737a4162833e797de8c7959292a97712b33ed27fe28dd3c7ce0ba3474558",
+      "bytes": 37226
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpTan_spirv10.sdat",
+      "sha256": "aead68b33418297c4bade967283544871d86d3262e3727ee138e6b57b4994b88",
+      "bytes": 116199
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpTanAms_glsl410.sdat",
+      "sha256": "4da3efd2178af55ae264c3f847a7158bb8274efe3d816da2e5d05d4d51ec7cb9",
+      "bytes": 37364
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpTanAms_spirv10.sdat",
+      "sha256": "7be2c214ba712a459a8ab7eb407df655a867e67e730ae2361d13dfd976eea495",
+      "bytes": 116462
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpTanAop_glsl410.sdat",
+      "sha256": "b4c84ca873df1d18a307e6da7bfe17a5aac70b778cfca3775e5e65f68d104a70",
+      "bytes": 37255
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpTanAop_spirv10.sdat",
+      "sha256": "483bc84ff357c8f00bee173f7dd800b18b20e89b9db83fe0672dfa5df97c7ecc",
+      "bytes": 116237
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpTanFog_glsl410.sdat",
+      "sha256": "329bf3b9eca55d1a3f633a3102140c73d48a511c56ffcb2e96895e33a60f4ebb",
+      "bytes": 38303
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpTanFog_spirv10.sdat",
+      "sha256": "a113e391ff9cb70943d7cd01ab97c99fd25ae8316adeb2c79ed8dcce5a367e86",
+      "bytes": 118600
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpTanFogAms_glsl410.sdat",
+      "sha256": "7b01cd1bdb155035a1af377dd5777ddf4b8d17f5264666f370bca852ce47cecd",
+      "bytes": 38441
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpTanFogAms_spirv10.sdat",
+      "sha256": "8aeb2d0f6efb49b0dc11685c4221f16fdade62328f3237bcdc4a1c796b7b11e0",
+      "bytes": 118863
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpTanFogAop_glsl410.sdat",
+      "sha256": "50f292964681e7d356a728838cdd7f1e12342523ad12d111147ad17c8cffcd1e",
+      "bytes": 38332
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpTanFogAop_spirv10.sdat",
+      "sha256": "d1ed91108e6828d8d94a71b30a0ceb9b5b14ab90b291554982194f2bed07b38a",
+      "bytes": 118638
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpTanVc4_glsl410.sdat",
+      "sha256": "bc7e4eaf940c55f434c4609adf865cac333759ca4af931f1fb521904722147c9",
+      "bytes": 37461
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpTanVc4_spirv10.sdat",
+      "sha256": "5737ac113a34f696cebf84ccd37d51f759a340a8af237820aebb0a2746f23fa7",
+      "bytes": 116487
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpTanVc4Ams_glsl410.sdat",
+      "sha256": "fa262cb638f7705411a06d93352a2c5a44aa62215e6313616128c65cb8b6c5e6",
+      "bytes": 37599
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpTanVc4Ams_spirv10.sdat",
+      "sha256": "0fa9c8f3fd82d45df7ae8dda24126037f14ba40f739abe19fef504d4ede21fc5",
+      "bytes": 116750
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpTanVc4Aop_glsl410.sdat",
+      "sha256": "d46199586f7f46b5acd6fce67406f5f93b090cec893ee65ba2f1a4e2e870ea15",
+      "bytes": 37490
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpTanVc4Aop_spirv10.sdat",
+      "sha256": "9b4666c4d2ee27e5422d81e0e4c009ed009cf15f1d9d666cdfb03cc9ff1a4d80",
+      "bytes": 116525
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpTanVc4Fog_glsl410.sdat",
+      "sha256": "e6893ed34e772e00384ec8aed06f81d240c6cebd1faf0067a75d634674a4771d",
+      "bytes": 38538
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpTanVc4Fog_spirv10.sdat",
+      "sha256": "3da6640630992f757ebfc3d20dd172b5866e1da417d429c9e4c8e188b534ee9d",
+      "bytes": 118888
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpTanVc4FogAms_glsl410.sdat",
+      "sha256": "b8421bc473e824b9b0f4dcc53bf606796efd8774b340aa7cfcbde49d2b0328eb",
+      "bytes": 38676
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpTanVc4FogAms_spirv10.sdat",
+      "sha256": "dbac90f128861535523169c9646c4880772f06677f4d8f8de498756c0742ac5a",
+      "bytes": 119151
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpTanVc4FogAop_glsl410.sdat",
+      "sha256": "5fd39ff1eb86bfdae6315c799f8345d1e49a9c07ccd9c7d70c372548b15fa24a",
+      "bytes": 38567
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpTanVc4FogAop_spirv10.sdat",
+      "sha256": "27f7e41b5b746d3cc037965f77a67553f7882f5a6a399f98a94ebec6e4c15e93",
+      "bytes": 118926
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpVc4_glsl410.sdat",
+      "sha256": "fcfb7af017c47a6452cef00486115cede660c19613b654494e0c4df07db7a0d0",
+      "bytes": 36897
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpVc4_spirv10.sdat",
+      "sha256": "8fee89ee2f326c6b472df1ba83d268d75fa7c27e01ea1ab1e9023d5329d7738e",
+      "bytes": 115547
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpVc4Ams_glsl410.sdat",
+      "sha256": "aff3393c34e7beb32c78e649a0ac96e4738c329db3f87a72c3ad73e75bd83185",
+      "bytes": 37035
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpVc4Ams_spirv10.sdat",
+      "sha256": "24922dff529aabcea0bb0100dba7016cd19941437fc4f92364315cd862194b91",
+      "bytes": 115810
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpVc4Aop_glsl410.sdat",
+      "sha256": "a8b2f09d9459169bd7aaa4b3c258af2484837902fa805fe56e3d4ba71b49a1c3",
+      "bytes": 36926
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpVc4Aop_spirv10.sdat",
+      "sha256": "20f3566c75854b86926159163c733086c96907d15db1bc82333c9989eb2c8cda",
+      "bytes": 115585
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpVc4Fog_glsl410.sdat",
+      "sha256": "bebfe3c13fe9ffd08d706aa0c49e5b57d49dad6608502909801b6094f6aaefa3",
+      "bytes": 37974
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpVc4Fog_spirv10.sdat",
+      "sha256": "a0799aa33f96fbe0ed0937c2e0875cf3da075c313da24398b8ea942d4e6ee8af",
+      "bytes": 117948
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpVc4FogAms_glsl410.sdat",
+      "sha256": "a302fc98b93305bb75e0ca3bc7fe8b12f5e5e1be6ed1019667d268097bd2468c",
+      "bytes": 38112
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpVc4FogAms_spirv10.sdat",
+      "sha256": "60ea4c192d6d6da9558950b6cdd3cab7ab355cf9ca4db94e81f9d7da1e977a68",
+      "bytes": 118211
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpVc4FogAop_glsl410.sdat",
+      "sha256": "7968dbd7d4cdecb1de9787fe4bd5734d45f00a1f529143099126fe7b1a6ec1cd",
+      "bytes": 38003
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorNmpVc4FogAop_spirv10.sdat",
+      "sha256": "6a461ae7cb30c0c8dfe82ee323bb8a312ecb10e788e7c938d5b8f024c035a0a0",
+      "bytes": 117986
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorVc4_glsl410.sdat",
+      "sha256": "5331f0b94d4edd06a2bdf188b587fa83337e311cf2378d06646b5f124668997b",
+      "bytes": 36714
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorVc4_spirv10.sdat",
+      "sha256": "8a55c26c3a8a4b5977a3c705204bf7e08b52cf3429de4d55cdfe6b9029bdcfee",
+      "bytes": 140807
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorVc4Ams_glsl410.sdat",
+      "sha256": "42ff033297fa792bf6eaf7e7b6152add90cb942fbe70ef4e1eefbac9099c5ee7",
+      "bytes": 36688
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorVc4Ams_spirv10.sdat",
+      "sha256": "210f8dbb57a95b2460af9a777943beb54a80750c7f34f85ce1a6a226ffc0165c",
+      "bytes": 114914
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorVc4Aop_glsl410.sdat",
+      "sha256": "536530aec6885ca9f6d8e452e06a859556a83cda6e4035eee824b41b2afe53e0",
+      "bytes": 36579
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorVc4Aop_spirv10.sdat",
+      "sha256": "85cb9d1759c18e482091998fa5de233efa10b6be55310369e9e266761f2679ca",
+      "bytes": 121473
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorVc4Fog_glsl410.sdat",
+      "sha256": "c8b061caf53289c0caa9d161766c4c8b76c90b4469a77bb3914921f7652a4263",
+      "bytes": 37791
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorVc4Fog_spirv10.sdat",
+      "sha256": "43ceae3a9a61616bf58962a255c04dfb0af5dd921cd1e88e4dd8ffb9b496e2e5",
+      "bytes": 131420
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorVc4FogAms_glsl410.sdat",
+      "sha256": "3763f2a40ac263005cefb4826218f1a2e4f58a588803c624b6f2186b20e842bf",
+      "bytes": 37765
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorVc4FogAms_spirv10.sdat",
+      "sha256": "0802bc26c64f1daf7d5916c231e81b1954ee4f41663fc661a2d6fb2f2125040e",
+      "bytes": 117315
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorVc4FogAop_glsl410.sdat",
+      "sha256": "4eddb8a987bf69ae280c197eea02d00f4517975825109aaf0360dc0062f37074",
+      "bytes": 37656
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorVc4FogAop_spirv10.sdat",
+      "sha256": "bc4f6f9f66eee727c8411c8b66eada505b705ac3f83b720f1ebb26c25897e30f",
+      "bytes": 123946
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorVc4FogMtaAop_glsl410.sdat",
+      "sha256": "5f2bc3f10e2ce138332a318158194c4d5ca76246f03f4ab25334a1861474a3f6",
+      "bytes": 38644
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorVc4FogMtaAop_spirv10.sdat",
+      "sha256": "fdf62ba44423320a067736d89696bd7983158f5be1c53c8bcfc85aa889bf2832",
+      "bytes": 125620
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorVc4MtaAop_glsl410.sdat",
+      "sha256": "65569e57b501af4fb2b71a53188d1208e017657dbe4bb2d4dd2810d1f8700bfd",
+      "bytes": 37567
+    },
+    {
+      "file": "assets/shaders/mesh_Uv1PucShwNorVc4MtaAop_spirv10.sdat",
+      "sha256": "c0bf08fd28a15e6e45a5d9f1f8731151a3932e940937284d7d83527cba8ec2ae",
+      "bytes": 123147
+    }
+  ],
+  "notes": [
+    "34/34 CTest each backend",
+    "GL/VK native sessions and restore passed",
+    "GL framebuffer visually inspected",
+    "Vulkan image equality not claimed",
+    "User sessions and settings untouched"
+  ]
+}

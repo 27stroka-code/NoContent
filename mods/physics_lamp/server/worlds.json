@@ -1,0 +1,8 @@
+[
+  {
+    "id": "bench",
+    "name": "Physics Lib — The Lamp",
+    "room": {"x": 19, "y": 8, "z": 16, "ceiling": false, "sun_preset": 1},
+    "objects": []
+  }
+]

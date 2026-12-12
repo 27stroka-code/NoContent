@@ -1,0 +1,175 @@
+{
+  "date": "2026-10-29T18:30:08.867654+03:00",
+  "stage": "Physics Lib spring/static-wall midpoint audit; experimental v0",
+  "inspector": "0.5.0",
+  "lab": "physics_contact_lab 0.1.0",
+  "root": "C:\\NoContent-Portable\\NoContent",
+  "backup": "C:\\NoContent-backups\\physics-spring-contact-install-20261029-183008",
+  "files_verified": 30,
+  "files": [
+    {
+      "file": "NoContent.exe",
+      "sha256": "4b5479fa76aca6f8b9bf24c7e17a03c3abbd759bb6223573d446b3c60d66a134",
+      "bytes": 7821312
+    },
+    {
+      "file": "renderers/vulkan/NoContent.exe",
+      "sha256": "5a0ffc15745da6e34d8b907cc31dc26276c3dc5cf9a83196675eb809da3ac8b3",
+      "bytes": 7838720
+    },
+    {
+      "file": "mods/physics_contact_lab/manifest.json",
+      "sha256": "ed6d296173c6a16b325cd8ad97b7619cb49cbfe02b6f354b8b47677c62598303",
+      "bytes": 686
+    },
+    {
+      "file": "mods/physics_contact_lab/README.md",
+      "sha256": "cb5b9bcc8db4fa2abca1c95c2ef6ef81e1bd8c0948b18a28d90ce04e4751de54",
+      "bytes": 1839
+    },
+    {
+      "file": "mods/physics_contact_lab/client/main.lua",
+      "sha256": "0e2ff4af59df39173b77f049e0547ccdc92b62d4fa7759a90f92704191fa9094",
+      "bytes": 5380
+    },
+    {
+      "file": "mods/physics_contact_lab/server/prefabs.json",
+      "sha256": "530b03d88ccd784473712ee0e778cea3b7857351b26b0934f6570a154bf89381",
+      "bytes": 1172
+    },
+    {
+      "file": "mods/physics_contact_lab/server/worlds.json",
+      "sha256": "de5612b8dc5a39a67a53d5fab8b56dc456130adf1065e6293f9a0b428e998f88",
+      "bytes": 179
+    },
+    {
+      "file": "mods/physics_contact_lab/ui/hud.json",
+      "sha256": "df73c74e1cee50886e40f2e8277990fc195fc7a064368b0d7de3004524d62096",
+      "bytes": 2284
+    },
+    {
+      "file": "docs/evidence/physics-spring-contact/contact-lab-gl.png",
+      "sha256": "bab073c52d9271deb864ef842c1564798a51e64c10839e21fc4f3cc655493d45",
+      "bytes": 1255845
+    },
+    {
+      "file": "docs/evidence/physics-spring-contact/measurements.csv",
+      "sha256": "1d533fb8e76410209e1f84f220a5c4a266608b38475702534f1e41892d5e9c0a",
+      "bytes": 1169
+    },
+    {
+      "file": "docs/evidence/physics-spring-contact/VALIDATION.md",
+      "sha256": "14155ff3655360faa7546e2cb7ddd8893d62d9ba3613b32e137ced05c3552843",
+      "bytes": 8646
+    },
+    {
+      "file": "docs/evidence/physics-spring-contact/logs/native-gl-game.log",
+      "sha256": "e97c0a512265872ff2b82c04e93113a3efbe52a9a58e05d183b542e9051cb472",
+      "bytes": 3865
+    },
+    {
+      "file": "docs/evidence/physics-spring-contact/logs/native-vk-game.log",
+      "sha256": "31ad42507c392f3c3c200871c222c6a6f308f4ce05619b46adad55e909bfb893",
+      "bytes": 3711
+    },
+    {
+      "file": "docs/evidence/physics-spring-contact/logs/spring-contact-build-gl.log",
+      "sha256": "022ee3c61bbc311fe3459113df457f054d71310a8dd1ae782695c3a93d6f2fe3",
+      "bytes": 7171
+    },
+    {
+      "file": "docs/evidence/physics-spring-contact/logs/spring-contact-build-vk.log",
+      "sha256": "57119095b7ac05b988984024f946a9831bb0232abb1614ad3acad5e030d7beaa",
+      "bytes": 7612
+    },
+    {
+      "file": "docs/evidence/physics-spring-contact/logs/spring-contact-ctest-gl.log",
+      "sha256": "d150f65fd707918693024d5927b0c5b58d0289b5c51c8c85ae7b269c2f8e6085",
+      "bytes": 4580
+    },
+    {
+      "file": "docs/evidence/physics-spring-contact/logs/spring-contact-ctest-vk.log",
+      "sha256": "66d68436db3dcb79798b27db5cb941b7ca8f1c4fdff1723d854fa7080ac565bb",
+      "bytes": 4580
+    },
+    {
+      "file": "docs/evidence/physics-spring-contact/logs/spring-contact-inspector.log",
+      "sha256": "886f438e1fce25b23884fe8fa5be12de4a289e070e46374a29ff50d3e237626f",
+      "bytes": 616
+    },
+    {
+      "file": "docs/evidence/physics-spring-contact/logs/spring-contact-native-gl.log",
+      "sha256": "d968c1e1bcff1f11dce391e1cbd48da3497b03594d1d29e3ae2049b5a02003fa",
+      "bytes": 176
+    },
+    {
+      "file": "docs/evidence/physics-spring-contact/logs/spring-contact-native-vk.log",
+      "sha256": "d6ab80500f48336a9559fff26edc2ad348e5b7c92f1598ac9d126e7e1f316216",
+      "bytes": 176
+    },
+    {
+      "file": "docs/evidence/physics-spring-contact/logs/spring-contact-numerical.log",
+      "sha256": "166cbda04d14d1d528c978a0ed89a66a614c311cbd4251dd32f5a4e416a0bba6",
+      "bytes": 5878
+    },
+    {
+      "file": "mods/physics_inspector/manifest.json",
+      "sha256": "abcad9cf43ec9ed91454fbb5f3ab1cb1b655f406f32757c207664f7c88f9affc",
+      "bytes": 497
+    },
+    {
+      "file": "mods/physics_inspector/client/main.lua",
+      "sha256": "03cdd4896fca46ea68fa71dacca1172fbfd0bf3ab53a3df1a29fecaa699445ae",
+      "bytes": 14422
+    },
+    {
+      "file": "mods/physics_inspector/README.md",
+      "sha256": "46ade9f8e03024da206628d479e55197c5d54fc4ac66f55ac0cc9a563b3b0db1",
+      "bytes": 5248
+    },
+    {
+      "file": "tools/Start-SpringContactLab.ps1",
+      "sha256": "c37379c45091153b6553826f7fa5957e7ab7f79b7cfd8e319a1ddb9b46648239",
+      "bytes": 955
+    },
+    {
+      "file": "tools/spring-contact-session.json",
+      "sha256": "ffda9ba7d7f0d9ac05a02467e9851a94c938f35f58212170455339d27ae8bfbd",
+      "bytes": 563
+    },
+    {
+      "file": "Запустить контакт пружины.cmd",
+      "sha256": "747e297450faf4c82b668f97b3e388d9d2c3aa8d85caa55dcacfef095263a126",
+      "bytes": 108
+    },
+    {
+      "file": "docs/PHYSICS_SPRING_CONTACT.md",
+      "sha256": "751fd61ad7135b7d80175ce6a25e2db124ef5acde0e170803d6762ba2d7867fa",
+      "bytes": 8675
+    },
+    {
+      "file": "docs/PHYSICS_DEBUG_API.md",
+      "sha256": "7aa617f4eba3fffb8227bd11d89f73768566a9a22f83492d3dc98da98ae3b223",
+      "bytes": 19806
+    },
+    {
+      "file": "docs/PHYSICS_LIB_V1_ROADMAP.md",
+      "sha256": "10292f73f5d0db0cdc970717f45a055b99f46bb2e5388181dabb2411ea68aad6",
+      "bytes": 10179
+    }
+  ],
+  "checks": [
+    "GL/VK builds exit 0",
+    "37/37 CTest GL and VK",
+    "Actual Jolt: twelve dt/frequency/restitution cases and reversed A/B",
+    "Unsupported external force and dynamic wall rejected",
+    "Native GL and VK: all four lab cases, resets, real energy event, damage budget zero",
+    "OpenGL own framebuffer visually inspected",
+    "218 Color API shaders unchanged"
+  ],
+  "limits": [
+    "Midpoint split is an explicit estimate, not solver iteration work trace",
+    "Spring channel and positional residual are not material damage energy",
+    "All joint islands retain limitation 32; no new fragment energy allowance"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "terminal",
+  "version": "1.4.1",
+  "apiVersion": 1,
+  "name": "Terminal",
+  "description": "Session file explorer, C++ source editor and real-time C++ scenarios via NoContent Scenario SDK v1.",
+  "dependencies": [],
+  "clientEntry": "client/main.lua",
+  "content": [
+    "terminal.scenario_cube",
+    "terminal.music_panel",
+    "terminal.physical_screen"
+  ],
+  "capabilities": [
+    "ui_overlay",
+    "session_files",
+    "cpp_scenario"
+  ],
+  "controls": "Q: Workspace > Terminal. Ctrl+S: save. F5: refresh. Esc: leave text focus."
+}

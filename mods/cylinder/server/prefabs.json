@@ -1,0 +1,24 @@
+{
+  "cylinder.shell":{
+    "label":"Бетонное кольцо и лестница",
+    "world_model":"models/cylinder.glb",
+    "parts":[{"shape":"box","size":[70,96,70],"offset":[0,42,0]}],
+    "physics":{"type":"static","density":1,"friction":0.8,"restitution":0,"colliders":[{"shape":"box","size":[0.25,0.25,0.25],"offset":[0,-20,0]}]}
+  },
+  "cylinder.sand":{
+    "label":"Песок, дюна и чаша водоёма",
+    "world_model":"models/sand.glb",
+    "parts":[{"shape":"box","size":[50,8,50],"offset":[0,-1,0]}],
+    "physics":{"type":"static","density":1,"friction":0.8,"restitution":0,"colliders":[{"shape":"box","size":[0.25,0.25,0.25],"offset":[0,-21,0]}]}
+  },
+  "cylinder.water":{
+    "label":"Вода",
+    "world_model":"models/water.glb",
+    "world_animation":"ripples",
+    "surface_effect":"water",
+    "cast_shadows":false,
+    "receive_shadows":false,
+    "parts":[{"shape":"box","size":[14,0.1,12],"offset":[10,0,0]}],
+    "physics":{"type":"static","density":1,"friction":0.8,"restitution":0,"colliders":[{"shape":"box","size":[0.25,0.25,0.25],"offset":[0,-22,0]}]}
+  }
+}

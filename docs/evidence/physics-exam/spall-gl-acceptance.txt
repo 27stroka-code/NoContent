@@ -1,0 +1,1 @@
+PASS mid_speed cracks=244 small=8 static=5 large=0 dust=1 wall_blocks=true mass=8640.0

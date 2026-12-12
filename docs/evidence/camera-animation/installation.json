@@ -1,0 +1,37 @@
+{
+  "installed_at": "2026-10-27T21:37:47.114647+03:00",
+  "destination": "C:\\NoContent-Portable\\NoContent",
+  "backup": "C:\\NoContent-backups\\camera-animation-20261027-213746",
+  "changed_files": [
+    "NoContent.exe",
+    "renderers/vulkan/NoContent.exe",
+    "docs/CAMERA_AND_AVATAR_API_V0.md",
+    "mods/you_are_a_camera/manifest.json",
+    "mods/you_are_a_camera/README.md",
+    "mods/you_are_a_camera/client/main.lua",
+    "tools/mod-packages/you_are_a_camera-0.1.0.zip",
+    "mods/player_animations/manifest.json",
+    "mods/player_animations/README.md",
+    "mods/player_animations/client/main.lua",
+    "tools/mod-packages/player_animations-0.1.0.zip",
+    "docs/evidence/camera-animation/avatar-regression.log",
+    "docs/evidence/camera-animation/camera-wave.png",
+    "docs/evidence/camera-animation/gl-build.log",
+    "docs/evidence/camera-animation/gl-ctest.log",
+    "docs/evidence/camera-animation/gl-native.log",
+    "docs/evidence/camera-animation/gl-zip-native.log",
+    "docs/evidence/camera-animation/VALIDATION.md",
+    "docs/evidence/camera-animation/vk-build.log",
+    "docs/evidence/camera-animation/vk-ctest.log",
+    "docs/evidence/camera-animation/vk-native.log"
+  ],
+  "session_data_modified": false,
+  "added_mods": [
+    "you_are_a_camera",
+    "player_animations"
+  ],
+  "binaries": {
+    "NoContent.exe": "8B0B1EDB73B9C290AB8E53A2E8293D460935966F1587D65F7A4B18256D423B27",
+    "renderers/vulkan/NoContent.exe": "E550B505AA836DBC54710EFE822BA9D06283427D82606769FDCB80AAB696FDB7"
+  }
+}

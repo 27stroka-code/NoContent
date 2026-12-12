@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "id": "no_floor",
+  "name": "В комнате нет пола",
+  "world_type": "mod",
+  "world_preset": "no_floor.balance",
+  "room": {
+    "x": 22,
+    "y": 10,
+    "z": 13,
+    "ceiling": true
+  },
+  "mods": [
+    "no_floor"
+  ],
+  "mod_options": {},
+  "autosave_minutes": 5,
+  "updated": "2026-11-19 22:45",
+  "has_snapshot": true,
+  "player": {
+    "position": [
+      -0.45,
+      4.17,
+      0.95
+    ],
+    "yaw": 1.57079632679,
+    "pitch": 0,
+    "crouched": false
+  },
+  "entities": []
+}
+
+

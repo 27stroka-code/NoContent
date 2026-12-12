@@ -1,0 +1,11 @@
+PASS delayed_N large_fragment chips dust texture transitions
+wood_1 held=true y=3.6000 mass=518.4000
+wood_2 held=true y=3.6000 mass=1123.2000
+wood_3 held=true y=3.6000 mass=2073.6000
+wood_1 held=false y=2.3919 mass=518.4000
+wood_2 held=false y=2.1306 mass=1123.2000
+wood_3 held=false y=0.5800 mass=2073.6000
+wall large=1 small=8 static=3 dust=1 mass=8640.0
+wood_1 held=false y=2.0026 mass=518.4000
+wood_2 held=false y=1.4186 mass=1123.2000
+wood_3 held=false y=0.5800 mass=2073.6000

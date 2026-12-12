@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "id": "lamp",
+  "name": "Physics Lib — The Lamp",
+  "world_type": "mod",
+  "world_preset": "physics_lamp.bench",
+  "room": {"x": 19, "y": 8, "z": 16, "ceiling": false, "sun_preset": 1},
+  "mods": ["physics_lamp"],
+  "mod_options": {},
+  "autosave_minutes": 5,
+  "updated": "2026-11-21 00:00",
+  "has_snapshot": true,
+  "player": {"position": [3.7, 0.95, 5.5], "yaw": 3.3, "pitch": 0, "crouched": false},
+  "entities": []
+}

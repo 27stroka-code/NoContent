@@ -1,0 +1,8 @@
+// Integrated/dedicated server addon; no client imports or new registries.
+neoForge.runs {
+    gameTestServer {
+        type = 'gameTestServer'
+        gameDirectory = project.file('run-gametest')
+        systemProperty 'neoforge.enabledGameTestNamespaces', 'nc_bridge_companion'
+    }
+}

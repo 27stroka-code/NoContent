@@ -1,0 +1,7 @@
+{
+  "id":"you_are_a_camera","name":"You are a camera","version":"0.1.0","apiVersion":1,
+  "dependencies":[],"content":[],"clientEntry":"client/main.lua",
+  "capabilities":["camera_control","input_capture","ui_overlay"],
+  "description":"Detached free camera, fixed viewpoint and optional control of the player's real body.",
+  "controls":"C: leave/return to body. WASD/mouse: fly, Space/Ctrl: up/down, Shift: faster. F: fix/free camera. M: control body while fixed."
+}

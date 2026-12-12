@@ -1,0 +1,8 @@
+[
+  {
+    "id": "floating_island",
+    "name": "Скайбокс — Г-образный остров (37×24 м)",
+    "room": {"x": 37, "y": 30, "z": 24, "ceiling": false, "sun_preset": 1},
+    "objects": []
+  }
+]

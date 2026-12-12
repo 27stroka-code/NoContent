@@ -1,0 +1,22 @@
+{
+  "id": "physics_structural_lab",
+  "name": "Physics Lib — Structural Lab",
+  "version": "0.5.0",
+  "apiVersion": 1,
+  "clientEntry": "client/main.lua",
+  "dependencies": [],
+  "capabilities": [
+    "physics_models",
+    "camera_control",
+    "input_capture",
+    "ui_overlay"
+  ],
+  "content": [
+    "physics_structural_lab.anchor",
+    "physics_structural_lab.weight",
+    "physics_structural_lab.beam_mount",
+    "physics_structural_lab.beam"
+  ],
+  "description": "Два одинаковых груза на связях разного сечения. Измерение осевой нагрузки и разрушение связи.",
+  "controls": "N — начать | R — сброс | F — прочность, усталость, изгиб, теплообмен или электрическая цепь"
+}

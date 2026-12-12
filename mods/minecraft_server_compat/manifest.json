@@ -1,0 +1,17 @@
+{
+  "id": "minecraft_server_compat",
+  "version": "0.1.0",
+  "apiVersion": 1,
+  "name": "Minecraft Bridge · Server Compatibility",
+  "description": "Optional addon for server-authorized ULTRAKILL abilities. Requires the matching Forge or NeoForge companion on the Minecraft server. F9 retries capability negotiation.",
+  "dependencies": [
+    "minecraft_bridge",
+    "ultrakill"
+  ],
+  "clientEntry": "client/main.lua",
+  "content": [],
+  "capabilities": [
+    "minecraft_runtime",
+    "ui_overlay"
+  ]
+}

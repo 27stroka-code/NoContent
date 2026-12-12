@@ -1,0 +1,47 @@
+{
+  "source_root": "C:/Program Files (x86)/Steam/steamapps/common/ULTRAKILL",
+  "prefab": "Shotgun Projectile",
+  "prefab_path_id": 4892456925694735327,
+  "builtin_mesh": "Sphere",
+  "mesh_path_id": 10207,
+  "triangles": 768,
+  "root_scale": 0.2,
+  "original_sphere_radius": 0.5,
+  "effective_radius_m": 0.1,
+  "source_materials": [
+    "FriendlyBullet",
+    "SkullEffect"
+  ],
+  "source_textures": [
+    "Basic Color - Yellow",
+    "charge"
+  ],
+  "source_speed": 75,
+  "source_speed_randomizer": 10,
+  "extraction": "C:\\NoContent-backups\\shotgun-pellets-20261018",
+  "assets": {
+    "models/pellet.glb": {
+      "bytes": 22872,
+      "sha256": "f347400d781143d56a91383d8b702b8ebdb67e5539b2dc74ed97e6d401165332"
+    },
+    "models/pellet-boosted.glb": {
+      "bytes": 26712,
+      "sha256": "ac1f13294a96fc1beedf05774014d7660ce53e46cf636a2231dd58a952148f6a"
+    },
+    "textures/shotgun-pellet-yellow.png": {
+      "bytes": 79,
+      "sha256": "fc69cff0bb8651fd8e0458cf5bf56b084454cde9b14872b58fca8d4040c78cbc"
+    },
+    "textures/shotgun-pellet-charge.png": {
+      "bytes": 2068,
+      "sha256": "3113940c1134a4295e565bbc2c1e83628c4a790ed092581fbeba51b92b2dac79"
+    }
+  },
+  "current_visuals": {
+    "version": "1.4.33",
+    "origin": "Original Sphere and copied textures; all pellet and boosted-glow vertex positions reduced by 0.5",
+    "visual_scale_relative_to_original": 0.5,
+    "visual_radius_m": 0.05,
+    "collision_radius_m": 0.1
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "date": "2026-10-29T17:51:37.516529+03:00",
+  "stage": "Physics Lib: closed axial spring loss split; experimental v0",
+  "inspector": "0.4.0",
+  "root": "C:\\NoContent-Portable\\NoContent",
+  "backup": "C:\\NoContent-backups\\physics-spring-loss-install-20261029-175137",
+  "files_verified": 18,
+  "files": [
+    {
+      "file": "NoContent.exe",
+      "sha256": "3056f5c035c0b36f939ab62f2eb34c3e268853ef6a4d05b84422a0cb1807d743",
+      "bytes": 7816192
+    },
+    {
+      "file": "renderers/vulkan/NoContent.exe",
+      "sha256": "fc9eb6c1201dd226eb45fb86ff196c5c22b30a6a6e9b9db6fce9a8f0ba682783",
+      "bytes": 7833088
+    },
+    {
+      "file": "mods/physics_inspector/manifest.json",
+      "sha256": "73346031d9236099926fc974f08703d12cc2d79e28ca30b422dfc2282533f2a2",
+      "bytes": 497
+    },
+    {
+      "file": "mods/physics_inspector/client/main.lua",
+      "sha256": "b678561bc43d33f6d4115659dd2d324fb27d7f893168c9718889422dfb89dffa",
+      "bytes": 13427
+    },
+    {
+      "file": "mods/physics_inspector/README.md",
+      "sha256": "41654cf062a2026141c0cf8c1281830f0f24d6e77f64c83fafc0252a9182d710",
+      "bytes": 4604
+    },
+    {
+      "file": "docs/PHYSICS_SOLVER_LOSSES.md",
+      "sha256": "6e3f0cf7f41c6ca7263c8fd1dffdfb24a3737ba68f439d44d489472e9f4011f8",
+      "bytes": 8333
+    },
+    {
+      "file": "docs/PHYSICS_DEBUG_API.md",
+      "sha256": "8d43d3daf6f24765aea96bee0f5717f968bc8459c8fa01e4cc2dc66c82415b64",
+      "bytes": 18514
+    },
+    {
+      "file": "docs/PHYSICS_LIB_V1_ROADMAP.md",
+      "sha256": "af721eac86c1f2bcb7168bf8e6f5913d49c43ace664978979be7c56ef63063c0",
+      "bytes": 9063
+    },
+    {
+      "file": "docs/evidence/physics-spring-loss/VALIDATION.md",
+      "sha256": "f1a708f8a992815154450203253cbf5e68283560dc5e97da9733f58bc86b8ef1",
+      "bytes": 6994
+    },
+    {
+      "file": "docs/evidence/physics-spring-loss/logs/spring-loss-build-gl.log",
+      "sha256": "153038e34b7cc59a72a6a254f40c646699049da248401da827de0fd50cbeeccd",
+      "bytes": 5857
+    },
+    {
+      "file": "docs/evidence/physics-spring-loss/logs/spring-loss-build-vk.log",
+      "sha256": "e3472098f352e46b9dc3365c4cbc833d7e6e98247b1597fdd512285af849de0c",
+      "bytes": 7612
+    },
+    {
+      "file": "docs/evidence/physics-spring-loss/logs/spring-loss-ctest-gl.log",
+      "sha256": "19bc9389072acfff2d128ffbdf6fa8274abb3073278d9e77f9305019eec6ee53",
+      "bytes": 4458
+    },
+    {
+      "file": "docs/evidence/physics-spring-loss/logs/spring-loss-ctest-vk.log",
+      "sha256": "e189e5554502ffc3406ced374e059dccdec50825308eaf544503ab61a18bf7c8",
+      "bytes": 4458
+    },
+    {
+      "file": "docs/evidence/physics-spring-loss/logs/spring-loss-inspector.log",
+      "sha256": "549c49c7b7acb801d43420c265b160e82dd2a06a5da51f26d5b3a8a264629abe",
+      "bytes": 616
+    },
+    {
+      "file": "docs/evidence/physics-spring-loss/logs/spring-loss-joint-regression.log",
+      "sha256": "0782c5114269a6017b3809793226a02e3d16b70438ad9d9324e3d4bf6af6b91e",
+      "bytes": 1384
+    },
+    {
+      "file": "docs/evidence/physics-spring-loss/logs/spring-loss-native-gl.log",
+      "sha256": "408b7907c63363d59ef81ea0d939ff96bfca33150f7376b855cce710d6becac5",
+      "bytes": 542
+    },
+    {
+      "file": "docs/evidence/physics-spring-loss/logs/spring-loss-native-vk.log",
+      "sha256": "06adfdf18caeb51fb7bd3a167d4ef5117e43819f69c391c702565bad4a8f9c65",
+      "bytes": 542
+    },
+    {
+      "file": "docs/evidence/physics-spring-loss/logs/spring-loss-numerical.log",
+      "sha256": "2df8eb9d426221fd3e277afd10d164851c4748a9841fe5ae1c7e22a0731089db",
+      "bytes": 2362
+    }
+  ],
+  "checks": [
+    "GL/VK full build exit 0",
+    "36/36 CTest GL and VK",
+    "Native structure + Inspector GL and VK exit 0",
+    "Actual Jolt physical/numerical loss and convergence tests",
+    "Lua/Workspace closed_axial read and UI passed",
+    "218 Color API shaders unchanged"
+  ],
+  "limits": [
+    "Only a closed constant-coefficient axial spring is decomposed",
+    "Contacts and other constraints cause explicit rejection",
+    "All joint islands retain limitation 32; no new fracture energy allowance"
+  ]
+}

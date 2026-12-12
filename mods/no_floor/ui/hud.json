@@ -1,0 +1,53 @@
+[
+  {
+    "id": "title",
+    "type": "text",
+    "anchor": "stretch",
+    "x": 18,
+    "y": 18,
+    "width": 520,
+    "height": 19,
+    "font_size": 15,
+    "text": " ",
+    "color": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "id": "goal",
+    "type": "text",
+    "anchor": "stretch",
+    "x": 18,
+    "y": 40,
+    "width": 520,
+    "height": 19,
+    "font_size": 12,
+    "text": " ",
+    "color": [
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "id": "keys",
+    "type": "text",
+    "anchor": "stretch",
+    "x": 18,
+    "y": 61,
+    "width": 520,
+    "height": 19,
+    "font_size": 11,
+    "text": " ",
+    "color": [
+      1,
+      1,
+      1,
+      1
+    ]
+  }
+]

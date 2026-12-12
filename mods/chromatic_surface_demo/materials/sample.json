@@ -1,0 +1,19 @@
+{
+  "experimental_version": 0,
+  "color_space": "linear",
+  "fallback": {
+    "base_color": [
+      0.45,
+      0.48,
+      0.5
+    ],
+    "metallic": 0,
+    "roughness": 0.8,
+    "emission": [
+      0,
+      0,
+      0
+    ]
+  },
+  "shader_package": "shaders/generated/package.json"
+}

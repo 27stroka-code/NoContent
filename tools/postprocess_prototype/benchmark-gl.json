@@ -1,0 +1,12 @@
+{
+  "off": {
+    "gpu_ms_mean": 0.04567039999999999,
+    "gpu_ms_median": 0.04608
+  },
+  "on": {
+    "gpu_ms_mean": 0.0886784,
+    "gpu_ms_median": 0.088064
+  },
+  "scope": "OpenGL synthetic 1280x720 offscreen postprocessing passes only; not whole-game FPS or Vulkan.",
+  "renderer": "NVIDIA GeForce RTX 3060/PCIe/SSE2"
+}

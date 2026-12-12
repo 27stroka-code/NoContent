@@ -1,0 +1,8 @@
+name: PhysicAnimEditor
+startSceneId: 1
+canvasWidth: 960
+canvasHeight: 540
+scalingMode: letterbox
+luaDir: lua
+scenes:
+  - filepath: PhysicAnim.scene.yaml

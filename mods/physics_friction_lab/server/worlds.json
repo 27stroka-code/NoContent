@@ -1,0 +1,14 @@
+[
+  {
+    "id": "ramp",
+    "name": "Physics Lib — Friction Lab",
+    "room": {
+      "x": 24,
+      "y": 10,
+      "z": 17,
+      "ceiling": false,
+      "sun_preset": 1
+    },
+    "objects": []
+  }
+]

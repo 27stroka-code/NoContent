@@ -1,0 +1,15 @@
+{
+  "id": "chromatic_surface_demo",
+  "name": "Chromatic Surface \u2014 SDK demo",
+  "version": "0.2.0",
+  "apiVersion": 1,
+  "dependencies": [],
+  "clientEntry": "client/main.lua",
+  "content": [
+    "chromatic_surface_demo.sample"
+  ],
+  "capabilities": [
+    "materials"
+  ],
+  "description": "Optional Materials Lib and Surface SDK palette demonstration with PBR fallback for GI."
+}

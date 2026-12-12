@@ -1,0 +1,91 @@
+[
+  {
+    "backend": "gl",
+    "case": "baseline-Low-gi0",
+    "result": "PASS mode=baseline\nbodies=25\nfragments=10.0 energy=30026.905801502 spin_energy=5858.1336576028\nconcrete_mass=8640.0\nfragments_outside_panel=10\nparticles_grit=5\nparticles_dust=50",
+    "metrics": "frames=295\naverage_fps=74.8382\nframe_median_ms=13.341\nframe_p95_ms=13.6834\nframe_max_ms=40.0815\npeak_bodies=25\n"
+  },
+  {
+    "backend": "gl",
+    "case": "baseline-Medium-gi0",
+    "result": "PASS mode=baseline\nbodies=25\nfragments=10.0 energy=30026.905801502 spin_energy=5858.1336576028\nconcrete_mass=8640.0\nfragments_outside_panel=10\nparticles_grit=14\nparticles_dust=148",
+    "metrics": "frames=278\naverage_fps=72.5673\nframe_median_ms=13.3308\nframe_p95_ms=13.7452\nframe_max_ms=92.7385\npeak_bodies=25\n"
+  },
+  {
+    "backend": "gl",
+    "case": "baseline-Medium-gi0-1920x1080",
+    "result": "PASS mode=baseline\nbodies=25\nfragments=10.0 energy=30026.905801502 spin_energy=5858.1336576028\nconcrete_mass=8640.0\nfragments_outside_panel=10\nparticles_grit=14\nparticles_dust=132",
+    "metrics": "frames=280\naverage_fps=73.8819\nframe_median_ms=13.3288\nframe_p95_ms=14.5023\nframe_max_ms=66.8765\npeak_bodies=25\n"
+  },
+  {
+    "backend": "gl",
+    "case": "baseline-Medium-gi2",
+    "result": "PASS mode=baseline\nbodies=25\nfragments=10.0 energy=30026.905801502 spin_energy=5858.1336576028\nconcrete_mass=8640.0\nfragments_outside_panel=10\nparticles_grit=14\nparticles_dust=132",
+    "metrics": "frames=279\naverage_fps=73.5566\nframe_median_ms=13.2885\nframe_p95_ms=14.7607\nframe_max_ms=86.0017\npeak_bodies=25\n"
+  },
+  {
+    "backend": "gl",
+    "case": "baseline-Ultra-gi0",
+    "result": "PASS mode=baseline\nbodies=25\nfragments=10.0 energy=30026.905801502 spin_energy=5858.1336576028\nconcrete_mass=8640.0\nfragments_outside_panel=10\nparticles_dust=248\nparticles_grit=26",
+    "metrics": "frames=284\naverage_fps=75.0454\nframe_median_ms=13.3359\nframe_p95_ms=13.6502\nframe_max_ms=36.8568\npeak_bodies=25\n"
+  },
+  {
+    "backend": "gl",
+    "case": "early-Medium-gi0",
+    "result": "PASS mode=early\nbodies=25\nsaved_session_models_and_scene_restored\nparticles_dust=96",
+    "metrics": "frames=134\naverage_fps=75.4247\nframe_median_ms=13.3319\nframe_p95_ms=13.4928\nframe_max_ms=16.5111\npeak_bodies=25\n"
+  },
+  {
+    "backend": "gl",
+    "case": "structure-Medium-gi0",
+    "result": "PASS mode=structure\nbodies=9\nbroken=2\ndeck y=0.21753005683422 v=0.078357258518977\ndeck y=0.052653532475233 v=0.17765337007003\ndeck y=0.053492970764637 v=0.43858668507129\ndeck y=0.042059127241373 v=0.53054333188099\ndeck y=0.039843805134296 v=0.085168247260202\nparticles_grit=14\nparticles_dust=680",
+    "metrics": "frames=1608\naverage_fps=73.8426\nframe_median_ms=13.3255\nframe_p95_ms=14.3165\nframe_max_ms=106.097\npeak_bodies=9\n"
+  },
+  {
+    "backend": "gl",
+    "case": "tour-Medium-gi0",
+    "result": "PASS mode=tour\nbodies=9\nbroken=2\ndeck y=1.4271014928818 v=0.59145828104449\ndeck y=0.56088548898697 v=0.85812018271533\ndeck y=0.10482938587666 v=0.60074391652988\ndeck y=0.029767002910376 v=0.71405228185902\ndeck y=0.029216345399618 v=1.9758348233769\nparticles_spark=50\nparticles_grit=28\nparticles_bubble=158\nparticles_ripple=10\nparticles_dust=700"
+  },
+  {
+    "backend": "gl",
+    "case": "water-Medium-gi0",
+    "result": "PASS mode=water\nbodies=6\nphysics_exam.show_cube mass=473.85 y=0.31301951408386\nphysics_exam.show_cube mass=5686.2 y=-1.1500005722046\nphysics_exam.show_ball mass=766.60096735347 y=-1.0500000715256\nphysics_exam.show_cube mass=1749.6 y=-1.1532961130142\nphysics_exam.show_plank mass=243.36 y=0.36191511154175\nparticles_spark=50\nparticles_bubble=144\nparticles_ripple=10",
+    "metrics": "frames=873\naverage_fps=74.0864\nframe_median_ms=13.3402\nframe_p95_ms=14.0579\nframe_max_ms=96.5529\npeak_bodies=6\n"
+  },
+  {
+    "backend": "vk",
+    "case": "baseline-Medium-gi0",
+    "result": "PASS mode=baseline\nbodies=25\nfragments=10.0 energy=30026.905801502 spin_energy=5858.1336576028\nconcrete_mass=8640.0\nfragments_outside_panel=10\nparticles_grit=14\nparticles_dust=148",
+    "metrics": "frames=280\naverage_fps=74.02\nframe_median_ms=12.9355\nframe_p95_ms=19.5995\nframe_max_ms=77.5658\npeak_bodies=25\n"
+  },
+  {
+    "backend": "vk",
+    "case": "baseline-Medium-gi0-1920x1080",
+    "result": "PASS mode=baseline\nbodies=25\nfragments=10.0 energy=30026.905801502 spin_energy=5858.1336576028\nconcrete_mass=8640.0\nfragments_outside_panel=10\nparticles_grit=14\nparticles_dust=140",
+    "metrics": "frames=256\naverage_fps=67.6509\nframe_median_ms=13.564\nframe_p95_ms=20.4913\nframe_max_ms=117.37\npeak_bodies=25\n"
+  },
+  {
+    "backend": "vk",
+    "case": "baseline-Medium-gi2",
+    "result": "PASS mode=baseline\nbodies=25\nfragments=10.0 energy=30026.905801502 spin_energy=5858.1336576028\nconcrete_mass=8640.0\nfragments_outside_panel=10\nparticles_dust=132\nparticles_grit=14",
+    "metrics": "frames=264\naverage_fps=69.6073\nframe_median_ms=13.4578\nframe_p95_ms=23.0149\nframe_max_ms=91.5625\npeak_bodies=25\n"
+  },
+  {
+    "backend": "vk",
+    "case": "early-Medium-gi0",
+    "result": "PASS mode=early\nbodies=25\nsaved_session_models_and_scene_restored\nparticles_dust=104",
+    "metrics": "frames=133\naverage_fps=74.7249\nframe_median_ms=13.0191\nframe_p95_ms=17.7624\nframe_max_ms=27.1093\npeak_bodies=25\n"
+  },
+  {
+    "backend": "vk",
+    "case": "structure-Medium-gi0",
+    "result": "PASS mode=structure\nbodies=9\nbroken=2\ndeck y=0.21753005683422 v=0.078357258518977\ndeck y=0.052653532475233 v=0.17765337007003\ndeck y=0.053492970764637 v=0.43858668507129\ndeck y=0.042059127241373 v=0.53054333188099\ndeck y=0.039843805134296 v=0.085168247260202\nparticles_grit=14\nparticles_dust=680",
+    "metrics": "frames=1357\naverage_fps=62.2546\nframe_median_ms=15.3267\nframe_p95_ms=22.9924\nframe_max_ms=84.3876\npeak_bodies=9\n"
+  },
+  {
+    "backend": "vk",
+    "case": "water-Medium-gi0",
+    "result": "PASS mode=water\nbodies=6\nsaved_session_models_and_scene_restored\nparticles_ripple=10\nparticles_bubble=30\nparticles_spark=50",
+    "metrics": "frames=113\naverage_fps=63.6767\nframe_median_ms=15.1711\nframe_p95_ms=20.538\nframe_max_ms=27.3677\npeak_bodies=6\n"
+  }
+]

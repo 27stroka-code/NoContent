@@ -1,0 +1,43 @@
+{
+  "id": "interaction",
+  "name": "Interaction Demo",
+  "description": "K creates a training cube. Aim at any dynamic prop and press H to grab or release it; J throws it. Holds objects using physical velocity rather than teleporting. Can grab props made by other enabled mods.",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "dependencies": [],
+  "capabilities": [
+    "world_query",
+    "world_physics"
+  ],
+  "clientEntry": "client/main.lua",
+  "content": [
+    "interaction.training_cube"
+  ],
+  "settings": [
+    {
+      "id": "hold_distance",
+      "label": "Hold distance (m)",
+      "type": "number",
+      "min": 1.5,
+      "max": 5,
+      "default": 2.5
+    },
+    {
+      "id": "throw_speed",
+      "label": "Throw speed (m/s)",
+      "type": "number",
+      "min": 2,
+      "max": 20,
+      "default": 12
+    },
+    {
+      "id": "max_mass",
+      "label": "Maximum grabbable mass (kg)",
+      "type": "number",
+      "min": 2,
+      "max": 500,
+      "default": 100
+    }
+  ],
+  "controls": "K: cube | H: grab/release | J: throw"
+}

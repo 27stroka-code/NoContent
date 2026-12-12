@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "minecraft": "1.20.1",
+  "loader": "forge",
+  "loaderVersion": "47.4.28",
+  "clientJar": "nocontent-bridge-forge1201-client-0.1.0.jar"
+}

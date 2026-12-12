@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "height": 2300,
+  "rise": 1.25,
+  "steps_per_section": 80,
+  "bevel": 0.03,
+  "sections": [
+    {
+      "name": "Порог",
+      "color": "#ee634b",
+      "layout": 0,
+      "width": 2.6,
+      "radius": 22,
+      "architecture": 0
+    },
+    {
+      "name": "Разворот",
+      "color": "#ffbd32",
+      "layout": 1,
+      "width": 2.6,
+      "radius": 24,
+      "architecture": 1
+    },
+    {
+      "name": "Небесные балки",
+      "color": "#21bfa8",
+      "layout": 2,
+      "width": 2.6,
+      "radius": 26,
+      "architecture": 2
+    },
+    {
+      "name": "Обход монолита",
+      "color": "#4698ed",
+      "layout": 3,
+      "width": 2.2,
+      "radius": 22,
+      "architecture": 3
+    },
+    {
+      "name": "Открытые арки",
+      "color": "#9c61de",
+      "layout": 4,
+      "width": 2.2,
+      "radius": 24,
+      "architecture": 4
+    },
+    {
+      "name": "Рампы",
+      "color": "#e653a1",
+      "layout": 5,
+      "width": 2.2,
+      "radius": 26,
+      "architecture": 5
+    },
+    {
+      "name": "Сжатие",
+      "color": "#bfdb39",
+      "layout": 6,
+      "width": 2.2,
+      "radius": 22,
+      "architecture": 6
+    },
+    {
+      "name": "Галерея",
+      "color": "#e7e9df",
+      "layout": 0,
+      "width": 2.2,
+      "radius": 24,
+      "architecture": 0
+    },
+    {
+      "name": "Витки",
+      "color": "#ee634b",
+      "layout": 1,
+      "width": 2.2,
+      "radius": 26,
+      "architecture": 1
+    },
+    {
+      "name": "Парящие мосты",
+      "color": "#ffbd32",
+      "layout": 2,
+      "width": 2.2,
+      "radius": 22,
+      "architecture": 2
+    },
+    {
+      "name": "Призма",
+      "color": "#21bfa8",
+      "layout": 3,
+      "width": 2.2,
+      "radius": 24,
+      "architecture": 3
+    },
+    {
+      "name": "Разлом",
+      "color": "#4698ed",
+      "layout": 4,
+      "width": 2.2,
+      "radius": 26,
+      "architecture": 4
+    },
+    {
+      "name": "Столпы",
+      "color": "#9c61de",
+      "layout": 5,
+      "width": 2.2,
+      "radius": 22,
+      "architecture": 5
+    },
+    {
+      "name": "Переход",
+      "color": "#e653a1",
+      "layout": 6,
+      "width": 2.2,
+      "radius": 24,
+      "architecture": 6
+    },
+    {
+      "name": "Соты",
+      "color": "#bfdb39",
+      "layout": 0,
+      "width": 2.2,
+      "radius": 26,
+      "architecture": 0
+    },
+    {
+      "name": "Спираль",
+      "color": "#e7e9df",
+      "layout": 1,
+      "width": 2.2,
+      "radius": 22,
+      "architecture": 1
+    },
+    {
+      "name": "Паруса",
+      "color": "#ee634b",
+      "layout": 2,
+      "width": 2.2,
+      "radius": 24,
+      "architecture": 2
+    },
+    {
+      "name": "Смена оси",
+      "color": "#ffbd32",
+      "layout": 3,
+      "width": 2.2,
+      "radius": 26,
+      "architecture": 3
+    },
+    {
+      "name": "Выше облаков",
+      "color": "#21bfa8",
+      "layout": 4,
+      "width": 2.2,
+      "radius": 22,
+      "architecture": 4
+    },
+    {
+      "name": "Баланс",
+      "color": "#4698ed",
+      "layout": 5,
+      "width": 2.2,
+      "radius": 24,
+      "architecture": 5
+    },
+    {
+      "name": "Обелиск",
+      "color": "#9c61de",
+      "layout": 6,
+      "width": 1.8,
+      "radius": 26,
+      "architecture": 6
+    },
+    {
+      "name": "Последний виток",
+      "color": "#e653a1",
+      "layout": 0,
+      "width": 1.8,
+      "radius": 22,
+      "architecture": 0
+    },
+    {
+      "name": "Вершина",
+      "color": "#bfdb39",
+      "layout": 1,
+      "width": 1.8,
+      "radius": 24,
+      "architecture": 1
+    }
+  ],
+  "roughness": 0.97,
+  "environment": {
+    "replace_room": true,
+    "sky": true,
+    "sun_preset": 1,
+    "fog_r": 0.65,
+    "fog_g": 0.76,
+    "fog_b": 0.9,
+    "fog_start": 100,
+    "fog_end": 128,
+    "ambient": 0.36,
+    "view_distance": 3200,
+    "shadow_follow_radius": 96
+  },
+  "art_version": 2
+}

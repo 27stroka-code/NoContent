@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "cmakeMinimumRequired": {"major": 3, "minor": 21, "patch": 0},
+  "configurePresets": [
+    {"name": "linux-base", "hidden": true, "generator": "Ninja", "binaryDir": "${sourceDir}/../NoContent-linux-build/${presetName}", "cacheVariables": {"NC_BUILD_GAME": "ON", "CMAKE_EXPORT_COMPILE_COMMANDS": "ON"}, "condition": {"type": "equals", "lhs": "${hostSystemName}", "rhs": "Linux"}},
+    {"name": "linux-debug", "inherits": "linux-base", "cacheVariables": {"CMAKE_BUILD_TYPE": "Debug"}},
+    {"name": "linux-release", "inherits": "linux-base", "cacheVariables": {"CMAKE_BUILD_TYPE": "Release"}},
+    {"name": "linux-legacy", "inherits": "linux-release", "cacheVariables": {"NC_LEGACY": "ON"}}
+  ],
+  "buildPresets": [
+    {"name": "linux-debug", "configurePreset": "linux-debug", "jobs": 2},
+    {"name": "linux-release", "configurePreset": "linux-release", "jobs": 2},
+    {"name": "linux-legacy", "configurePreset": "linux-legacy", "jobs": 2}
+  ],
+  "testPresets": [
+    {"name": "linux-debug", "configurePreset": "linux-debug", "output": {"outputOnFailure": true}},
+    {"name": "linux-release", "configurePreset": "linux-release", "output": {"outputOnFailure": true}},
+    {"name": "linux-legacy", "configurePreset": "linux-legacy", "output": {"outputOnFailure": true}}
+  ]
+}

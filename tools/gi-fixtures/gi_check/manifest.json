@@ -1,0 +1,1 @@
+{"id":"gi_check","version":"0.1.0","apiVersion":1,"dependencies":[],"content":["gi_check.panel","gi_check.block"],"clientEntry":"client/main.lua","capabilities":["world_lighting"],"name":"Native World GI checks"}

@@ -1,0 +1,8 @@
+[
+  {
+    "id": "meadow",
+    "name": "Зелёные холмы — 10 × 10 км",
+    "room": {"x": 32, "y": 24, "z": 32, "ceiling": false, "sun_preset": 1},
+    "objects": []
+  }
+]

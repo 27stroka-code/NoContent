@@ -1,0 +1,2 @@
+PASS FPEI native: cable docking, lights, wrong arm rejected, physical interlock/door and exit checkpoint
+C:\NoContent-build\fpei-native\gl

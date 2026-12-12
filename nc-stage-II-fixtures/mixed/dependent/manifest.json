@@ -1,0 +1,1 @@
+{"id":"dependent","version":"0.1.0","apiVersion":1,"dependencies":["bad"],"content":[],"clientEntry":"client/main.lua"}

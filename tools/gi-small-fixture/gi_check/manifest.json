@@ -1,0 +1,19 @@
+{
+  "id": "gi_check",
+  "version": "0.1.0",
+  "apiVersion": 1,
+  "name": "Small object GI checks",
+  "dependencies": [],
+  "content": [
+    "gi_check.panel",
+    "gi_check.red",
+    "gi_check.teal",
+    "gi_check.green",
+    "gi_check.emitter"
+  ],
+  "clientEntry": "client/main.lua",
+  "capabilities": [
+    "world_lighting",
+    "materials"
+  ]
+}

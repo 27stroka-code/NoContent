@@ -1,0 +1,28 @@
+{
+  "id": "color_api_demo",
+  "name": "Color API — Chromatic Studio",
+  "version": "0.1.0",
+  "apiVersion": 1,
+  "clientEntry": "client/main.lua",
+  "dependencies": [],
+  "content": [
+    "color_api_demo.panel",
+    "color_api_demo.orb",
+    "color_api_demo.unit",
+    "color_api_demo.floor",
+    "color_api_demo.backdrop",
+    "color_api_demo.plinth"
+  ],
+  "capabilities": [
+    "world_geometry",
+    "world_lighting",
+    "world_query",
+    "materials",
+    "physics_models",
+    "camera_control",
+    "ui_overlay",
+    "input_capture"
+  ],
+  "description": "Public Color API v0: hue wheel, sRGB/linear/OKLab gradients, Kelvin lamps, animated paint, independent lamp colour, HDR emission.",
+  "controls": "Select custom world Color Studio. C toggles overview/free camera."
+}

@@ -1,0 +1,11 @@
+[
+  {
+    "id": "collision_lab",
+    "name": "Collision lab",
+    "room": {"x":24,"y":8,"z":24,"ceiling":true},
+    "objects": [
+      {"prefab":"event_demo.orb","position":[-2,2,-3]},
+      {"prefab":"event_demo.orb","position":[2,2,-3]}
+    ]
+  }
+]

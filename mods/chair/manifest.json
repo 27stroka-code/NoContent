@@ -1,0 +1,21 @@
+{
+  "id": "chair",
+  "version": "0.2.7",
+  "apiVersion": 1,
+  "dependencies": [],
+  "clientEntry": "client/main.lua",
+  "content": [
+    "chair.stool",
+    "chair.wooden_chair"
+  ],
+  "name": "Chair",
+  "description": "A fixed wooden chair with an animated seated pose.",
+  "controls": "Q → ⋮ → Стул: поставить. G рядом со стулом: сесть или встать.",
+  "capabilities": [
+    "ui_overlay",
+    "world_query",
+    "player_movement",
+    "avatar_pose",
+    "input_capture"
+  ]
+}
